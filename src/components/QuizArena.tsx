@@ -4,10 +4,11 @@ import { ArrowRight, LogOut, Shirt, Star } from 'lucide-react'
 import type { AnswerRecord, Difficulty, OptionIndex, QuizConfig } from '../types/quiz'
 import { SUBJECTS, TOPICS } from '../data/topics'
 import { useLang } from '../context/LanguageContext'
-import { MOCK_MINUTES_BY_SUBJECT, NEXT_DELAY_MS } from '../utils/quiz'
+import { NEXT_DELAY_MS, testMinutes } from '../utils/quiz'
+import { SKILLS, SKILL_ORDER, skillOf } from '../data/schoolTasks'
 import { CORRECT_PER_DRESS } from '../data/dresses'
 import { playClick, playCorrect, playWrong, unlockAudio } from '../utils/sound'
-import { speakQuestion, stopSpeaking } from '../utils/speech'
+import { speakListening, speakQuestion, stopSpeaking } from '../utils/speech'
 import { useStudyTimer } from '../utils/useStudyTimer'
 import { Illustration } from './illustrations'
 import BilingualText from './BilingualText'
@@ -38,7 +39,7 @@ export default function QuizArena({ config, onFinish, onExit }: Props) {
   const [index, setIndex] = useState(0)
   const [selected, setSelected] = useState<OptionIndex | null>(null)
   const [answers, setAnswers] = useState<AnswerRecord[]>([])
-  const [remaining, setRemaining] = useState(MOCK_MINUTES_BY_SUBJECT[config.subject] * 60)
+  const [remaining, setRemaining] = useState(testMinutes(kind, subject) * 60)
   const [timerVisible, setTimerVisible] = useState(true)
   const [paused, setPaused] = useState(false)
   const [confirmExit, setConfirmExit] = useState(false)
@@ -81,6 +82,14 @@ export default function QuizArena({ config, onFinish, onExit }: Props) {
 
   // Dừng đọc khi đổi câu hoặc rời màn hình
   useEffect(() => () => stopSpeaking(), [index])
+
+  // Dạng Nghe: tự đọc lời đọc khi câu hiện ra (bé bấm "Nghe lại" để nghe thêm)
+  const audio = q.subject === 'english' ? q.audio_en : undefined
+  useEffect(() => {
+    if (!audio) return
+    const id = window.setTimeout(() => speakListening(audio), 500)
+    return () => window.clearTimeout(id)
+  }, [audio, index])
 
   // Hết giờ: câu chưa làm tính là chưa trả lời
   const finishWithUnanswered = useCallback(() => {
@@ -127,9 +136,14 @@ export default function QuizArena({ config, onFinish, onExit }: Props) {
   const title =
     kind === 'mock'
       ? { vi: SUBJECTS[subject].mock_vi, en: SUBJECTS[subject].mock_en }
-      : kind === 'retry'
-        ? { vi: 'Làm lại câu sai', en: 'Retry Mistakes' }
-        : { vi: topic.name_vi, en: topic.name_en }
+      : kind === 'school'
+        ? { vi: 'Kiểm tra trên lớp', en: 'School Test' }
+        : kind === 'retry'
+          ? { vi: 'Làm lại câu sai', en: 'Retry Mistakes' }
+          : { vi: topic.name_vi, en: topic.name_en }
+  // Câu theo dạng bài đề trên lớp: hiện phần thi (Nghe, Từ vựng…); trong bài Kiểm tra trên lớp có đánh số phần.
+  const task = q.subject === 'english' ? q.task : undefined
+  const skill = task ? skillOf(task) : null
 
   return (
     <div ref={topRef} className="mx-auto max-w-5xl px-4 py-4 space-y-4 scroll-mt-20">
@@ -142,7 +156,7 @@ export default function QuizArena({ config, onFinish, onExit }: Props) {
           <LogOut className="size-5" />
           <BilingualText vi="Thoát" en="Exit" compact />
         </button>
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center justify-end gap-2">
           {timerEnabled && (
             <Timer
               remaining={remaining}
@@ -186,14 +200,24 @@ export default function QuizArena({ config, onFinish, onExit }: Props) {
           <span className={`rounded-full px-3 py-1 ${DIFF[q.difficulty].c}`}>
             <BilingualText vi={DIFF[q.difficulty].vi} en={DIFF[q.difficulty].en} compact />
           </span>
-          {kind === 'mock' && <span className="rounded-full bg-violet-100 px-3 py-1 text-violet-700">{title.vi}</span>}
+          {(kind === 'mock' || kind === 'school') && <span className="rounded-full bg-violet-100 px-3 py-1 text-violet-700">{title.vi}</span>}
+          {skill && (
+            <span className="rounded-full bg-indigo-100 px-3 py-1 text-indigo-700">
+              {SKILLS[skill].emoji}{' '}
+              <BilingualText
+                vi={kind === 'school' ? `Phần ${SKILL_ORDER.indexOf(skill) + 1} · ${SKILLS[skill].vi}` : SKILLS[skill].vi}
+                en={kind === 'school' ? `Part ${SKILL_ORDER.indexOf(skill) + 1} · ${SKILLS[skill].en}` : SKILLS[skill].en}
+                compact
+              />
+            </span>
+          )}
         </div>
 
         <div className={`grid gap-4 ${q.illustrationId ? 'md:grid-cols-[minmax(0,1fr)_minmax(0,22rem)] items-start' : ''}`}>
           <div className="flex items-start gap-3">
             <SpeakButton onClick={() => speakQuestion(q, mode)} label="Đọc to câu hỏi / Read the question aloud" />
             {q.subject === 'english' ? (
-              <EnglishPrompt question={q} />
+              <EnglishPrompt question={q} answered={answered} />
             ) : (
               <BilingualText as="h2" vi={q.question_vi} en={q.question_en} className="whitespace-pre-line text-xl sm:text-2xl font-black leading-snug text-slate-800" subClassName="font-bold" />
             )}

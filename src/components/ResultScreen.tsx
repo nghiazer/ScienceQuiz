@@ -2,8 +2,9 @@ import { useEffect, useMemo } from 'react'
 import confetti from 'canvas-confetti'
 import { motion } from 'framer-motion'
 import { Home, RotateCcw, Star } from 'lucide-react'
-import type { Question, QuizResult } from '../types/quiz'
+import type { EnglishSkill, Question, QuizResult } from '../types/quiz'
 import { SUBJECT_TOPICS, TOPICS } from '../data/topics'
+import { SKILLS, SKILL_ORDER, skillOf } from '../data/schoolTasks'
 import { buildRetryQuiz, findMissed } from '../utils/quiz'
 import { playComplete } from '../utils/sound'
 import { launchFireworks } from '../utils/fireworks'
@@ -19,6 +20,9 @@ interface Props {
   onHome: () => void
   onOpenWardrobe: () => void
 }
+
+/** Màu thanh điểm theo kỹ năng (bài theo dạng đề trên lớp) */
+const SKILL_HEX: Record<EnglishSkill, string> = { listening: '#6366f1', vocabulary: '#0ea5e9', reading: '#f59e0b', grammar: '#84cc16', writing: '#ec4899' }
 
 function fireConfetti() {
   const end = Date.now() + 1500
@@ -54,13 +58,31 @@ export default function ResultScreen({ result, onRetryWrong, onReplay, onHome, o
   const wrong = useMemo(() => findMissed(questions, answers), [questions, answers])
   const answerOf = (id: string) => answers.find((a) => a.questionId === id)
 
-  const byTopic = SUBJECT_TOPICS[subject].map((t) => {
-    const qs = questions.filter((q) => q.topic === t)
-    const ok = qs.filter((q) => answerOf(q.id)?.correct).length
-    return { topic: t, total: qs.length, ok }
-  }).filter((x) => x.total > 0)
+  // Bài theo dạng đề trên lớp (mọi câu có task): chấm theo 5 kỹ năng thay vì theo chủ đề; bài Kiểm tra trên lớp có điểm thang 10.
+  const taskMode = questions.length > 0 && questions.every((q) => q.subject === 'english' && q.task)
+  const isSchool = config.kind === 'school'
+  const score10 = Math.round((correctCount / Math.max(questions.length, 1)) * 20) / 2
+  const bars = taskMode
+    ? SKILL_ORDER.map((sk) => {
+        const qs = questions.filter((q) => q.subject === 'english' && skillOf(q.task) === sk)
+        const meta = SKILLS[sk]
+        return { key: sk, vi: meta.vi, en: meta.en, emoji: meta.emoji, hex: SKILL_HEX[sk], total: qs.length, ok: qs.filter((q) => answerOf(q.id)?.correct).length }
+      }).filter((x) => x.total > 0)
+    : SUBJECT_TOPICS[subject].map((id) => {
+        const qs = questions.filter((q) => q.topic === id)
+        const t = TOPICS[id]
+        return { key: id, vi: t.name_vi, en: t.name_en, emoji: t.emoji, hex: t.hex, total: qs.length, ok: qs.filter((q) => answerOf(q.id)?.correct).length }
+      }).filter((x) => x.total > 0)
 
-  const message = isEnglish
+  const message = taskMode
+    ? percent >= 90
+      ? { vi: 'Xuất sắc! Con nắm bài trên lớp cực kỳ chắc! 🏆', en: 'Outstanding! You know your class book really well! 🏆' }
+      : percent >= 70
+        ? { vi: 'Giỏi lắm! Con ôn bài rất tốt! 🎉', en: 'Great work! Your revision is paying off! 🎉' }
+        : percent >= 40
+          ? { vi: 'Khá lắm! Xem lại phần còn yếu bên dưới nhé! 💪', en: 'Good try! Look at the weaker parts below! 💪' }
+          : { vi: 'Đừng buồn nhé, mở sách ôn lại rồi thử tiếp nào! 🌱', en: 'Don’t worry, review your book and try again! 🌱' }
+    : isEnglish
     ? percent >= 90
       ? { vi: 'Xuất sắc! Tiếng Anh của con thật tuyệt! 🏆', en: 'Outstanding! Your English is brilliant! 🏆' }
       : percent >= 70
@@ -94,7 +116,14 @@ export default function ResultScreen({ result, onRetryWrong, onReplay, onHome, o
         <h1 className="text-2xl sm:text-3xl font-black drop-shadow">
           <BilingualText vi="Kết quả của con" en="Your result" subClassName="!text-white/90 !not-italic" />
         </h1>
-        <p className="mt-2 text-7xl font-black drop-shadow">{percent}%</p>
+        {isSchool ? (
+          <p className="mt-2 text-7xl font-black drop-shadow">
+            {String(score10).replace('.', ',')}
+            <span className="text-4xl">/10</span>
+          </p>
+        ) : (
+          <p className="mt-2 text-7xl font-black drop-shadow">{percent}%</p>
+        )}
         <p className="mt-1 text-xl font-extrabold">
           {correctCount}/{questions.length} <BilingualText vi="câu đúng" en="correct" compact />
         </p>
@@ -142,19 +171,18 @@ export default function ResultScreen({ result, onRetryWrong, onReplay, onHome, o
 
       <section className="rounded-3xl bg-white p-5 shadow-soft">
         <h2 className="mb-1 text-xl font-black text-slate-800">
-          <BilingualText vi="Điểm theo từng chủ đề" en="Score by topic" />
+          {taskMode ? <BilingualText vi="Điểm theo từng kỹ năng" en="Score by skill" /> : <BilingualText vi="Điểm theo từng chủ đề" en="Score by topic" />}
         </h2>
         <BilingualText as="p" vi="Dành cho phụ huynh: xem bé mạnh và yếu ở mảng nào." en="For parents: see which areas your child is strong or weak in." className="mb-4 text-sm font-semibold text-slate-500" subClassName="!text-[0.95em]" />
         <ul className="space-y-4">
-          {byTopic.map(({ topic, total, ok }) => {
-            const t = TOPICS[topic]
+          {bars.map(({ key, vi, en, emoji, hex, total, ok }) => {
             const p = Math.round((ok / total) * 100)
             const tag = p >= 80 ? { vi: 'Rất mạnh', en: 'Strong', c: 'bg-green-100 text-green-700' } : p >= 50 ? { vi: 'Khá', en: 'Good', c: 'bg-sky-100 text-sky-700' } : { vi: 'Cần luyện thêm', en: 'Needs practice', c: 'bg-rose-100 text-rose-700' }
             return (
-              <li key={topic}>
+              <li key={key}>
                 <div className="mb-1 flex flex-wrap items-center justify-between gap-2">
                   <span className="font-extrabold text-slate-700">
-                    {t.emoji} <BilingualText vi={t.name_vi} en={t.name_en} compact />
+                    {emoji} <BilingualText vi={vi} en={en} compact />
                   </span>
                   <span className="flex items-center gap-2 text-sm font-extrabold">
                     <span className={`rounded-full px-3 py-0.5 ${tag.c}`}>
@@ -163,10 +191,10 @@ export default function ResultScreen({ result, onRetryWrong, onReplay, onHome, o
                     <span className="tabular-nums text-slate-600">{ok}/{total}</span>
                   </span>
                 </div>
-                <div className="h-5 overflow-hidden rounded-full bg-slate-100" role="img" aria-label={`${t.name_vi}: ${p}%`}>
+                <div className="h-5 overflow-hidden rounded-full bg-slate-100" role="img" aria-label={`${vi}: ${p}%`}>
                   <motion.div
                     className="h-full rounded-full"
-                    style={{ backgroundColor: t.hex }}
+                    style={{ backgroundColor: hex }}
                     initial={{ width: 0 }}
                     animate={{ width: `${p}%` }}
                     transition={{ duration: 0.8, ease: 'easeOut' }}
@@ -190,6 +218,8 @@ export default function ResultScreen({ result, onRetryWrong, onReplay, onHome, o
                 <li key={q.id} className="rounded-2xl bg-slate-50 p-4">
                   {q.subject === 'english' ? (
                     <>
+                      {q.audio_en && <p lang="en" className="mb-1 rounded-xl bg-indigo-50 px-3 py-1 text-sm font-bold text-indigo-900">🎧 “{q.audio_en}”</p>}
+                      {q.picture && <p className="mb-1 text-5xl leading-none" role="img" aria-label="picture">{q.picture}</p>}
                       {q.passage_en && <p lang="en" className="mb-1 whitespace-pre-line rounded-xl bg-amber-50 px-3 py-1 text-sm font-bold text-amber-900">{q.passage_en}</p>}
                       <p lang="en" className="whitespace-pre-line font-extrabold text-slate-800">{q.question_en}</p>
                       {a?.selectedIndex != null && <p lang="en" className="mt-2 text-sm font-bold text-rose-600">✗ {q.options_en[a.selectedIndex]}</p>}

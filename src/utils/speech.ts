@@ -32,12 +32,12 @@ export function prepareEnglishForSpeech(text: string): string {
     .trim()
 }
 
-function utter(text: string, lang: 'vi' | 'en', onEnd?: () => void, preferGB = false): SpeechSynthesisUtterance {
+function utter(text: string, lang: 'vi' | 'en', onEnd?: () => void, preferGB = false, rate = 0.9): SpeechSynthesisUtterance {
   const u = new SpeechSynthesisUtterance(text)
   u.lang = lang === 'vi' ? 'vi-VN' : preferGB ? 'en-GB' : 'en-US'
   const v = pickVoice(lang, preferGB)
   if (v) u.voice = v
-  u.rate = 0.9 // chậm hơn một chút cho bé
+  u.rate = rate // mặc định chậm hơn một chút cho bé
   u.pitch = 1.05
   if (onEnd) {
     u.onend = onEnd
@@ -63,7 +63,7 @@ function questionText(q: BilingualQuestion, lang: 'vi' | 'en'): string {
 }
 
 function englishQuestionText(q: EnglishQuestion): string {
-  const head = [q.passage_en, q.question_en].filter(Boolean).map((t) => prepareEnglishForSpeech(t!)).join(' ')
+  const head = [q.audio_en, q.passage_en, q.question_en].filter(Boolean).map((t) => prepareEnglishForSpeech(t!)).join(' ')
   const opts = q.options_en.map((o, i) => `${LABELS[i]}. ${prepareEnglishForSpeech(o)}.`).join(' ')
   return `${head} ${opts}`
 }
@@ -83,6 +83,16 @@ export function speakQuestion(q: Question, mode: LangMode): void {
     synth.speak(utter(questionText(q, 'vi'), 'vi'))
     synth.speak(utter(questionText(q, 'en'), 'en'))
   }
+}
+
+/** Dạng Nghe: đọc chậm lời đọc của câu (đọc 2 lần như đề nghe trên lớp). */
+export function speakListening(text: string): void {
+  if (!speechSupported) return
+  const synth = window.speechSynthesis
+  synth.cancel()
+  const t = prepareEnglishForSpeech(text)
+  synth.speak(utter(t, 'en', undefined, true, 0.75))
+  synth.speak(utter(t, 'en', undefined, true, 0.75))
 }
 
 /** Danh sách giọng được nạp bất đồng bộ trên một số trình duyệt. */

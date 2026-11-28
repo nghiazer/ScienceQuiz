@@ -8,7 +8,7 @@ import { useSubject } from '../context/SubjectContext'
 import { WARDROBE_SIZE, nextDress as findNextDress, nextDressIn, unlockedCount } from '../data/dresses'
 import { STUDY_BLOCK_SECONDS, formatClock, useWardrobe } from '../utils/wardrobe'
 import { currentStreak } from '../utils/storage'
-import { MOCK_MINUTES_BY_SUBJECT, MOCK_SIZE_BY_SUBJECT } from '../utils/quiz'
+import { MOCK_MINUTES_BY_SUBJECT, MOCK_SIZE_BY_SUBJECT, SCHOOL_TEST_MINUTES, SCHOOL_TEST_SIZE } from '../utils/quiz'
 import { playClick, unlockAudio } from '../utils/sound'
 import BilingualText from './BilingualText'
 import DressCard from './wardrobe/DressCard'
@@ -18,6 +18,7 @@ interface Props {
   progress: Progress
   onStartTopic: (t: Topic) => void
   onStartMock: (timerEnabled: boolean) => void
+  onStartSchoolTest: (timerEnabled: boolean) => void
   onOpenParent: () => void
 }
 
@@ -33,8 +34,75 @@ function Stat({ icon, value, vi, en, tone }: { icon: React.ReactNode; value: num
   )
 }
 
-export default function HomeScreen({ progress, onStartTopic, onStartMock, onOpenParent }: Props) {
+interface Tone {
+  ring: string
+  iconBg: string
+  title: string
+  sub: string
+  button: string
+}
+const MOCK_TONE: Tone = { ring: 'ring-violet-200', iconBg: 'bg-violet-100 text-violet-600', title: 'text-violet-800', sub: '!text-violet-500', button: 'bg-violet-500 hover:bg-violet-600' }
+const SCHOOL_TONE: Tone = { ring: 'ring-lime-200', iconBg: 'bg-lime-100 text-lime-700', title: 'text-lime-800', sub: '!text-lime-600', button: 'bg-lime-600 hover:bg-lime-700' }
+
+type Text = { vi: string; en: string }
+
+/** Thẻ bắt đầu một bài thi (thi thử Cambridge / TIMO / Khoa học, Kiểm tra trên lớp), có công tắc đồng hồ riêng. */
+function TestCard({ headingId, tone, icon, title, desc, minutes, start, onStart }: {
+  headingId: string
+  tone: Tone
+  icon: React.ReactNode
+  title: Text
+  desc: Text
+  minutes: number
+  start: Text
+  onStart: (timerEnabled: boolean) => void
+}) {
   const [timerOn, setTimerOn] = useState(true)
+  return (
+    <section aria-labelledby={headingId} className={`rounded-3xl bg-white p-5 shadow-soft ring-4 ${tone.ring}`}>
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
+        <div className={`grid size-16 shrink-0 place-items-center rounded-2xl ${tone.iconBg}`}>{icon}</div>
+        <div className="flex-1">
+          <h2 id={headingId} className={`text-xl sm:text-2xl font-black ${tone.title}`}>
+            <BilingualText vi={title.vi} en={title.en} subClassName={tone.sub} />
+          </h2>
+          <BilingualText as="p" vi={desc.vi} en={desc.en} className="font-semibold text-slate-600" subClassName="!text-[0.9em]" />
+        </div>
+      </div>
+      <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+        <button
+          type="button"
+          role="switch"
+          aria-checked={timerOn}
+          onClick={() => setTimerOn((v) => !v)}
+          className="flex min-h-12 items-center gap-3 rounded-2xl bg-slate-100 px-4 font-bold text-slate-700"
+        >
+          <span className={`relative h-8 w-14 rounded-full transition ${timerOn ? 'bg-green-500' : 'bg-slate-300'}`}>
+            <span className={`absolute top-1 size-6 rounded-full bg-white shadow transition-all ${timerOn ? 'left-7' : 'left-1'}`} />
+          </span>
+          <BilingualText
+            vi={timerOn ? `Đồng hồ ${minutes} phút: BẬT` : 'Đồng hồ: TẮT'}
+            en={timerOn ? `${minutes}-minute timer: ON` : 'Timer: OFF'}
+            subClassName="!text-[0.75em]"
+          />
+        </button>
+        <button
+          type="button"
+          onClick={() => {
+            unlockAudio()
+            playClick()
+            onStart(timerOn)
+          }}
+          className={`min-h-14 rounded-2xl px-8 text-lg font-black text-white shadow-pop active:translate-y-0.5 ${tone.button}`}
+        >
+          <BilingualText vi={start.vi} en={start.en} subClassName="!text-white/80 !not-italic !text-xs" />
+        </button>
+      </div>
+    </section>
+  )
+}
+
+export default function HomeScreen({ progress, onStartTopic, onStartMock, onStartSchoolTest, onOpenParent }: Props) {
   const streak = currentStreak(progress)
   const { subject } = useSubject()
   const isEnglish = subject === 'english'
@@ -107,7 +175,7 @@ export default function HomeScreen({ progress, onStartTopic, onStartMock, onOpen
         <h2 id="topics-h" className="mb-3 text-xl sm:text-2xl font-black text-slate-800">
           <BilingualText vi="Luyện theo chủ đề" en="Practise by topic" />
         </h2>
-        <div className={`grid gap-4 sm:grid-cols-2 ${isEnglish || isMath ? 'lg:grid-cols-3' : ''}`}>
+        <div className={`grid gap-4 sm:grid-cols-2 ${isMath ? 'lg:grid-cols-3' : ''}`}>
           {topicIds.map((id, i) => {
             const t = TOPICS[id]
             const stat = progress.topicStats[id]
@@ -143,66 +211,37 @@ export default function HomeScreen({ progress, onStartTopic, onStartMock, onOpen
         </div>
       </section>
 
-      <section aria-labelledby="mock-h" className="rounded-3xl bg-white p-5 shadow-soft ring-4 ring-violet-200">
-        <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
-          <div className="grid size-16 shrink-0 place-items-center rounded-2xl bg-violet-100 text-violet-600">
-            <GraduationCap className="size-9" />
-          </div>
-          <div className="flex-1">
-            <h2 id="mock-h" className="text-xl sm:text-2xl font-black text-violet-800">
-              <BilingualText vi={meta.mock_vi} en={meta.mock_en} subClassName="!text-violet-500" />
-            </h2>
-            <BilingualText
-              as="p"
-              vi={
-                isEnglish
-                  ? `${mockSize} câu trộn cả 3 thì, có cả câu bẫy dễ nhầm như đề thi thật.`
-                  : isMath
-                    ? `${mockSize} câu như vòng loại TIMO: 5 câu mỗi mảng, xếp từ dễ đến khó, ${mockMinutes} phút.`
-                    : `${mockSize} câu ngẫu nhiên từ cả 4 chủ đề, giống đề thi thật.`
-              }
-              en={
-                isEnglish
-                  ? `${mockSize} questions mixing all 3 tenses, with tricky tense-contrast items like the real exam.`
-                  : isMath
-                    ? `${mockSize} questions like the TIMO heat round: 5 from each area, easy to hard, ${mockMinutes} minutes.`
-                    : `${mockSize} random questions from all 4 topics, just like the real exam.`
-              }
-              className="font-semibold text-slate-600"
-              subClassName="!text-[0.9em]"
-            />
-          </div>
-        </div>
-        <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-          <button
-            type="button"
-            role="switch"
-            aria-checked={timerOn}
-            onClick={() => setTimerOn((v) => !v)}
-            className="flex min-h-12 items-center gap-3 rounded-2xl bg-slate-100 px-4 font-bold text-slate-700"
-          >
-            <span className={`relative h-8 w-14 rounded-full transition ${timerOn ? 'bg-green-500' : 'bg-slate-300'}`}>
-              <span className={`absolute top-1 size-6 rounded-full bg-white shadow transition-all ${timerOn ? 'left-7' : 'left-1'}`} />
-            </span>
-            <BilingualText
-              vi={timerOn ? `Đồng hồ ${mockMinutes} phút: BẬT` : 'Đồng hồ: TẮT'}
-              en={timerOn ? `${mockMinutes}-minute timer: ON` : 'Timer: OFF'}
-              subClassName="!text-[0.75em]"
-            />
-          </button>
-          <button
-            type="button"
-            onClick={() => {
-              unlockAudio()
-              playClick()
-              onStartMock(timerOn)
-            }}
-            className="min-h-14 rounded-2xl bg-violet-500 px-8 text-lg font-black text-white shadow-pop hover:bg-violet-600 active:translate-y-0.5"
-          >
-            <BilingualText vi="Bắt đầu thi thử" en="Start mock test" subClassName="!text-white/80 !not-italic !text-xs" />
-          </button>
-        </div>
-      </section>
+      <TestCard
+        headingId="mock-h"
+        tone={MOCK_TONE}
+        icon={<GraduationCap className="size-9" />}
+        title={{ vi: meta.mock_vi, en: meta.mock_en }}
+        desc={
+          isEnglish
+            ? { vi: `${mockSize} câu trộn cả 3 thì, có cả câu bẫy dễ nhầm như đề thi thật.`, en: `${mockSize} questions mixing all 3 tenses, with tricky tense-contrast items like the real exam.` }
+            : isMath
+              ? { vi: `${mockSize} câu như vòng loại TIMO: 5 câu mỗi mảng, xếp từ dễ đến khó, ${mockMinutes} phút.`, en: `${mockSize} questions like the TIMO heat round: 5 from each area, easy to hard, ${mockMinutes} minutes.` }
+              : { vi: `${mockSize} câu ngẫu nhiên từ cả 4 chủ đề, giống đề thi thật.`, en: `${mockSize} random questions from all 4 topics, just like the real exam.` }
+        }
+        minutes={mockMinutes}
+        start={{ vi: 'Bắt đầu thi thử', en: 'Start mock test' }}
+        onStart={onStartMock}
+      />
+      {isEnglish && (
+        <TestCard
+          headingId="school-h"
+          tone={SCHOOL_TONE}
+          icon={<span className="text-4xl" aria-hidden>📝</span>}
+          title={{ vi: 'Kiểm tra trên lớp (Unit 1–4)', en: 'School Test (Units 1–4)' }}
+          desc={{
+            vi: `${SCHOOL_TEST_SIZE} câu như đề kiểm tra trên lớp: Nghe, Từ vựng, Đọc hiểu, Ngữ pháp, Viết. Chấm điểm thang 10.`,
+            en: `${SCHOOL_TEST_SIZE} questions like the class test: Listening, Vocabulary, Reading, Grammar, Writing. Marked out of 10.`,
+          }}
+          minutes={SCHOOL_TEST_MINUTES}
+          start={{ vi: 'Bắt đầu kiểm tra', en: 'Start the test' }}
+          onStart={onStartSchoolTest}
+        />
+      )}
 
       <button
         type="button"

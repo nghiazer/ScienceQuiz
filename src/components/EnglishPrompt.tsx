@@ -1,5 +1,8 @@
 import type { ReactNode } from 'react'
+import { Headphones } from 'lucide-react'
 import type { EnglishQuestion } from '../types/quiz'
+import { TASKS } from '../data/schoolTasks'
+import { speakListening, speechSupported } from '../utils/speech'
 import BilingualText from './BilingualText'
 
 /** Thay ___ bằng ô trống nổi bật. */
@@ -57,11 +60,44 @@ const INSTRUCTION = {
   notice: { vi: 'Đọc rồi chọn đáp án đúng.', en: 'Read and choose the correct answer.' },
 } as const
 
-export default function EnglishPrompt({ question: q }: { question: EnglishQuestion }) {
-  const ins = INSTRUCTION[q.format]
+/** Dạng Nghe: nút nghe lại thật to; lời đọc chỉ hiện sau khi trả lời (hoặc khi thiết bị không đọc được). */
+function ListenBox({ text, reveal }: { text: string; reveal: boolean }) {
+  return (
+    <div className="space-y-2">
+      {speechSupported && (
+        <button
+          type="button"
+          onClick={() => speakListening(text)}
+          className="flex min-h-14 items-center gap-3 rounded-2xl bg-indigo-500 px-5 text-lg font-black text-white shadow-pop hover:bg-indigo-600 active:translate-y-0.5"
+        >
+          <Headphones className="size-7" />
+          <BilingualText vi="Nghe lại" en="Listen again" subClassName="!text-white/80 !not-italic !text-xs" />
+        </button>
+      )}
+      {(reveal || !speechSupported) && (
+        <p lang="en" className="rounded-2xl bg-indigo-50 px-4 py-2 text-lg font-bold text-indigo-900">
+          🎧 “{text}”
+        </p>
+      )}
+    </div>
+  )
+}
+
+export default function EnglishPrompt({ question: q, answered = false }: { question: EnglishQuestion; answered?: boolean }) {
+  const ins = q.task ? TASKS[q.task] : null
   return (
     <div className="min-w-0 flex-1 space-y-3">
-      <BilingualText as="p" vi={ins.vi} en={ins.en} className="text-sm font-extrabold uppercase tracking-wide text-sky-600" subClassName="!normal-case" />
+      {ins ? (
+        <BilingualText as="p" vi={ins.instruction_vi} en={ins.instruction_en} className="text-sm font-extrabold uppercase tracking-wide text-sky-600" subClassName="!normal-case" />
+      ) : (
+        <BilingualText as="p" vi={INSTRUCTION[q.format].vi} en={INSTRUCTION[q.format].en} className="text-sm font-extrabold uppercase tracking-wide text-sky-600" subClassName="!normal-case" />
+      )}
+      {q.audio_en && <ListenBox text={q.audio_en} reveal={answered} />}
+      {q.picture && (
+        <div role="img" aria-label="picture" className="grid min-h-32 place-items-center rounded-3xl border-4 border-sky-100 bg-sky-50 py-3 text-7xl leading-none sm:text-8xl">
+          {q.picture}
+        </div>
+      )}
       {q.format === 'notice' && q.passage_en && (
         <div lang="en" className="whitespace-pre-line rounded-2xl border-4 border-dashed border-amber-300 bg-amber-50 px-4 py-3 text-lg font-extrabold leading-snug text-amber-900 sm:text-xl">
           {withBlank(q.passage_en)}

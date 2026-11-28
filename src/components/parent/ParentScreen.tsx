@@ -16,6 +16,7 @@ import {
   pctOf,
   rankSubtopics,
   recentMocks,
+  recentSchoolTests,
   shortDate,
   shortTime,
   totalMinutes,
@@ -102,7 +103,11 @@ export default function ParentScreen({ progress, onHome, onRetry }: Props) {
   const weekly = useMemo(() => weeklyAccuracy(progress.history, today), [progress.history, today])
 
   const mocksBySubject = subjects.map((s) => ({ subject: s, list: recentMocks(progress.history, s) }))
-  const mockRows = mocksBySubject.flatMap((m) => m.list).sort((a, b) => b.at.localeCompare(a.at))
+  // Bảng bài thi gần đây gồm cả bài Kiểm tra trên lớp (Tiếng Anh); biểu đồ chỉ vẽ thi thử.
+  const mockRows = [...mocksBySubject.flatMap((m) => m.list), ...(subjects.includes('english') ? recentSchoolTests(progress.history) : [])].sort((a, b) =>
+    b.at.localeCompare(a.at),
+  )
+  const hasMockChart = mocksBySubject.some((m) => m.list.length > 0)
   const mockLen = Math.max(0, ...mocksBySubject.map((m) => m.list.length))
 
   // Câu sai gần đây cần kho câu hỏi của các môn (thường đã tải sẵn trong lúc bố mẹ nhập mã).
@@ -275,7 +280,7 @@ export default function ParentScreen({ progress, onHome, onRetry }: Props) {
         </Card>
 
         <Card id="p-mock" vi="Thi thử" en="Mock tests" hint="Điểm (%) của tối đa 10 bài thi thử gần nhất mỗi môn.">
-          {mockRows.length === 0 ? (
+          {!hasMockChart ? (
             <Empty />
           ) : (
             <>
@@ -303,7 +308,7 @@ export default function ParentScreen({ progress, onHome, onRetry }: Props) {
       </div>
 
       {mockRows.length > 0 && (
-        <Card id="p-mock-table" vi="Bài thi thử gần đây" en="Recent mock tests">
+        <Card id="p-mock-table" vi="Bài thi gần đây" en="Recent tests">
           <div className="overflow-x-auto">
             <table className="w-full text-left text-sm">
               <thead>
@@ -318,7 +323,10 @@ export default function ParentScreen({ progress, onHome, onRetry }: Props) {
                 {mockRows.map((h) => (
                   <tr key={h.at} className="border-t border-slate-100">
                     <td className="py-2 pr-2 font-bold tabular-nums text-slate-600">{shortDate(h.date)}</td>
-                    <td className="py-2 pr-2"><SubjectChip subject={h.subject} /></td>
+                    <td className="py-2 pr-2">
+                      <SubjectChip subject={h.subject} />
+                      {h.kind === 'school' && <span className="ml-1 rounded-full bg-lime-100 px-2 py-0.5 text-xs font-extrabold text-lime-800">KT trên lớp</span>}
+                    </td>
                     <td className="py-2 pr-2 font-black tabular-nums text-slate-800">
                       {Math.round((h.correct / Math.max(h.total, 1)) * 100)}% <span className="text-xs font-bold text-slate-500">({h.correct}/{h.total})</span>
                     </td>

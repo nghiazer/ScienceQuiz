@@ -146,6 +146,11 @@ export function rankSubtopics(stats: Record<string, TopicStat>, subjects: Subjec
   return out.sort((a, b) => a.pct - b.pct || b.stat.total - a.stat.total)
 }
 
+/** `n` bài Kiểm tra trên lớp (Tiếng Anh, Ôn tập Unit 1–4) gần nhất, cũ trước. */
+export function recentSchoolTests(history: SessionRecord[], n = 10): SessionRecord[] {
+  return history.filter((h) => h.kind === 'school').slice(-n)
+}
+
 /** `n` bài thi thử gần nhất của một môn, cũ trước. */
 export function recentMocks(history: SessionRecord[], subject: Subject, n = 10): SessionRecord[] {
   return history.filter((h) => h.kind === 'mock' && h.subject === subject).slice(-n)

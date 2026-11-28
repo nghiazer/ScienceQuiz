@@ -4,7 +4,7 @@ import type { AnswerRecord, Progress, Question, QuizConfig, QuizResult, Subject,
 import { useSubject } from './context/SubjectContext'
 import { TOPICS } from './data/topics'
 import { bankOf, loadBank, loadBanks } from './data/questionBank'
-import { buildMistakeQuiz, buildMockFor, buildTopicQuiz } from './utils/quiz'
+import { buildMistakeQuiz, buildMockFor, buildSchoolTest, buildTopicQuiz } from './utils/quiz'
 import { parentSubjects } from './utils/parentStats'
 import { loadProgress, recordQuizResult } from './utils/storage'
 import Header from './components/Header'
@@ -53,6 +53,9 @@ export default function App() {
     )
   const startMock = (timerEnabled: boolean) =>
     withBank(subject, (bank) => start({ kind: 'mock', subject, questions: buildMockFor(subject, bank, new Set(progress.seenIds)), timerEnabled }))
+  // Bài Kiểm tra trên lớp: chỉ có ở môn Tiếng Anh (chủ điểm Ôn tập Unit 1–4).
+  const startSchoolTest = (timerEnabled: boolean) =>
+    withBank('english', (bank) => start({ kind: 'school', subject: 'english', questions: buildSchoolTest(bank, new Set(progress.seenIds)), timerEnabled }))
   const startRetry = (questions: Question[], retrySubject: QuizConfig['subject']) =>
     start({ kind: 'retry', subject: retrySubject, questions, timerEnabled: false })
 
@@ -103,7 +106,7 @@ export default function App() {
           {/* Màn hình tách chunk riêng (src/screens.ts): chưa tải xong thì hiện màn chờ, tải lỗi thì mời tải lại trang. */}
           <ScreenBoundary>
             <Suspense fallback={<LoadingOverlay state="loading" />}>
-              {screen.name === 'home' && <HomeScreen progress={progress} onStartTopic={startTopic} onStartMock={startMock} onOpenParent={requestParent} />}
+              {screen.name === 'home' && <HomeScreen progress={progress} onStartTopic={startTopic} onStartMock={startMock} onStartSchoolTest={startSchoolTest} onOpenParent={requestParent} />}
               {screen.name === 'wardrobe' && <WardrobeScreen progress={progress} onProgressChange={setProgress} onHome={goHome} />}
               {screen.name === 'parent' && (
                 <ParentScreen progress={progress} onHome={goHome} onRetry={(qs, s) => startRetry(buildMistakeQuiz(qs), s)} />
@@ -123,6 +126,7 @@ export default function App() {
                   onReplay={() => {
                     const c = screen.result.config
                     if (c.kind === 'mock') startMock(c.timerEnabled)
+                    else if (c.kind === 'school') startSchoolTest(c.timerEnabled)
                     else if (c.topic) startTopic(c.topic)
                     else goHome()
                   }}
