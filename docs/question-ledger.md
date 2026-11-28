@@ -3924,6 +3924,1058 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | pa-notices-99 | khó |  |  | Dear Tim, / We ___ lost, so we asked a policeman for help. → Complete the message. | were | ☐ |
 | pa-notices-100 | khó |  |  | Hi Mary, / They ___ me their house for the weekend. → Complete the message. | lent | ☐ |
 
+## Ôn tập Unit 1–4 – Units 1–4 Review (1000 câu)
+
+### U1 · Đồ công nghệ & trường học (100 câu)
+
+| id | độ khó | hình | bẫy | câu hỏi | đáp án đúng | kiểm tra |
+| --- | --- | --- | --- | --- | --- | --- |
+| ur-gadgets-school-01 | vừa |  | ⚠ | Which word do you hear? | mouse | ☐ |
+| ur-gadgets-school-02 | vừa |  |  | How many computers are in the language lab? | 20 | ☐ |
+| ur-gadgets-school-03 | dễ |  |  | Which word do you hear? | radio | ☐ |
+| ur-gadgets-school-04 | dễ |  |  | Where is Linh now? | In the language lab. | ☐ |
+| ur-gadgets-school-05 | dễ |  |  | What is this? | alarm clock | ☐ |
+| ur-gadgets-school-06 | vừa |  | ⚠ | Which word do you hear? | screen | ☐ |
+| ur-gadgets-school-07 | dễ |  |  | What can you see? | cell phone | ☐ |
+| ur-gadgets-school-08 | vừa |  | ⚠ | Which word do you hear? | tablet | ☐ |
+| ur-gadgets-school-09 | dễ |  |  | I put on my ___ to listen to music quietly. | headphones | ☐ |
+| ur-gadgets-school-10 | dễ |  |  | What is this? | laptop | ☐ |
+| ur-gadgets-school-11 | dễ |  |  | We have rice and soup in the ___ at noon. | cafeteria | ☐ |
+| ur-gadgets-school-12 | vừa |  |  | Look! What is it? | computer | ☐ |
+| ur-gadgets-school-13 | dễ |  |  | Which word is different? | cherry | ☐ |
+| ur-gadgets-school-14 | dễ |  |  | My ___ wakes me up at six o’clock. | alarm clock | ☐ |
+| ur-gadgets-school-15 | vừa |  |  | Which word is different? | gym | ☐ |
+| ur-gadgets-school-16 | dễ |  |  | The teacher writes on the ___. | whiteboard | ☐ |
+| ur-gadgets-school-17 | vừa |  | ⚠ | Nam is typing a story on the ___. | keyboard | ☐ |
+| ur-gadgets-school-18 | dễ |  |  | Which word is different? | TV | ☐ |
+| ur-gadgets-school-19 | vừa |  |  | We learn English with headphones in the ___. | language lab | ☐ |
+| ur-gadgets-school-20 | dễ |  |  | Which word is different? | penguin | ☐ |
+| ur-gadgets-school-21 | dễ |  |  | Unscramble: t - l - e - b - a - t | tablet | ☐ |
+| ur-gadgets-school-22 | vừa |  |  | Look at the ___. Can you see the cat in the picture? | screen | ☐ |
+| ur-gadgets-school-23 | dễ |  |  | Unscramble: s - u - o - m - e | mouse | ☐ |
+| ur-gadgets-school-24 | dễ |  |  | Lucy reads stories on her ___. It is small and flat. | tablet | ☐ |
+| ur-gadgets-school-25 | vừa |  | ⚠ | My name is Mai. I have a tablet. I sometimes play games on it, but I never play at night.… | No, she doesn’t. | ☐ |
+| ur-gadgets-school-26 | dễ |  |  | Unscramble: d - i - o - r - a | radio | ☐ |
+| ur-gadgets-school-27 | vừa |  |  | Linh’s classroom has a whiteboard, a projector and a big bookcase. There are no computers… | The computers are in the language lab. | ☐ |
+| ur-gadgets-school-28 | vừa |  |  | Unscramble: n - e - r - s - c - e | screen | ☐ |
+| ur-gadgets-school-29 | dễ |  |  | Our school is great. We eat lunch in the ___. The food is yummy! → Read and complete. | cafeteria | ☐ |
+| ur-gadgets-school-30 | dễ |  |  | The girl has lots of books. Where does she keep them? | bookcase | ☐ |
+| ur-gadgets-school-31 | khó |  | ⚠ | What time does Nam’s alarm clock ring? | 6:30 | ☐ |
+| ur-gadgets-school-32 | dễ |  |  | Where can the boy play football at school? | playground | ☐ |
+| ur-gadgets-school-33 | vừa |  |  | What is Ben doing? | He is typing. | ☐ |
+| ur-gadgets-school-34 | vừa |  | ⚠ | This is our school. It has a big gym and a small cafeteria. The language lab has twenty c… | No, it isn’t. | ☐ |
+| ur-gadgets-school-35 | khó |  | ⚠ | How often does Anna play video games? | Rarely. | ☐ |
+| ur-gadgets-school-36 | khó |  | ⚠ | How many tablets are in the classroom? | 14 | ☐ |
+| ur-gadgets-school-37 | dễ |  |  | What is Grandpa listening to? | radio | ☐ |
+| ur-gadgets-school-38 | dễ |  |  | Nam wakes up at six. His alarm clock is blue. He has breakfast at home and lunch in the s… | Nam eats lunch in the cafeteria. | ☐ |
+| ur-gadgets-school-39 | khó |  | ⚠ | What is the cat sitting on? | keyboard | ☐ |
+| ur-gadgets-school-40 | khó |  | ⚠ | Tom is in the classroom. The teacher is using the projector. Tom is looking at the screen… | No, he isn’t. | ☐ |
+| ur-gadgets-school-41 | vừa |  |  | How many students are in the gym? | 30 | ☐ |
+| ur-gadgets-school-42 | vừa |  |  | What does Tom use for his homework? | A laptop. | ☐ |
+| ur-gadgets-school-43 | vừa |  |  | Dad’s new computer has a big ___. We watch films on it together. → Read and complete. | screen | ☐ |
+| ur-gadgets-school-44 | khó |  | ⚠ | Anna’s family has one TV and two laptops. Her dad uses a laptop for work. Anna rarely wat… | Anna’s dad uses a laptop for work. | ☐ |
+| ur-gadgets-school-45 | vừa |  | ⚠ | What is this? | keyboard | ☐ |
+| ur-gadgets-school-46 | dễ |  |  | Grandpa listens to the news on his old ___. | radio | ☐ |
+| ur-gadgets-school-47 | vừa |  |  | What can you see? | mouse | ☐ |
+| ur-gadgets-school-48 | dễ |  |  | Dad opens his ___ and types emails at work. | laptop | ☐ |
+| ur-gadgets-school-49 | vừa |  |  | It is break time. The children are on the playground. Lucy is skipping. Ben and Tom are p… | Ben and Tom are playing football. | ☐ |
+| ur-gadgets-school-50 | dễ |  |  | What is this? | radio | ☐ |
+| ur-gadgets-school-51 | dễ |  |  | The children slide and swing on the ___. | playground | ☐ |
+| ur-gadgets-school-52 | dễ |  |  | Look! What is this? | TV | ☐ |
+| ur-gadgets-school-53 | dễ |  |  | Ben plays a ___ on his computer. He wins! | video game | ☐ |
+| ur-gadgets-school-54 | dễ |  |  | Which word do you hear? | cafeteria | ☐ |
+| ur-gadgets-school-55 | dễ |  |  | Ben has an old radio and a new cell phone. He often listens to music on his radio. → Does… | Yes, he does. | ☐ |
+| ur-gadgets-school-56 | khó |  | ⚠ | Which word do you hear? | hallway | ☐ |
+| ur-gadgets-school-57 | khó |  |  | Which word is different? | bookcase | ☐ |
+| ur-gadgets-school-58 | dễ |  |  | Unscramble: p - o - t - l - a - p | laptop | ☐ |
+| ur-gadgets-school-59 | dễ |  |  | Which word do you hear? | cell phone | ☐ |
+| ur-gadgets-school-60 | dễ |  |  | Which word is different? | duck | ☐ |
+| ur-gadgets-school-61 | dễ |  |  | Which word do you hear? | clock | ☐ |
+| ur-gadgets-school-62 | vừa |  |  | Which word is different? | alarm clock | ☐ |
+| ur-gadgets-school-63 | vừa |  |  | Unscramble: b - o - y - k - e - r - a - d | keyboard | ☐ |
+| ur-gadgets-school-64 | vừa |  |  | Hi Kim, don’t forget your ___ today. I want to call you after school. Love, Mom → Read an… | cell phone | ☐ |
+| ur-gadgets-school-65 | vừa |  |  | Unscramble: t - u - m - o - c - p - r - e | computer | ☐ |
+| ur-gadgets-school-66 | dễ |  |  | Put your books in the ___. | bookcase | ☐ |
+| ur-gadgets-school-67 | khó |  |  | Which word is different? | projector | ☐ |
+| ur-gadgets-school-68 | vừa |  |  | Unscramble: w - a - l - y - h - l - a | hallway | ☐ |
+| ur-gadgets-school-69 | vừa |  |  | We run and play basketball in the ___. | gym | ☐ |
+| ur-gadgets-school-70 | dễ |  |  | What can you see? | video game | ☐ |
+| ur-gadgets-school-71 | vừa |  |  | Click the ___ to open the game. | mouse | ☐ |
+| ur-gadgets-school-72 | vừa |  |  | What is this? | headphones | ☐ |
+| ur-gadgets-school-73 | vừa |  |  | There are desks, chairs and a whiteboard in the ___. | classroom | ☐ |
+| ur-gadgets-school-74 | vừa |  |  | Which words do you hear? | video games | ☐ |
+| ur-gadgets-school-75 | vừa |  |  | What is it? | camera | ☐ |
+| ur-gadgets-school-76 | dễ |  |  | Mom calls me on her ___. | cell phone | ☐ |
+| ur-gadgets-school-77 | dễ |  |  | We eat with these at school. Where are we? | cafeteria | ☐ |
+| ur-gadgets-school-78 | vừa |  |  | A ___ has a screen, a keyboard and a mouse. | computer | ☐ |
+| ur-gadgets-school-79 | khó |  |  | Which word do you hear? | projector | ☐ |
+| ur-gadgets-school-80 | vừa |  |  | Please put the dictionary back in the ___. | bookcase | ☐ |
+| ur-gadgets-school-81 | dễ |  |  | Which word do you hear? | bookcase | ☐ |
+| ur-gadgets-school-82 | khó |  |  | Which word is different? | whiteboard | ☐ |
+| ur-gadgets-school-83 | khó |  | ⚠ | Tom is moving the ___ to click on the game. | mouse | ☐ |
+| ur-gadgets-school-84 | vừa |  |  | Which word do you hear? | whiteboard | ☐ |
+| ur-gadgets-school-85 | vừa |  |  | Which word is different? | lake | ☐ |
+| ur-gadgets-school-86 | vừa |  |  | Unscramble: s - o - k - c - b - o - a - e | bookcase | ☐ |
+| ur-gadgets-school-87 | dễ |  |  | Which word is different? | banana | ☐ |
+| ur-gadgets-school-88 | khó |  | ⚠ | Unscramble: m - o - r - s - c - l - a - s - o | classroom | ☐ |
+| ur-gadgets-school-89 | dễ |  |  | How many books are in the bookcase? | 5 | ☐ |
+| ur-gadgets-school-90 | khó |  | ⚠ | Where do the children play after lunch? | On the playground. | ☐ |
+| ur-gadgets-school-91 | khó |  |  | Unscramble: t - o - r - j - e - p - c - o - r | projector | ☐ |
+| ur-gadgets-school-92 | vừa |  |  | Which word is different? | classroom | ☐ |
+| ur-gadgets-school-93 | khó |  | ⚠ | Unscramble: e - t - a - f - i - c - r - e - a | cafeteria | ☐ |
+| ur-gadgets-school-94 | vừa |  |  | We walk down the long ___ to our classroom. | hallway | ☐ |
+| ur-gadgets-school-95 | vừa |  |  | What is ringing next to the bed? | clock | ☐ |
+| ur-gadgets-school-96 | khó |  | ⚠ | Nam watches cartoons on ___ every evening. | TV | ☐ |
+| ur-gadgets-school-97 | khó |  |  | What is this? | projector | ☐ |
+| ur-gadgets-school-98 | khó |  |  | The room is dark. The teacher is showing a film with the ___. | projector | ☐ |
+| ur-gadgets-school-99 | vừa |  |  | Where is this man? | gym | ☐ |
+| ur-gadgets-school-100 | khó |  | ⚠ | My brother never watches TV. He listens to music on the ___. | radio | ☐ |
+
+### U1 · How often? Trạng từ tần suất (100 câu)
+
+| id | độ khó | hình | bẫy | câu hỏi | đáp án đúng | kiểm tra |
+| --- | --- | --- | --- | --- | --- | --- |
+| ur-frequency-01 | dễ |  |  | Nam always ___ his tablet in the cafeteria. | uses | ☐ |
+| ur-frequency-02 | dễ |  |  | Nam doesn’t like video games at all. He ___ plays them. | never | ☐ |
+| ur-frequency-03 | dễ |  |  | Mai always ___ (do) her homework on the computer. | does | ☐ |
+| ur-frequency-04 | dễ |  |  | How often do you play video games? | I play them every Saturday. | ☐ |
+| ur-frequency-05 | dễ |  |  | Find the mistake: Nam play video games every day. | play → plays | ☐ |
+| ur-frequency-06 | dễ |  |  | How often does Mai play video games? | Every Saturday. | ☐ |
+| ur-frequency-07 | dễ |  |  | Hi, I’m Mai. I always use my tablet after school. I never play video games. → Does Mai pl… | No, she doesn’t. | ☐ |
+| ur-frequency-08 | dễ |  |  | Tom has a laptop and a tablet. He uses his laptop every day. He rarely uses his tablet. →… | Tom always uses his laptop. | ☐ |
+| ur-frequency-09 | dễ |  |  | My name is Sam. I ___ use my cell phone at school. Our teacher says no phones! → Read and… | never | ☐ |
+| ur-frequency-10 | dễ |  |  | Which sentence is correct? | Mai often uses the laptop. | ☐ |
+| ur-frequency-11 | dễ |  |  | How often ___ Lucy use the computer? | does | ☐ |
+| ur-frequency-12 | dễ |  |  | Lan has no TV at home. She ___ watches TV at home. | never | ☐ |
+| ur-frequency-13 | dễ |  |  | How often does Mai use her tablet? | She uses it every day. | ☐ |
+| ur-frequency-14 | dễ |  | ⚠ | Find the mistake: She uses always her tablet. | uses always → always uses | ☐ |
+| ur-frequency-15 | dễ |  |  | ___ often do you use the computer? – Twice a week. | How | ☐ |
+| ur-frequency-16 | dễ |  |  | How often ___ you watch TV? | do | ☐ |
+| ur-frequency-17 | dễ |  |  | We sometimes ___ (watch) cartoons on the TV. | watch | ☐ |
+| ur-frequency-18 | dễ |  | ⚠ | Do you often go to the playground? | Yes, I do. | ☐ |
+| ur-frequency-19 | dễ |  |  | What does Nam never forget? | His cell phone. | ☐ |
+| ur-frequency-20 | dễ |  | ⚠ | Find the mistake: How often do Lucy watch TV? | do → does | ☐ |
+| ur-frequency-21 | dễ |  |  | Nam goes to the gym every Monday and Friday. He plays basketball there. → Does Nam go to … | Yes, he does. | ☐ |
+| ur-frequency-22 | dễ |  |  | My sister often ___ to the radio. | listens | ☐ |
+| ur-frequency-23 | dễ |  |  | Our school has a big playground. We play there every day after lunch. We never play in th… | They always play on the playground afte… | ☐ |
+| ur-frequency-24 | dễ |  |  | Nam: How ___ do you use the computer, Mai? / Mai: Every evening. I do my homework on it. … | often | ☐ |
+| ur-frequency-25 | dễ |  |  | How ___ does Ben go to the gym? – Every Monday. | often | ☐ |
+| ur-frequency-26 | dễ |  |  | Tom never ___ (play) video games in the classroom. | plays | ☐ |
+| ur-frequency-27 | vừa |  | ⚠ | Which sentence is correct? | How often does Ben go to the gym? | ☐ |
+| ur-frequency-28 | dễ |  |  | Where does Lucy often eat lunch? | In the cafeteria. | ☐ |
+| ur-frequency-29 | vừa |  |  | Linh’s week / Monday: computer club / Wednesday: computer club / Saturday: video games wi… | Linh always listens to the radio before… | ☐ |
+| ur-frequency-30 | dễ |  |  | Lucy’s class has a language lab. They use it every Wednesday. They listen to stories on t… | Yes, they do. | ☐ |
+| ur-frequency-31 | dễ |  | ⚠ | Does Nam always use the laptop? | No, he doesn’t. | ☐ |
+| ur-frequency-32 | vừa |  |  | My uncle often ___ (fix) old radios. | fixes | ☐ |
+| ur-frequency-33 | vừa |  |  | How often does Ben watch TV? | Rarely. | ☐ |
+| ur-frequency-34 | vừa |  |  | Our school day / We ___ start with English. Every day, the first lesson is English. Then … | always | ☐ |
+| ur-frequency-35 | dễ |  |  | Find the mistake: I never plays in the hallway. | plays → play | ☐ |
+| ur-frequency-36 | vừa |  |  | Which sentence is correct? | We sometimes watch videos in the langua… | ☐ |
+| ur-frequency-37 | vừa |  | ⚠ | Ben ___ his alarm clock. | never forgets | ☐ |
+| ur-frequency-38 | vừa |  |  | Huy plays on the playground most days. He ___ plays there. | often | ☐ |
+| ur-frequency-39 | vừa |  | ⚠ | Huy and Duc ___ football on the playground. | often play | ☐ |
+| ur-frequency-40 | vừa |  |  | Ben has an old radio. He rarely listens to it. He often watches TV with his dad. → Does B… | No, he doesn’t. | ☐ |
+| ur-frequency-41 | vừa |  |  | Emma uses her cell phone only on her birthday. She ___ uses it. | rarely | ☐ |
+| ur-frequency-42 | vừa |  |  | Anna rarely watches TV. She often reads books from the bookcase in her classroom. She som… | Anna often reads books. | ☐ |
+| ur-frequency-43 | vừa |  |  | How often do they go to the language lab? | Twice a week. | ☐ |
+| ur-frequency-44 | dễ |  |  | Linh sometimes ___ her homework on the laptop. | does | ☐ |
+| ur-frequency-45 | dễ |  |  | Find the mistake: Does Mai often uses the computer? | uses → use | ☐ |
+| ur-frequency-46 | dễ |  |  | I always ___ off the TV before bed. | turn | ☐ |
+| ur-frequency-47 | vừa |  | ⚠ | Lily loves music. She always ___ to the radio before school. → Read and complete. | listens | ☐ |
+| ur-frequency-48 | vừa |  |  | Ben watches TV on some days, but not every day. He ___ watches TV. | sometimes | ☐ |
+| ur-frequency-49 | vừa |  |  | Which sentence is correct? | My dad never turns off the radio. | ☐ |
+| ur-frequency-50 | vừa |  |  | A: "How often does your dad listen to the radio?" / B: "___" | He listens to it every morning. | ☐ |
+| ur-frequency-51 | vừa |  |  | Find the mistake: My sister rarely listen to the radio. | listen → listens | ☐ |
+| ur-frequency-52 | vừa |  |  | Does Lucy ever eat in the cafeteria? | Yes, she sometimes eats there. | ☐ |
+| ur-frequency-53 | vừa |  |  | Does Tom often ___ the keyboard? | use | ☐ |
+| ur-frequency-54 | vừa |  |  | Find the mistake: We sometimes goes to the language lab. | goes → go | ☐ |
+| ur-frequency-55 | dễ |  |  | Huy’s alarm clock is broken. It ___ rings in the morning. | never | ☐ |
+| ur-frequency-56 | vừa |  | ⚠ | Find the mistake: How often does Ben goes to the gym? | goes → go | ☐ |
+| ur-frequency-57 | dễ |  |  | How often do you clean the whiteboard? | Every Friday. | ☐ |
+| ur-frequency-58 | vừa |  |  | How often does your dad ___ his cell phone? | check | ☐ |
+| ur-frequency-59 | vừa |  |  | A: "How often do you play video games?" / B: "___. I don’t have any." | Never | ☐ |
+| ur-frequency-60 | dễ |  |  | Our cat often ___ on my laptop. | sleeps | ☐ |
+| ur-frequency-61 | vừa |  |  | Ms. Hoa often ___ (carry) her laptop to class. | carries | ☐ |
+| ur-frequency-62 | vừa |  |  | What does Anna always do after school? | She plays on the playground. | ☐ |
+| ur-frequency-63 | vừa |  |  | Kate and Lily ___ eat lunch in the cafeteria. | always | ☐ |
+| ur-frequency-64 | khó |  |  | I ___ forget my laptop. I remember it every day. | never | ☐ |
+| ur-frequency-65 | vừa |  |  | How often does the class go to the language lab? | Twice a week. | ☐ |
+| ur-frequency-66 | vừa |  |  | We use the projector on Mondays and Fridays only. We ___ use it. | sometimes | ☐ |
+| ur-frequency-67 | vừa |  | ⚠ | How often does Linh ___ (go) to the gym? | go | ☐ |
+| ur-frequency-68 | vừa |  | ⚠ | How often does Ben forget his cell phone? | He never forgets it. | ☐ |
+| ur-frequency-69 | vừa |  | ⚠ | Find the mistake: They play often basketball in the gym. | play often → often play | ☐ |
+| ur-frequency-70 | khó |  | ⚠ | A: "___" / B: "We go there three times a week." | How often do you go to the gym? | ☐ |
+| ur-frequency-71 | vừa |  |  | Find the mistake: Tom’s alarm clock ring at six every day. | ring → rings | ☐ |
+| ur-frequency-72 | khó |  |  | My brother rarely ___ (watch) TV, but he often plays video games. | watches | ☐ |
+| ur-frequency-73 | khó |  |  | A: "___ does your class go to the gym?" / B: "Twice a week." | How often | ☐ |
+| ur-frequency-74 | vừa |  |  | Find the mistake: Our teacher always use the whiteboard. | use → uses | ☐ |
+| ur-frequency-75 | vừa |  |  | Which gadget does Leo use every day? | A laptop. | ☐ |
+| ur-frequency-76 | khó |  | ⚠ | My brother ___ video games on school days. He plays only on Saturdays. | never plays | ☐ |
+| ur-frequency-77 | khó |  |  | A: "___" / B: "She rarely plays them. She likes books more." | How often does Vy play video games? | ☐ |
+| ur-frequency-78 | vừa |  | ⚠ | Hoa and Lan sometimes eat lunch in the cafeteria. On Fridays, they always eat at home. → … | No, they don’t. | ☐ |
+| ur-frequency-79 | khó |  |  | Ms. Lan is our teacher. She uses the projector in every lesson. She sometimes writes on t… | Ms. Lan always uses the projector. | ☐ |
+| ur-frequency-80 | khó |  | ⚠ | Find the mistake: Do your brother often play on the laptop? | Do → Does | ☐ |
+| ur-frequency-81 | vừa |  | ⚠ | ___ Nam and Huy often play on the playground? | Do | ☐ |
+| ur-frequency-82 | khó |  | ⚠ | Ben and his sister always ___ (have) lunch in the cafeteria. | have | ☐ |
+| ur-frequency-83 | dễ |  |  | How often does your teacher use the projector? | She uses it in every lesson. | ☐ |
+| ur-frequency-84 | khó |  |  | How often does Kate use the projector? | Sometimes. | ☐ |
+| ur-frequency-85 | dễ |  |  | Anna ___ runs in the hallway. She always walks there. | never | ☐ |
+| ur-frequency-86 | dễ |  |  | ___ your teacher often use the projector? | Does | ☐ |
+| ur-frequency-87 | khó |  |  | Dear Grandma, / I love my new alarm clock! It rings at six every morning, so I always get… | No, he doesn’t. | ☐ |
+| ur-frequency-88 | khó |  |  | Duc and Vy are friends. Duc plays video games five days a week. Vy plays only once a year… | Vy rarely plays video games. | ☐ |
+| ur-frequency-89 | khó |  |  | Hi Leo, / My brother ___ plays video games. He plays only once or twice a year. He likes … | rarely | ☐ |
+| ur-frequency-90 | khó |  |  | Kate plays on the computer five days a week. She ___ plays on it. | often | ☐ |
+| ur-frequency-91 | khó |  | ⚠ | How often ___ your friends go to the language lab? | do | ☐ |
+| ur-frequency-92 | khó |  | ⚠ | Which sentence is correct? | Do your friends often use the projector? | ☐ |
+| ur-frequency-93 | vừa |  |  | Do Tom and Leo often play in the hallway? | No, they don’t. | ☐ |
+| ur-frequency-94 | khó |  |  | Find the mistake: Linh and Hoa never eats in the cafeteria. | eats → eat | ☐ |
+| ur-frequency-95 | vừa |  |  | A: "Do you ever eat in the cafeteria?" / B: "Yes, I ___ eat there. About twice a week." | sometimes | ☐ |
+| ur-frequency-96 | khó |  |  | Mai’s brother rarely ___ the radio. | listens to | ☐ |
+| ur-frequency-97 | khó |  |  | Find the mistake: How often you play video games? | you → do you | ☐ |
+| ur-frequency-98 | khó |  | ⚠ | How often do you use the computer in the classroom? | I rarely use it. | ☐ |
+| ur-frequency-99 | vừa |  |  | We sometimes ___ films on the big screen in class. | watch | ☐ |
+| ur-frequency-100 | dễ |  |  | Duc listens to the radio at weekends, but not on school days. He ___ listens to it. | sometimes | ☐ |
+
+### U1 · Hiện tại tiếp diễn (100 câu)
+
+| id | độ khó | hình | bẫy | câu hỏi | đáp án đúng | kiểm tra |
+| --- | --- | --- | --- | --- | --- | --- |
+| ur-progressive-01 | dễ |  |  | Ben is on the playground. He is riding his bike. His dog is running with him. → Which sen… | Ben is riding his bike. | ☐ |
+| ur-progressive-02 | dễ |  | ⚠ | Find the mistake: She are playing in the gym. | are → is | ☐ |
+| ur-progressive-03 | dễ |  |  | Sam ___ sleeping. He is listening to the radio. | isn’t | ☐ |
+| ur-progressive-04 | dễ |  | ⚠ | Are you using the computer? | Yes, I am. | ☐ |
+| ur-progressive-05 | dễ |  | ⚠ | Look! Tom ___ (run) to the gym. | is running | ☐ |
+| ur-progressive-06 | dễ |  |  | What is Nam doing? | He’s playing a video game. | ☐ |
+| ur-progressive-07 | dễ |  | ⚠ | I ___ reading a comic in the classroom. | am | ☐ |
+| ur-progressive-08 | dễ |  |  | What are you doing? | I’m playing a video game. | ☐ |
+| ur-progressive-09 | dễ |  | ⚠ | Mai ___ playing a video game in her room. | is | ☐ |
+| ur-progressive-10 | dễ |  |  | We ___ playing outside. We are in the language lab. | aren’t | ☐ |
+| ur-progressive-11 | dễ |  | ⚠ | The boys ___ running in the gym. | are | ☐ |
+| ur-progressive-12 | dễ |  | ⚠ | Find the mistake: I is using my tablet. | is → am | ☐ |
+| ur-progressive-13 | dễ |  |  | I ___ watching TV. I am reading a book. | am not | ☐ |
+| ur-progressive-14 | dễ |  |  | It is lunchtime. Linh is in the cafeteria. She is eating rice and chicken. → Is Linh eati… | Yes, she is. | ☐ |
+| ur-progressive-15 | dễ |  |  | Mai is in the classroom. She is writing on the whiteboard. Her friends are reading. → Whi… | Mai is writing on the whiteboard. | ☐ |
+| ur-progressive-16 | dễ |  |  | Where is Lucy eating lunch? | In the cafeteria. | ☐ |
+| ur-progressive-17 | dễ |  |  | My dad ___ using his laptop in the kitchen. | is | ☐ |
+| ur-progressive-18 | dễ |  | ⚠ | Find the mistake: They is eating in the cafeteria. | is → are | ☐ |
+| ur-progressive-19 | dễ |  | ⚠ | Mai is ___ (write) a story on the whiteboard. | writing | ☐ |
+| ur-progressive-20 | dễ |  | ⚠ | Hi! I’m Nam. Right now I ___ sitting in the classroom. I am reading a book about animals.… | am | ☐ |
+| ur-progressive-21 | vừa |  | ⚠ | Which sentence is correct? | They aren’t playing in the gym. | ☐ |
+| ur-progressive-22 | dễ |  |  | The computer ___ working. Can you help me? | isn’t | ☐ |
+| ur-progressive-23 | dễ |  |  | Look! Ben ___ jumping on the playground. | is | ☐ |
+| ur-progressive-24 | dễ |  |  | Tom is in his room. He isn’t sleeping. He is playing a video game on his laptop. → Is Tom… | No, he isn’t. | ☐ |
+| ur-progressive-25 | dễ |  |  | They ___ watching a cartoon on TV. | are | ☐ |
+| ur-progressive-26 | dễ |  | ⚠ | Which sentence is correct? | She is reading a book. | ☐ |
+| ur-progressive-27 | dễ |  |  | This is my sister, Hoa. She ___ playing with her new tablet. She is very happy. → Read an… | is | ☐ |
+| ur-progressive-28 | dễ |  |  | Is Mai reading in the classroom? | No, she isn’t. | ☐ |
+| ur-progressive-29 | dễ |  |  | Be quiet! The baby ___ sleeping. | is | ☐ |
+| ur-progressive-30 | dễ |  |  | Are the boys running in the gym? | Yes, they are. | ☐ |
+| ur-progressive-31 | dễ |  |  | What is Mai using? | A tablet. | ☐ |
+| ur-progressive-32 | dễ |  |  | Is your dad watching TV? | Yes, he is. | ☐ |
+| ur-progressive-33 | dễ |  |  | We ___ having lunch in the cafeteria. | are | ☐ |
+| ur-progressive-34 | dễ |  |  | You ___ listening to the radio with Grandpa. | are | ☐ |
+| ur-progressive-35 | dễ |  |  | We are ___ (play) a word game on the tablet. | playing | ☐ |
+| ur-progressive-36 | dễ |  |  | Lan and Mai ___ drawing pictures at their desks. | are | ☐ |
+| ur-progressive-37 | vừa |  | ⚠ | Find the mistake: We are siting in the classroom. | siting → sitting | ☐ |
+| ur-progressive-38 | dễ |  |  | Listen! Someone ___ singing in the hallway. | is | ☐ |
+| ur-progressive-39 | vừa |  | ⚠ | Find the mistake: My mom is makeing a cake. | makeing → making | ☐ |
+| ur-progressive-40 | dễ |  | ⚠ | Find the mistake: Tom playing a video game now. | playing → is playing | ☐ |
+| ur-progressive-41 | vừa |  |  | It is Monday morning. The students are in the language lab. They are listening to a song.… | No, they aren’t. | ☐ |
+| ur-progressive-42 | dễ |  |  | What is Ben doing? | He’s drawing a cat. | ☐ |
+| ur-progressive-43 | vừa |  |  | It is 8 o’clock. Dad is listening to the radio. Mom isn’t at home. Lucy is looking at her… | Lucy is looking at her cell phone. | ☐ |
+| ur-progressive-44 | vừa |  | ⚠ | The students ___ (sit) in the language lab now. | are sitting | ☐ |
+| ur-progressive-45 | vừa |  |  | My parents ___ working today. They are at home with us. | aren’t | ☐ |
+| ur-progressive-46 | dễ |  |  | Who is singing in the hallway? | Ben | ☐ |
+| ur-progressive-47 | vừa |  |  | Is it raining now? | No, it isn’t. | ☐ |
+| ur-progressive-48 | vừa |  |  | The children are in the hallway. They aren’t running. They are standing in a line. Ms. Ha… | The children are standing in a line. | ☐ |
+| ur-progressive-49 | dễ |  |  | The cat ___ sleeping on my keyboard! | is | ☐ |
+| ur-progressive-50 | vừa |  |  | Dear Mom, it is picnic day! We ___ eating in the cafeteria today. We are eating in the pa… | aren’t | ☐ |
+| ur-progressive-51 | vừa |  |  | Where are the children eating lunch? | In the cafeteria. | ☐ |
+| ur-progressive-52 | vừa |  |  | ___ the students eating in the cafeteria? | Are | ☐ |
+| ur-progressive-53 | vừa |  | ⚠ | Which sentence is correct? | Are you using the laptop? | ☐ |
+| ur-progressive-54 | vừa |  |  | It’s 4 o’clock. The boys are in the gym. They are ___ basketball. Coach Mike is watching … | playing | ☐ |
+| ur-progressive-55 | vừa |  |  | Lucy is ___ a song in the language lab. | singing | ☐ |
+| ur-progressive-56 | vừa |  |  | Find the mistake: The boys isn’t running in the hallway. | isn’t → aren’t | ☐ |
+| ur-progressive-57 | vừa |  |  | What are the children doing in the gym? | They’re dancing. | ☐ |
+| ur-progressive-58 | vừa |  | ⚠ | My mom ___ (make) noodle soup right now. | is making | ☐ |
+| ur-progressive-59 | vừa |  | ⚠ | Anna is in the gym with her friends. They are playing basketball. Anna is wearing a red T… | Yes, she is. | ☐ |
+| ur-progressive-60 | vừa |  |  | My sister isn’t ___ her homework. She’s drawing. | doing | ☐ |
+| ur-progressive-61 | vừa |  | ⚠ | Find the mistake: Is you watching TV? | Is → Are | ☐ |
+| ur-progressive-62 | vừa |  |  | What ___ Ben doing in the gym? | is | ☐ |
+| ur-progressive-63 | vừa |  | ⚠ | Peter isn’t ___ his cell phone. He is reading. | using | ☐ |
+| ur-progressive-64 | vừa |  |  | Kim and Sam are in the computer room. Kim is typing on the keyboard. Sam isn’t typing. He… | Sam is moving the mouse. | ☐ |
+| ur-progressive-65 | vừa |  | ⚠ | A: "Are you and Tom talking in the hallway?" / B: "___" | Yes, we are. | ☐ |
+| ur-progressive-66 | vừa |  |  | ___ Nam using the projector? | Is | ☐ |
+| ur-progressive-67 | khó |  | ⚠ | Which sentence is correct? | Tom and I are making a video. | ☐ |
+| ur-progressive-68 | vừa |  | ⚠ | I ___ (not / watch) TV now. I’m doing my homework. | am not watching | ☐ |
+| ur-progressive-69 | vừa |  |  | Is Tom watching TV? | No, he isn’t. | ☐ |
+| ur-progressive-70 | khó |  |  | Are Linh and Anna painting in the classroom? | No, they aren’t. They’re singing. | ☐ |
+| ur-progressive-71 | vừa |  | ⚠ | I ___ not playing games on my tablet now. | am | ☐ |
+| ur-progressive-72 | vừa |  |  | Tom and Linh ___ not talking in the hallway. | are | ☐ |
+| ur-progressive-73 | vừa |  |  | Who is using the projector? | Ms. Lan is. | ☐ |
+| ur-progressive-74 | vừa |  |  | ___ you writing on the whiteboard? | Are | ☐ |
+| ur-progressive-75 | vừa |  |  | A: "Where are you going?" / B: "I ___ going to the playground." | am | ☐ |
+| ur-progressive-76 | vừa |  |  | The TV ___ making a funny noise. Please turn it off. | is | ☐ |
+| ur-progressive-77 | khó |  | ⚠ | Find the mistake: Look! The dog is runing on the playground. | runing → running | ☐ |
+| ur-progressive-78 | khó |  |  | Find the mistake: My friends not are playing outside. | not are → are not | ☐ |
+| ur-progressive-79 | vừa |  |  | Find the mistake: Are Nam using the computer? | Are → Is | ☐ |
+| ur-progressive-80 | vừa |  |  | Find the mistake: Lucy is write on the whiteboard. | write → writing | ☐ |
+| ur-progressive-81 | khó |  |  | Our class is in the language lab. Ms. Kim is ___ a video on the screen. We are watching i… | showing | ☐ |
+| ur-progressive-82 | khó |  | ⚠ | Oh no! The dog ___ (dig) a hole near the playground. | is digging | ☐ |
+| ur-progressive-83 | vừa |  |  | Where are Anna and Kim? | In the language lab. | ☐ |
+| ur-progressive-84 | khó |  | ⚠ | Which sentence is correct? | The girls are swimming now. | ☐ |
+| ur-progressive-85 | khó |  | ⚠ | My brother and I ___ playing video games. We are doing homework. | aren’t | ☐ |
+| ur-progressive-86 | vừa |  |  | Mr. Brown is in the classroom. He is using the projector. The students are watching the s… | Yes, they are. | ☐ |
+| ur-progressive-87 | khó |  |  | Nam and his brother are at home. Nam is doing his homework on the computer. His brother i… | No, he isn’t. | ☐ |
+| ur-progressive-88 | khó |  | ⚠ | The girl with the blue glasses ___ sitting near the bookcase. | is | ☐ |
+| ur-progressive-89 | khó |  | ⚠ | What are you and your friends doing on the playground? | We’re playing tag. | ☐ |
+| ur-progressive-90 | khó |  |  | Is your cat sleeping on the laptop? | Yes, it is. | ☐ |
+| ur-progressive-91 | vừa |  |  | What is your sister doing in the language lab? | She’s listening to a story. | ☐ |
+| ur-progressive-92 | khó |  | ⚠ | Nam ___ watching TV now. He is on the playground with his friends. | isn’t | ☐ |
+| ur-progressive-93 | khó |  | ⚠ | Look! Ben ___ (get) a book from the bookcase. | is getting | ☐ |
+| ur-progressive-94 | khó |  | ⚠ | Anna and I ___ making a poster in the classroom. | are | ☐ |
+| ur-progressive-95 | khó |  |  | Find the mistake: / A: "Is she reading?" / B: "Yes, she does." | does → is | ☐ |
+| ur-progressive-96 | khó |  |  | What is Dad doing now? | He’s fixing the alarm clock. | ☐ |
+| ur-progressive-97 | khó |  | ⚠ | Find the mistake: Ben and I am listening to the radio. | am → are | ☐ |
+| ur-progressive-98 | khó |  |  | It is raining, so the students aren’t on the playground. Some are playing games in the gy… | Some students are reading in the classr… | ☐ |
+| ur-progressive-99 | khó |  |  | It ___ raining now, so the children are playing outside. | isn’t | ☐ |
+| ur-progressive-100 | vừa |  | ⚠ | The children are ___ around the playground. | running | ☐ |
+
+### U2 · Đồ ăn & đồ đựng (100 câu)
+
+| id | độ khó | hình | bẫy | câu hỏi | đáp án đúng | kiểm tra |
+| --- | --- | --- | --- | --- | --- | --- |
+| ur-food-01 | dễ |  |  | Which word do you hear? | corn | ☐ |
+| ur-food-02 | dễ |  |  | Unscramble: o - r - c - n | corn | ☐ |
+| ur-food-03 | dễ |  |  | What is this? | pineapple | ☐ |
+| ur-food-04 | dễ |  | ⚠ | Lan eats a ___ of rice with chopsticks. | bowl | ☐ |
+| ur-food-05 | dễ |  |  | How many cupcakes did Tom bake? | 15 | ☐ |
+| ur-food-06 | dễ |  |  | I drink a carton of ___ every morning. | milk | ☐ |
+| ur-food-07 | dễ |  |  | Unscramble: c - e - i - r | rice | ☐ |
+| ur-food-08 | dễ |  |  | Which word is different? | laptop | ☐ |
+| ur-food-09 | dễ |  |  | How many cupcakes are there? | three | ☐ |
+| ur-food-10 | dễ |  |  | What does Linh have for lunch? | Rice and fish. | ☐ |
+| ur-food-11 | dễ |  |  | I’m thirsty. Can I have some ___? | water | ☐ |
+| ur-food-12 | dễ |  |  | What are these? | cherries | ☐ |
+| ur-food-13 | vừa |  | ⚠ | Mai drinks a ___ of lemonade at the park. | bottle | ☐ |
+| ur-food-14 | dễ |  |  | Which food do you hear? | peas | ☐ |
+| ur-food-15 | vừa |  | ⚠ | Mom bought a ___ of milk. | carton | ☐ |
+| ur-food-16 | dễ |  |  | Unscramble: u - o - p - s | soup | ☐ |
+| ur-food-17 | vừa |  |  | Which word is different? | bottle | ☐ |
+| ur-food-18 | dễ |  | ⚠ | Mai is at the shop. She buys a carton of milk and a bag of rice. She doesn’t buy any cupc… | No, she doesn’t. | ☐ |
+| ur-food-19 | dễ |  |  | A ___ is big and yellow inside. It has a spiky skin. | pineapple | ☐ |
+| ur-food-20 | dễ |  |  | I’m hungry. I want to eat some ___. | rice | ☐ |
+| ur-food-21 | dễ |  |  | What can you see? | corn | ☐ |
+| ur-food-22 | dễ |  |  | Ben’s family has a picnic. Dad brings a box of cupcakes. Mom brings two bottles of lemona… | Ben brings potato chips. | ☐ |
+| ur-food-23 | vừa |  |  | Which word is different? | soup | ☐ |
+| ur-food-24 | dễ |  |  | Dad opens a ___ of soup. | can | ☐ |
+| ur-food-25 | dễ |  |  | Unscramble: s - a - e - p | peas | ☐ |
+| ur-food-26 | dễ |  |  | Lucy packs her lunch box. She puts in a sandwich, some cherries and a ___ of water. → Rea… | bottle | ☐ |
+| ur-food-27 | vừa |  |  | What does Anna buy? | Juice and potato chips. | ☐ |
+| ur-food-28 | vừa |  |  | ___ are small, red and round. They grow on trees. | Cherries | ☐ |
+| ur-food-29 | vừa |  |  | Cherries and pineapples are ___. | fruit | ☐ |
+| ur-food-30 | dễ |  |  | We need eggs, milk and sugar to bake ___. | cupcakes | ☐ |
+| ur-food-31 | vừa |  |  | What vegetable is this? | eggplant | ☐ |
+| ur-food-32 | dễ |  |  | Which word is different? | sausage | ☐ |
+| ur-food-33 | dễ |  |  | Which word do you hear? | bowl | ☐ |
+| ur-food-34 | vừa |  |  | Which word is different? | lemonade | ☐ |
+| ur-food-35 | vừa |  | ⚠ | There is a bowl of soup on the table. There are some sausages too. There isn’t any rice. … | No, there isn’t. | ☐ |
+| ur-food-36 | dễ |  |  | What is this? | tomato | ☐ |
+| ur-food-37 | dễ |  |  | ___ is a green vegetable with big leaves. | Spinach | ☐ |
+| ur-food-38 | dễ |  |  | What is this? | cupcake | ☐ |
+| ur-food-39 | vừa |  |  | Linh’s favorite food is chicken soup. She doesn’t like spinach. She drinks a carton of ju… | Linh drinks juice every morning. | ☐ |
+| ur-food-40 | vừa |  |  | What vegetable does Nam like? | Corn. | ☐ |
+| ur-food-41 | dễ |  |  | Which word is different? | playground | ☐ |
+| ur-food-42 | dễ |  |  | How many eggs are in the box? | 12 | ☐ |
+| ur-food-43 | vừa |  |  | Unscramble: n - o - t - r - a - c | carton | ☐ |
+| ur-food-44 | vừa |  |  | Unscramble: t - l - e - b - o - t | bottle | ☐ |
+| ur-food-45 | dễ |  |  | What is in the bowl? | rice | ☐ |
+| ur-food-46 | dễ |  |  | What color is the eggplant? | purple | ☐ |
+| ur-food-47 | vừa |  |  | How many bottles of water does Mai have? | 3 | ☐ |
+| ur-food-48 | vừa |  |  | My favorite drink is ___. It’s sweet and yellow. | lemonade | ☐ |
+| ur-food-49 | vừa |  |  | Unscramble: o - t - a - m - o - t | tomato | ☐ |
+| ur-food-50 | vừa |  |  | Unscramble: w - o - l - b | bowl | ☐ |
+| ur-food-51 | dễ |  |  | What is in the glass? | milk | ☐ |
+| ur-food-52 | vừa |  |  | Which word do you hear? | chicken | ☐ |
+| ur-food-53 | dễ |  |  | Hot ___ is good on a cold day. | soup | ☐ |
+| ur-food-54 | vừa |  |  | Spinach and peas are ___. | green | ☐ |
+| ur-food-55 | vừa |  | ⚠ | Mom needs milk for breakfast. She goes to the shop and buys a ___ of milk. → Read and com… | carton | ☐ |
+| ur-food-56 | vừa |  | ⚠ | Tom has a lunch box. In it, there are two sausages, some peas and a bottle of water. → Ar… | Yes, there are. | ☐ |
+| ur-food-57 | vừa |  |  | Where is the box of cupcakes? | On the table. | ☐ |
+| ur-food-58 | vừa |  | ⚠ | Which word do you hear? | bottle | ☐ |
+| ur-food-59 | vừa |  |  | Dad cooks two ___ and an egg for breakfast. They are long and brown. | sausages | ☐ |
+| ur-food-60 | vừa |  |  | Nam goes to the market with Grandma. They buy six tomatoes, a pineapple and some corn. Th… | They buy one pineapple. | ☐ |
+| ur-food-61 | vừa |  |  | Which word do you hear? | spinach | ☐ |
+| ur-food-62 | vừa |  | ⚠ | There’s a ___ of corn in the cupboard. Please open it. | can | ☐ |
+| ur-food-63 | dễ |  |  | What does Lucy love? | cherries | ☐ |
+| ur-food-64 | vừa |  | ⚠ | Ben opens a ___ of potato chips. | bag | ☐ |
+| ur-food-65 | vừa |  |  | What is this? | a bowl | ☐ |
+| ur-food-66 | dễ |  |  | What food is this? | chicken | ☐ |
+| ur-food-67 | dễ |  |  | We eat soup with a ___. | spoon | ☐ |
+| ur-food-68 | vừa |  | ⚠ | What is this? | a bottle | ☐ |
+| ur-food-69 | vừa |  |  | Lemonade is a cold ___. | drink | ☐ |
+| ur-food-70 | vừa |  |  | Which word is different? | cupcake | ☐ |
+| ur-food-71 | vừa |  | ⚠ | What is this? | a can | ☐ |
+| ur-food-72 | vừa |  |  | How many tomatoes did Grandma buy? | 14 | ☐ |
+| ur-food-73 | khó |  |  | Which word is different? | peas | ☐ |
+| ur-food-74 | khó |  |  | Unscramble: r - y - h - e - c - r | cherry | ☐ |
+| ur-food-75 | dễ |  |  | Which word is different? | tomato | ☐ |
+| ur-food-76 | vừa |  | ⚠ | What are these? | tomatoes | ☐ |
+| ur-food-77 | khó |  | ⚠ | Lucy loves fruit. She eats cherries every day. She doesn’t like eggplant, but she likes c… | Yes, she does. | ☐ |
+| ur-food-78 | khó |  |  | Grandpa grows ___. The plants are tall, and the food is yellow. | corn | ☐ |
+| ur-food-79 | khó |  |  | Unscramble: c - h - n - i - p - a - s | spinach | ☐ |
+| ur-food-80 | vừa |  |  | Which word is different? | chicken | ☐ |
+| ur-food-81 | khó |  |  | Anna has a party. There are twelve cupcakes and a bowl of cherries on the table. There is… | There is some water. | ☐ |
+| ur-food-82 | dễ |  |  | What does Dad cook on Sunday? | sausages | ☐ |
+| ur-food-83 | khó |  |  | Peas, spinach and eggplants are all ___. | vegetables | ☐ |
+| ur-food-84 | khó |  |  | Nam’s favorite vegetable is ___. It’s long and purple. His sister likes yellow corn. → Re… | eggplant | ☐ |
+| ur-food-85 | khó |  |  | How many cans of corn are on the shelf? | 17 | ☐ |
+| ur-food-86 | dễ |  |  | What can you see? | bags | ☐ |
+| ur-food-87 | khó |  |  | What does Lan want? | lemonade | ☐ |
+| ur-food-88 | khó |  |  | Unscramble: k - a - c - e - p - u - c | cupcake | ☐ |
+| ur-food-89 | vừa |  | ⚠ | What can you see? | cherries | ☐ |
+| ur-food-90 | khó |  |  | It’s small, round and green, but it isn’t fruit. It’s a ___. | pea | ☐ |
+| ur-food-91 | vừa |  |  | What is in the pot? | soup | ☐ |
+| ur-food-92 | vừa |  | ⚠ | Ben opens a ___ of juice and puts in a straw. | carton | ☐ |
+| ur-food-93 | khó |  |  | Unscramble: g - a - s - u - s - e - a | sausage | ☐ |
+| ur-food-94 | khó |  | ⚠ | Which word is different? | rice | ☐ |
+| ur-food-95 | khó |  |  | Mai doesn’t eat meat, so she doesn’t eat ___. | sausages | ☐ |
+| ur-food-96 | khó |  |  | Which word do you hear? | bag | ☐ |
+| ur-food-97 | khó |  |  | Mom can’t carry all the food. She puts the cans in a big ___. | bag | ☐ |
+| ur-food-98 | khó |  |  | What does Grandpa drink on Sundays? | Lemonade. | ☐ |
+| ur-food-99 | khó |  | ⚠ | Which word is different? | milk | ☐ |
+| ur-food-100 | khó |  |  | What are these? | fruit | ☐ |
+
+### U2 · some, any, many, much (100 câu)
+
+| id | độ khó | hình | bẫy | câu hỏi | đáp án đúng | kiểm tra |
+| --- | --- | --- | --- | --- | --- | --- |
+| ur-quantifiers-01 | dễ |  | ⚠ | How ___ cupcakes do you want? | many | ☐ |
+| ur-quantifiers-02 | dễ |  |  | Tom has ___ bag of potato chips. | a | ☐ |
+| ur-quantifiers-03 | khó |  |  | There is a lot of ___ on my plate. | spinach | ☐ |
+| ur-quantifiers-04 | dễ |  |  | Find the mistake: How much cupcakes do you have? | much → many | ☐ |
+| ur-quantifiers-05 | dễ |  |  | There is a bottle of lemonade and some tomatoes in Mai’s fridge. There isn’t any spinach.… | No, there isn’t. | ☐ |
+| ur-quantifiers-06 | dễ |  | ⚠ | How ___ rice is in the bowl? | much | ☐ |
+| ur-quantifiers-07 | dễ |  |  | How ___ tomatoes are there? | many | ☐ |
+| ur-quantifiers-08 | dễ |  |  | Kate has three ___ of lemonade. | bottles | ☐ |
+| ur-quantifiers-09 | dễ |  |  | Find the mistake: How many rice is in the bag? | many → much | ☐ |
+| ur-quantifiers-10 | dễ |  |  | Tom has a box of cupcakes. There are six cupcakes in the box. He gives two to Ben. → Are … | Yes, there are. | ☐ |
+| ur-quantifiers-11 | dễ |  | ⚠ | I don’t have ___ spinach. | much | ☐ |
+| ur-quantifiers-12 | vừa |  | ⚠ | There ___ any soup in the bowl. | isn’t | ☐ |
+| ur-quantifiers-13 | dễ |  |  | How many cupcakes are there? | There are six cupcakes. | ☐ |
+| ur-quantifiers-14 | dễ |  |  | Find the mistake: I have three cherrys. | cherrys → cherries | ☐ |
+| ur-quantifiers-15 | vừa |  |  | Lucy and her dad go shopping. They buy a bag of rice, a can of corn and a lot of cherries… | No, they don’t. | ☐ |
+| ur-quantifiers-16 | dễ |  | ⚠ | We don’t have ___ sausages. | many | ☐ |
+| ur-quantifiers-17 | vừa |  |  | There ___ any sausages on the plate. | aren’t | ☐ |
+| ur-quantifiers-18 | dễ |  |  | How much soup is there? | There is a bowl of soup. | ☐ |
+| ur-quantifiers-19 | dễ |  |  | Find the mistake: Is there any peas in the bowl? | Is → Are | ☐ |
+| ur-quantifiers-20 | vừa |  |  | There is a big bowl of soup on the table. There is a lot of chicken in the soup, but ther… | No, there aren’t. | ☐ |
+| ur-quantifiers-21 | dễ |  | ⚠ | ___ there any lemonade in the bottle? | Is | ☐ |
+| ur-quantifiers-22 | vừa |  |  | Nam drinks ___ lemonade. He drinks it every day! | a lot of | ☐ |
+| ur-quantifiers-23 | dễ |  | ⚠ | Are there any cherries in the box? | Yes, there are. | ☐ |
+| ur-quantifiers-24 | vừa |  | ⚠ | Find the mistake: We don’t have some spinach. | some → any | ☐ |
+| ur-quantifiers-25 | khó |  |  | Linh has a party today. She has a lot of lemonade and potato chips. She doesn’t have much… | No, she doesn’t. | ☐ |
+| ur-quantifiers-26 | dễ |  | ⚠ | ___ there any tomatoes in the fridge? | Are | ☐ |
+| ur-quantifiers-27 | khó |  | ⚠ | We don’t need ___ rice. One small bowl is OK. | much | ☐ |
+| ur-quantifiers-28 | dễ |  | ⚠ | Is there any lemonade? | No, there isn’t. | ☐ |
+| ur-quantifiers-29 | vừa |  | ⚠ | Find the mistake: She doesn’t eat many soup. | many → much | ☐ |
+| ur-quantifiers-30 | khó |  |  | Nam’s lunch box has one sausage, a lot of rice and some spinach. Nam doesn’t like eggplan… | No, there isn’t. | ☐ |
+| ur-quantifiers-31 | dễ |  |  | Mai has ___ pineapples. | some | ☐ |
+| ur-quantifiers-32 | dễ |  |  | I can see three ___ on the table. | tomatoes | ☐ |
+| ur-quantifiers-33 | vừa |  | ⚠ | A: "Do you have any sausages?" / B: "___" | No, I don’t have any. | ☐ |
+| ur-quantifiers-34 | vừa |  | ⚠ | Find the mistake: There is a lot of tomatoes. | is → are | ☐ |
+| ur-quantifiers-35 | vừa |  |  | Anna’s mom buys three cartons of milk, two cans of peas and one bag of rice. → Which sent… | She buys two cans of peas. | ☐ |
+| ur-quantifiers-36 | dễ |  |  | There is ___ corn in the can. | some | ☐ |
+| ur-quantifiers-37 | dễ |  |  | Lucy has five ___ in her basket. | cherries | ☐ |
+| ur-quantifiers-38 | vừa |  |  | How many bags of rice do you need? | Two bags, please. | ☐ |
+| ur-quantifiers-39 | vừa |  |  | Find the mistake: Are there any lemonade in the fridge? | Are → Is | ☐ |
+| ur-quantifiers-40 | vừa |  |  | Sam likes fruit. He eats a lot of pineapple. He doesn’t eat many cherries, and he doesn’t… | Sam doesn’t eat much spinach. | ☐ |
+| ur-quantifiers-41 | dễ |  |  | Are there ___ peas on your plate? | any | ☐ |
+| ur-quantifiers-42 | dễ |  |  | Mom buys a ___ of lemonade at the shop. | bottle | ☐ |
+| ur-quantifiers-43 | vừa |  |  | How much corn is in the can? | There is a lot of corn. | ☐ |
+| ur-quantifiers-44 | vừa |  |  | Find the mistake: My mom buys two bag of rice. | bag → bags | ☐ |
+| ur-quantifiers-45 | khó |  |  | Kate’s picnic basket has four sausages, ten cherries and one bottle of lemonade. There is… | There are ten cherries. | ☐ |
+| ur-quantifiers-46 | vừa |  |  | Is there ___ soup in the pot? | any | ☐ |
+| ur-quantifiers-47 | dễ |  |  | I eat a ___ of soup for lunch. | bowl | ☐ |
+| ur-quantifiers-48 | vừa |  |  | Is there any spinach in the soup? | Yes, there is some. | ☐ |
+| ur-quantifiers-49 | vừa |  |  | Find the mistake: How many sausage are on the plate? | sausage → sausages | ☐ |
+| ur-quantifiers-50 | khó |  |  | Grandma bakes twelve cupcakes. Jack eats two and Mia eats three. Grandma doesn’t bake any… | There are seven cupcakes now. | ☐ |
+| ur-quantifiers-51 | vừa |  | ⚠ | Ben doesn’t eat ___ potato chips. | any | ☐ |
+| ur-quantifiers-52 | dễ |  |  | Ben buys a ___ of potato chips. | bag | ☐ |
+| ur-quantifiers-53 | vừa |  | ⚠ | Are there any potatoes in the bag? | No, there aren’t any. | ☐ |
+| ur-quantifiers-54 | khó |  | ⚠ | Find the mistake: There aren’t much cupcakes in the box. | much → many | ☐ |
+| ur-quantifiers-55 | dễ |  | ⚠ | Hi Mom! There isn’t ___ milk in the fridge. Can you buy a carton, please? Lan → Read and … | any | ☐ |
+| ur-quantifiers-56 | vừa |  | ⚠ | There ___ a lot of rice in the bag. | is | ☐ |
+| ur-quantifiers-57 | dễ |  |  | Can you open this ___ of corn? | can | ☐ |
+| ur-quantifiers-58 | dễ |  |  | How many pineapples does Lan have? | She has two pineapples. | ☐ |
+| ur-quantifiers-59 | vừa |  |  | Find the mistake: Do you want a bottle of lemonades? | lemonades → lemonade | ☐ |
+| ur-quantifiers-60 | vừa |  |  | Shopping list: a bottle of lemonade, two bags of rice, three ___ of corn. → Read and comp… | cans | ☐ |
+| ur-quantifiers-61 | vừa |  | ⚠ | There ___ a lot of cherries in the bowl. | are | ☐ |
+| ur-quantifiers-62 | dễ |  |  | Grandma gives us a ___ of cupcakes. | box | ☐ |
+| ur-quantifiers-63 | khó |  | ⚠ | A: "Can I have some cherries, please?" / B: "___" | Sorry, there aren’t any. | ☐ |
+| ur-quantifiers-64 | khó |  |  | Find the mistake: Is there many soup in the pot? | many → any | ☐ |
+| ur-quantifiers-65 | vừa |  | ⚠ | Dear Ben, come to my party! We have a lot of cupcakes, but we don’t have ___ lemonade. Pl… | much | ☐ |
+| ur-quantifiers-66 | vừa |  |  | I have ___ lemonade in my bottle. | some | ☐ |
+| ur-quantifiers-67 | dễ |  |  | Dad puts four ___ in the bag. | potatoes | ☐ |
+| ur-quantifiers-68 | vừa |  |  | How much lemonade do you drink? | A bottle every day. | ☐ |
+| ur-quantifiers-69 | khó |  |  | Find the mistake: How much bowls of soup do you want? | much → many | ☐ |
+| ur-quantifiers-70 | dễ |  |  | Tim: How ___ cherries do you want? / Zoe: Ten, please! → Read and complete. | many | ☐ |
+| ur-quantifiers-71 | vừa |  |  | Linh doesn’t want ___ corn. | any | ☐ |
+| ur-quantifiers-72 | vừa |  |  | There aren’t many ___ in the bowl. | peas | ☐ |
+| ur-quantifiers-73 | khó |  |  | How many eggplants are in the basket? | There aren’t any. | ☐ |
+| ur-quantifiers-74 | vừa |  |  | How much rice does Linh need? | two bags | ☐ |
+| ur-quantifiers-75 | khó |  |  | Look in the kitchen. There ___ any eggplants, but there is some corn. → Read and complete. | aren’t | ☐ |
+| ur-quantifiers-76 | vừa |  | ⚠ | How ___ bottles of lemonade do we need? | many | ☐ |
+| ur-quantifiers-77 | vừa |  |  | I don’t drink much ___. | lemonade | ☐ |
+| ur-quantifiers-78 | dễ |  |  | Is there any rice in the bowl? | Yes, there is. | ☐ |
+| ur-quantifiers-79 | vừa |  |  | Are there any cherries? | No, there aren’t. | ☐ |
+| ur-quantifiers-80 | dễ |  |  | Which sentence is correct? | I have a lot of cherries. | ☐ |
+| ur-quantifiers-81 | khó |  | ⚠ | How ___ chicken soup is left? | much | ☐ |
+| ur-quantifiers-82 | vừa |  |  | How many ___ are in the box? | cupcakes | ☐ |
+| ur-quantifiers-83 | dễ |  |  | What does Mai want for lunch? | a bowl of soup | ☐ |
+| ur-quantifiers-84 | khó |  |  | What does Nam buy? | a can of corn | ☐ |
+| ur-quantifiers-85 | vừa |  | ⚠ | Which sentence is correct? | How much soup do you want? | ☐ |
+| ur-quantifiers-86 | khó |  | ⚠ | How ___ cans of corn are on the shelf? | many | ☐ |
+| ur-quantifiers-87 | vừa |  |  | How much ___ do you want? | rice | ☐ |
+| ur-quantifiers-88 | dễ |  |  | How many cupcakes does Tom have? | He has twelve. | ☐ |
+| ur-quantifiers-89 | khó |  |  | How many tomatoes are there? | There are four. | ☐ |
+| ur-quantifiers-90 | vừa |  | ⚠ | Which sentence is correct? | There aren’t any tomatoes. | ☐ |
+| ur-quantifiers-91 | khó |  | ⚠ | There isn’t ___ spinach, but there are some peas. | any | ☐ |
+| ur-quantifiers-92 | vừa |  |  | How many ___ of soup do we need? | cans | ☐ |
+| ur-quantifiers-93 | dễ |  |  | What is in the fridge? | some lemonade | ☐ |
+| ur-quantifiers-94 | dễ |  |  | Ben has a bag of potato chips and a bottle of lemonade. He doesn’t have any cupcakes. → W… | Ben has a bottle of lemonade. | ☐ |
+| ur-quantifiers-95 | khó |  |  | Which sentence is correct? | Is there any corn in the can? | ☐ |
+| ur-quantifiers-96 | khó |  |  | We have ___ cupcakes, but we don’t have much lemonade. | a lot of | ☐ |
+| ur-quantifiers-97 | dễ |  |  | We need two ___ of rice for the party. | bags | ☐ |
+| ur-quantifiers-98 | vừa |  |  | What doesn’t Ben have? | corn | ☐ |
+| ur-quantifiers-99 | vừa |  |  | There are a lot of cherries in the bowl. There aren’t any pineapples. There is some soup … | There is some soup in the pot. | ☐ |
+| ur-quantifiers-100 | khó |  |  | Which sentence is correct? | We don’t have much rice, but we have a … | ☐ |
+
+### U3 · Thiên nhiên & con vật (100 câu)
+
+| id | độ khó | hình | bẫy | câu hỏi | đáp án đúng | kiểm tra |
+| --- | --- | --- | --- | --- | --- | --- |
+| ur-nature-animals-01 | dễ |  |  | Which word do you hear? | duck | ☐ |
+| ur-nature-animals-02 | dễ |  |  | How many ducks were on the lake? | 6 | ☐ |
+| ur-nature-animals-03 | dễ |  |  | Where was Linh yesterday? | at the beach | ☐ |
+| ur-nature-animals-04 | dễ |  |  | What animal is this? | bear | ☐ |
+| ur-nature-animals-05 | dễ |  |  | A duck can swim on the ___. | lake | ☐ |
+| ur-nature-animals-06 | dễ |  |  | Which word is different? | lake | ☐ |
+| ur-nature-animals-07 | dễ |  |  | We swam in the ___ and saw big waves. | ocean | ☐ |
+| ur-nature-animals-08 | dễ |  |  | Unscramble: c - u - d - k | duck | ☐ |
+| ur-nature-animals-09 | dễ |  | ⚠ | Last summer, Lucy was at the beach with her family. The water was warm. There were many s… | Yes, it was. | ☐ |
+| ur-nature-animals-10 | dễ |  |  | This is Max. He is a brown bear. He lives in a forest. He has thick fur. → Which sentence… | Max lives in a forest. | ☐ |
+| ur-nature-animals-11 | dễ |  | ⚠ | I am a bird. I have white ___ and a long neck. I swim on the lake. I am a swan. → Read an… | feathers | ☐ |
+| ur-nature-animals-12 | dễ |  |  | What covers a snake’s body? | scales | ☐ |
+| ur-nature-animals-13 | dễ |  |  | What is this? | duck | ☐ |
+| ur-nature-animals-14 | dễ |  |  | There are many tall trees in the ___. | forest | ☐ |
+| ur-nature-animals-15 | dễ |  |  | I can see a ___. | swan | ☐ |
+| ur-nature-animals-16 | dễ |  |  | Which one is different? | penguin | ☐ |
+| ur-nature-animals-17 | dễ |  |  | Unscramble: r - a - e - b | bear | ☐ |
+| ur-nature-animals-18 | dễ |  | ⚠ | Birds have ___ on their wings. | feathers | ☐ |
+| ur-nature-animals-19 | dễ |  |  | What bird is this? | swan | ☐ |
+| ur-nature-animals-20 | dễ |  |  | Nam built a sandcastle on the ___. | beach | ☐ |
+| ur-nature-animals-21 | dễ |  |  | Which word does not belong? | laptop | ☐ |
+| ur-nature-animals-22 | dễ |  |  | Which animal do you hear? | snake | ☐ |
+| ur-nature-animals-23 | dễ |  |  | Unscramble: n - w - a - s | swan | ☐ |
+| ur-nature-animals-24 | dễ |  |  | How many swans were on the river? | 12 | ☐ |
+| ur-nature-animals-25 | vừa |  | ⚠ | What did the bear have? | brown fur | ☐ |
+| ur-nature-animals-26 | dễ |  |  | What does a bear have on its body? | fur | ☐ |
+| ur-nature-animals-27 | dễ |  | ⚠ | A bear has thick brown ___. | fur | ☐ |
+| ur-nature-animals-28 | dễ |  |  | Which word do you hear? | penguin | ☐ |
+| ur-nature-animals-29 | dễ |  |  | A ___ has a long body and no legs. | snake | ☐ |
+| ur-nature-animals-30 | dễ |  |  | What animal is this? | snake | ☐ |
+| ur-nature-animals-31 | dễ |  |  | Which word is different? | cupcake | ☐ |
+| ur-nature-animals-32 | vừa |  | ⚠ | One hundred years ago, the glacier was very big. Now it is small. The ice is melting. → W… | No, it wasn’t. | ☐ |
+| ur-nature-animals-33 | vừa |  |  | Mai went to Ha Long Bay last year. There were many small islands in the sea. The water wa… | The water was blue. | ☐ |
+| ur-nature-animals-34 | dễ |  |  | Unscramble: e - k - a - l | lake | ☐ |
+| ur-nature-animals-35 | vừa |  |  | How high was the waterfall? | 80 meters | ☐ |
+| ur-nature-animals-36 | dễ |  |  | A ___ is very hot and dry. It has lots of sand. | desert | ☐ |
+| ur-nature-animals-37 | vừa |  |  | Penguins are birds, but they can’t fly. Many penguins live in very cold places. They swim… | ocean | ☐ |
+| ur-nature-animals-38 | vừa |  |  | Who was at the waterfall? | Anna and her dad | ☐ |
+| ur-nature-animals-39 | dễ |  |  | Where can this bird swim? | lake | ☐ |
+| ur-nature-animals-40 | vừa |  | ⚠ | Kim has a pet chameleon. His name is Leo. Leo has scales, not fur. He was green yesterday… | Leo was green yesterday. | ☐ |
+| ur-nature-animals-41 | vừa |  |  | How many penguins were on the ice? | 15 | ☐ |
+| ur-nature-animals-42 | vừa |  | ⚠ | Yesterday, Nam and Ben were at the lake. They saw two swans and a duck. The swans were wh… | No, they weren’t. | ☐ |
+| ur-nature-animals-43 | khó |  |  | Last week, Tom’s class was at a waterfall in a valley. The water was cold. There weren’t … | There were some ducks on the river. | ☐ |
+| ur-nature-animals-44 | khó |  |  | Where were the ducks? | on the river | ☐ |
+| ur-nature-animals-45 | vừa |  |  | Where does this animal live? | desert | ☐ |
+| ur-nature-animals-46 | vừa |  |  | Last year, Linh’s family was in the mountains. They walked to a big ___. The water fell f… | waterfall | ☐ |
+| ur-nature-animals-47 | khó |  | ⚠ | Anna’s family was in the desert last week. It was hot in the day, but it wasn’t hot at ni… | Yes, it was. | ☐ |
+| ur-nature-animals-48 | dễ |  |  | What is this? | penguin | ☐ |
+| ur-nature-animals-49 | dễ |  |  | The ___ was black and white. It lived on the ice. | penguin | ☐ |
+| ur-nature-animals-50 | dễ |  |  | Which word do you hear? | beach | ☐ |
+| ur-nature-animals-51 | vừa |  |  | Which word is different? | bear | ☐ |
+| ur-nature-animals-52 | dễ |  |  | Unscramble: k - a - n - e - s | snake | ☐ |
+| ur-nature-animals-53 | vừa |  |  | What covers this animal’s body? | feathers | ☐ |
+| ur-nature-animals-54 | vừa |  |  | We climbed the ___. It was very high. | mountain | ☐ |
+| ur-nature-animals-55 | vừa |  | ⚠ | Snakes don’t have fur. They have ___. | scales | ☐ |
+| ur-nature-animals-56 | vừa |  |  | Which word do you hear? | waterfall | ☐ |
+| ur-nature-animals-57 | vừa |  |  | Which animal is different? | snake | ☐ |
+| ur-nature-animals-58 | vừa |  |  | Unscramble: g - n - u - i - p - e - n | penguin | ☐ |
+| ur-nature-animals-59 | dễ |  |  | Where is this? | beach | ☐ |
+| ur-nature-animals-60 | vừa |  |  | The ___ was between two big mountains. | valley | ☐ |
+| ur-nature-animals-61 | vừa |  |  | Which word do you hear? | mountain | ☐ |
+| ur-nature-animals-62 | dễ |  |  | What place is this? | desert | ☐ |
+| ur-nature-animals-63 | vừa |  |  | There was a lot of ice on the ___. | glacier | ☐ |
+| ur-nature-animals-64 | vừa |  |  | A ___ can change its color. | chameleon | ☐ |
+| ur-nature-animals-65 | vừa |  |  | Unscramble: s - e - r - t - e - d | desert | ☐ |
+| ur-nature-animals-66 | vừa |  |  | Which one does not belong? | mountain | ☐ |
+| ur-nature-animals-67 | vừa |  |  | Which word do you hear? | river | ☐ |
+| ur-nature-animals-68 | vừa |  |  | Which word is different? | scales | ☐ |
+| ur-nature-animals-69 | vừa |  |  | Water falls down from the rocks at the ___. | waterfall | ☐ |
+| ur-nature-animals-70 | khó |  |  | How many swans did Sam see? | 30 | ☐ |
+| ur-nature-animals-71 | vừa |  |  | Unscramble: s - a - n - d - i - l | island | ☐ |
+| ur-nature-animals-72 | khó |  | ⚠ | What color was Tom’s snake? | yellow | ☐ |
+| ur-nature-animals-73 | khó |  | ⚠ | What covers a penguin’s body? | feathers | ☐ |
+| ur-nature-animals-74 | vừa |  |  | A ___ is a big white bird with a long neck. | swan | ☐ |
+| ur-nature-animals-75 | dễ |  |  | What can you see? | island | ☐ |
+| ur-nature-animals-76 | vừa |  |  | The ___ was long. It went down to the ocean. | river | ☐ |
+| ur-nature-animals-77 | vừa |  |  | Where is this? | ocean | ☐ |
+| ur-nature-animals-78 | vừa |  |  | Mai saw a ___ in a tree. It was green, then brown. | chameleon | ☐ |
+| ur-nature-animals-79 | vừa |  |  | Which animal do you hear? | chameleon | ☐ |
+| ur-nature-animals-80 | vừa |  |  | Which one is different? | chameleon | ☐ |
+| ur-nature-animals-81 | vừa |  |  | Unscramble: l - e - y - v - l - a | valley | ☐ |
+| ur-nature-animals-82 | vừa |  |  | What is this? | mountain | ☐ |
+| ur-nature-animals-83 | vừa |  |  | The ___ was small and quiet. Two ducks swam on it. | lake | ☐ |
+| ur-nature-animals-84 | vừa |  |  | Which word do you hear? | feathers | ☐ |
+| ur-nature-animals-85 | khó |  | ⚠ | Which animal is different? | bear | ☐ |
+| ur-nature-animals-86 | khó |  |  | Unscramble: t - n - o - u - m - i - a - n | mountain | ☐ |
+| ur-nature-animals-87 | khó |  |  | We went to the ___ by boat. There was water all around it. | island | ☐ |
+| ur-nature-animals-88 | vừa |  |  | What place is this? | forest | ☐ |
+| ur-nature-animals-89 | khó |  |  | The ___ was like a big river of ice. It moved very slowly down the mountain. | glacier | ☐ |
+| ur-nature-animals-90 | khó |  |  | Which word do you hear? | glacier | ☐ |
+| ur-nature-animals-91 | khó |  | ⚠ | Which animal is different? | penguin | ☐ |
+| ur-nature-animals-92 | khó |  |  | Unscramble: c - a - l - g - r - e - i | glacier | ☐ |
+| ur-nature-animals-93 | khó |  | ⚠ | A chameleon isn’t a bird, and it doesn’t have fur. It has ___. | scales | ☐ |
+| ur-nature-animals-94 | khó |  |  | Which word does not belong? | desert | ☐ |
+| ur-nature-animals-95 | khó |  |  | Unscramble: n - o - e - l - e - m - a - h - c | chameleon | ☐ |
+| ur-nature-animals-96 | vừa |  |  | What can you see? | ducks | ☐ |
+| ur-nature-animals-97 | khó |  |  | Which place do you hear? | valley | ☐ |
+| ur-nature-animals-98 | khó |  |  | The ___ was hot. There wasn’t any water there. | desert | ☐ |
+| ur-nature-animals-99 | khó |  |  | I can see two ___. | swans | ☐ |
+| ur-nature-animals-100 | khó |  | ⚠ | Swans and ducks have ___ on their bodies, but bears have fur. | feathers | ☐ |
+
+### U3 · Quá khứ của BE (was/were) (100 câu)
+
+| id | độ khó | hình | bẫy | câu hỏi | đáp án đúng | kiểm tra |
+| --- | --- | --- | --- | --- | --- | --- |
+| ur-was-were-01 | dễ |  |  | The river ___ very clean 100 years ago. | was | ☐ |
+| ur-was-were-02 | vừa |  | ⚠ | My sister and I ___ at the waterfall yesterday. | were | ☐ |
+| ur-was-were-03 | dễ |  |  | Was the bear big? | Yes, it was. | ☐ |
+| ur-was-were-04 | vừa |  |  | Which sentence is correct? | I wasn’t at the lake yesterday. | ☐ |
+| ur-was-were-05 | dễ |  |  | The ducks ___ at the lake yesterday. They were at the river. | weren’t | ☐ |
+| ur-was-were-06 | vừa |  |  | The swan ___ in the water yesterday. It was on the grass. | wasn’t | ☐ |
+| ur-was-were-07 | vừa |  |  | Nam was at the beach yesterday. The water was cold, so he wasn’t in the sea. He was on th… | No, he wasn’t. | ☐ |
+| ur-was-were-08 | vừa |  |  | Was your dad on the mountain last week? | No, he wasn’t. | ☐ |
+| ur-was-were-09 | vừa |  | ⚠ | Find the mistake: The bear is in the cave yesterday. | is → was | ☐ |
+| ur-was-were-10 | dễ |  |  | Find the mistake: The penguin were on the ice. | were → was | ☐ |
+| ur-was-were-11 | vừa |  |  | Last weekend, my friends and I ___ at the river. We were very happy. → Read and complete. | were | ☐ |
+| ur-was-were-12 | vừa |  |  | There ___ many swans on the lake last week. | were | ☐ |
+| ur-was-were-13 | dễ |  |  | Two swans ___ (be) on the lake yesterday. | were | ☐ |
+| ur-was-were-14 | vừa |  | ⚠ | My friends ___ (be) on the island last summer. | were | ☐ |
+| ur-was-were-15 | dễ |  | ⚠ | The penguins ___ on the ice yesterday. | were | ☐ |
+| ur-was-were-16 | vừa |  |  | A: "___ were the penguins yesterday?" / B: "They were on the ice." | Where | ☐ |
+| ur-was-were-17 | vừa |  |  | Which animals were Ben’s favorite? | Penguins. | ☐ |
+| ur-was-were-18 | dễ |  |  | Where was Mai yesterday? | At the beach. | ☐ |
+| ur-was-were-19 | dễ |  |  | I ___ at the beach yesterday. I was at home. | wasn’t | ☐ |
+| ur-was-were-20 | vừa |  |  | Find the mistake: My brothers wasn’t at the beach. | wasn’t → weren’t | ☐ |
+| ur-was-were-21 | dễ |  |  | Tom was at the lake on Saturday. There were two swans and a duck on the water. → Which se… | There were two swans. | ☐ |
+| ur-was-were-22 | khó |  | ⚠ | Were Tom and Ben at the lake yesterday? | No, they weren’t. | ☐ |
+| ur-was-were-23 | khó |  | ⚠ | Find the mistake: Yesterday, Mai and Nam was at the river. | was → were | ☐ |
+| ur-was-were-24 | khó |  |  | Hi, I’m Kim. I was on a mountain last summer. It was cold at the top. There was a glacier… | No, there weren’t. | ☐ |
+| ur-was-were-25 | dễ |  |  | Were the ducks in the river? | No, they weren’t. | ☐ |
+| ur-was-were-26 | vừa |  |  | Yesterday, Leo and Max were in the desert. It was very hot. They were thirsty. A small sn… | The snake was under a rock. | ☐ |
+| ur-was-were-27 | khó |  |  | Lucy and Mai ___ (not be) at the beach last weekend. | weren’t | ☐ |
+| ur-was-were-28 | khó |  | ⚠ | Sam: Where ___ you last Sunday? / Anna: I was on the mountain with my dad. → Read and com… | were | ☐ |
+| ur-was-were-29 | khó |  | ⚠ | The island ___ very quiet 100 years ago, but now it is busy. | was | ☐ |
+| ur-was-were-30 | dễ |  |  | I ___ at the beach last week. | was | ☐ |
+| ur-was-were-31 | vừa |  |  | Where was Linh yesterday? | At the waterfall. | ☐ |
+| ur-was-were-32 | dễ |  |  | Where were you yesterday? | I was at the beach. | ☐ |
+| ur-was-were-33 | khó |  |  | A: "Were you and Linh in the forest?" / B: "No, we ___." | weren’t | ☐ |
+| ur-was-were-34 | dễ |  |  | ___ you on the mountain last week? | Were | ☐ |
+| ur-was-were-35 | vừa |  | ⚠ | Were you at the waterfall, Linh? | Yes, I was. | ☐ |
+| ur-was-were-36 | dễ |  |  | We ___ in the forest yesterday. | were | ☐ |
+| ur-was-were-37 | khó |  | ⚠ | Which sentence is correct? | Where was the snake yesterday? | ☐ |
+| ur-was-were-38 | vừa |  |  | Find the mistake: Was the snakes long? | Was → Were | ☐ |
+| ur-was-were-39 | vừa |  |  | ___ the penguins hungry yesterday? | Were | ☐ |
+| ur-was-were-40 | dễ |  |  | Nam ___ (be) at the river last Sunday. | was | ☐ |
+| ur-was-were-41 | dễ |  | ⚠ | Find the mistake: The ducks was in the river yesterday. | was → were | ☐ |
+| ur-was-were-42 | dễ |  |  | Which sentence is correct? | The penguins were cold. | ☐ |
+| ur-was-were-43 | vừa |  |  | A: "___ was the weather at the beach?" / B: "It was hot and sunny." | How | ☐ |
+| ur-was-were-44 | dễ |  |  | How was the weather on the island? | Hot and sunny. | ☐ |
+| ur-was-were-45 | dễ |  |  | Look at this old photo. 100 years ago, the river was wide and clean. Now it is small and … | Yes, it was. | ☐ |
+| ur-was-were-46 | vừa |  | ⚠ | Today the forest is small, but 50 years ago it ___ very big. | was | ☐ |
+| ur-was-were-47 | khó |  | ⚠ | There is a big forest near my town. 100 years ago, there were many bears in it. Now there… | There were bears in the forest 100 year… | ☐ |
+| ur-was-were-48 | dễ |  |  | A: "Were the snakes long?" / B: "Yes, they ___." | were | ☐ |
+| ur-was-were-49 | dễ |  |  | How was the weather yesterday? | It was rainy. | ☐ |
+| ur-was-were-50 | vừa |  |  | How was the trip to the island? | It was great! | ☐ |
+| ur-was-were-51 | dễ |  |  | Find the mistake: I were at the lake last week. | were → was | ☐ |
+| ur-was-were-52 | khó |  | ⚠ | Find the mistake: Where was you last Sunday? | was → were | ☐ |
+| ur-was-were-53 | dễ |  |  | The bear ___ in its cave last night. | was | ☐ |
+| ur-was-were-54 | vừa |  |  | Last week, Lucy and her brother were at the zoo. The snakes were long and the penguins we… | Yes, they were. | ☐ |
+| ur-was-were-55 | dễ |  |  | The ducks ___ on the river two hours ago. | were | ☐ |
+| ur-was-were-56 | dễ |  |  | Hoa was at the waterfall last week. The water was cold, but Hoa was happy. → Which senten… | Hoa was happy. | ☐ |
+| ur-was-were-57 | dễ |  |  | Dear Grandma, / I ___ at the beach yesterday. It was fun! / Love, Mai → Read and complete. | was | ☐ |
+| ur-was-were-58 | vừa |  |  | A: "___ was your favorite animal at the zoo?" / B: "The chameleon!" | What | ☐ |
+| ur-was-were-59 | dễ |  |  | What animal was in the river? | A duck. | ☐ |
+| ur-was-were-60 | vừa |  |  | A: "Where were you on Saturday, Nam?" / B: "I ___ at the waterfall." | was | ☐ |
+| ur-was-were-61 | dễ |  |  | A: "Was Lucy at the river?" / B: "No, she ___." | wasn’t | ☐ |
+| ur-was-were-62 | dễ |  |  | Find the mistake: We was in the forest yesterday. | was → were | ☐ |
+| ur-was-were-63 | dễ |  |  | There was a glacier here 100 years ___. | ago | ☐ |
+| ur-was-were-64 | vừa |  |  | Who was at the beach with you? | My cousin Mai. | ☐ |
+| ur-was-were-65 | vừa |  |  | The snake ___ (not be) in its box yesterday. | wasn’t | ☐ |
+| ur-was-were-66 | khó |  | ⚠ | Now the river is dirty, but 100 years ago it ___ (be) clean. | was | ☐ |
+| ur-was-were-67 | vừa |  |  | Which sentence is correct? | Were the ducks on the river? | ☐ |
+| ur-was-were-68 | vừa |  | ⚠ | Yesterday ___ Sunday, so today is Monday. | was | ☐ |
+| ur-was-were-69 | khó |  |  | Were Anna and Kim happy? | No, they weren’t. | ☐ |
+| ur-was-were-70 | vừa |  |  | Was the bear cold? | No, it wasn’t. | ☐ |
+| ur-was-were-71 | vừa |  |  | Find the mistake: Were the island big 100 years ago? | Were → Was | ☐ |
+| ur-was-were-72 | khó |  | ⚠ | Find the mistake: Today is Friday, so yesterday are Thursday. | are → was | ☐ |
+| ur-was-were-73 | vừa |  | ⚠ | Find the mistake: The waterfall are beautiful 100 years ago. | are → was | ☐ |
+| ur-was-were-74 | vừa |  |  | Yesterday was rainy. The ducks were on the lake, but the swans ___. They were under a tre… | weren’t | ☐ |
+| ur-was-were-75 | khó |  | ⚠ | Mai’s grandma lives on an island. 50 years ago, the island was quiet. Now it is very busy… | No, it isn’t. | ☐ |
+| ur-was-were-76 | dễ |  |  | You ___ at the lake with Ben yesterday. | were | ☐ |
+| ur-was-were-77 | dễ |  |  | ___ the mountain cold yesterday? | Was | ☐ |
+| ur-was-were-78 | khó |  | ⚠ | The bear’s fur ___ wet after its swim yesterday. | was | ☐ |
+| ur-was-were-79 | vừa |  | ⚠ | The chameleon ___ green yesterday, but today it is brown. | was | ☐ |
+| ur-was-were-80 | khó |  | ⚠ | Which sentence is correct? | Yesterday was Monday, so today is Tuesd… | ☐ |
+| ur-was-were-81 | khó |  |  | A: "Were the bears hungry?" / B: "___" | Yes, they were. They looked for fish. | ☐ |
+| ur-was-were-82 | dễ |  |  | Where was the chameleon? | It was on a branch. | ☐ |
+| ur-was-were-83 | dễ |  |  | The weather ___ (be) cold on the mountain yesterday. | was | ☐ |
+| ur-was-were-84 | vừa |  |  | Yesterday was Sunday. Ben and his dad were in the forest. They were happy, but they were … | No, it wasn’t. | ☐ |
+| ur-was-were-85 | vừa |  |  | My name is Emma. Last summer, my family was in Ha Long Bay. The islands were beautiful. T… | The islands were beautiful. | ☐ |
+| ur-was-were-86 | dễ |  |  | The bears were in the forest ___ week. | last | ☐ |
+| ur-was-were-87 | dễ |  |  | What color were the swans? | White. | ☐ |
+| ur-was-were-88 | vừa |  |  | ___ (be) the penguins cold on the glacier yesterday? | Were | ☐ |
+| ur-was-were-89 | khó |  | ⚠ | Ben and his dog ___ at the beach last Sunday. They were at the park. | weren’t | ☐ |
+| ur-was-were-90 | khó |  |  | Jack was at the zoo yesterday. The chameleon was green in the morning. In the afternoon, … | The chameleon was brown in the afternoo… | ☐ |
+| ur-was-were-91 | vừa |  |  | Where were the penguins last week? | They were on the glacier. | ☐ |
+| ur-was-were-92 | vừa |  |  | What day was yesterday? | Saturday. | ☐ |
+| ur-was-were-93 | dễ |  |  | Find the mistake: It were cold in the valley yesterday. | were → was | ☐ |
+| ur-was-were-94 | vừa |  |  | Find the mistake: Lucy weren’t on the mountain yesterday. | weren’t → wasn’t | ☐ |
+| ur-was-were-95 | khó |  |  | Our town 100 years ago / There was a small river. There ___ many trees, and the forest wa… | were | ☐ |
+| ur-was-were-96 | dễ |  |  | What color was the snake? | It was green. | ☐ |
+| ur-was-were-97 | vừa |  | ⚠ | Mai’s grandparents ___ at the beach last summer. | were | ☐ |
+| ur-was-were-98 | dễ |  |  | It ___ sunny at the beach yesterday. | was | ☐ |
+| ur-was-were-99 | vừa |  | ⚠ | A: "Were you at the lake, Tom?" / B: "Yes, I ___." | was | ☐ |
+| ur-was-were-100 | dễ |  |  | Anna ___ in the valley with her dad yesterday. | was | ☐ |
+
+### U4 · Từ chỉ hành động & đuôi -ed (100 câu)
+
+| id | độ khó | hình | bẫy | câu hỏi | đáp án đúng | kiểm tra |
+| --- | --- | --- | --- | --- | --- | --- |
+| ur-actions-01 | khó |  |  | We ___ football every afternoon before the big match. | practice | ☐ |
+| ur-actions-02 | khó |  |  | How many minutes did Mai study? | 40 | ☐ |
+| ur-actions-03 | vừa |  |  | Unscramble: s - i - n - h - f - i | finish | ☐ |
+| ur-actions-04 | dễ |  |  | Which word do you hear? | drop | ☐ |
+| ur-actions-05 | khó |  | ⚠ | Tom ___ (carry) the bags to the car yesterday. | carried | ☐ |
+| ur-actions-06 | dễ |  |  | Which word matches the picture? | bounce | ☐ |
+| ur-actions-07 | dễ |  |  | Which action is it? | clap | ☐ |
+| ur-actions-08 | vừa |  | ⚠ | What did Nam do for the photo? | smiled | ☐ |
+| ur-actions-09 | dễ |  |  | Which action is it? | dance | ☐ |
+| ur-actions-10 | vừa |  |  | Watch your step! Don’t ___ and fall. | trip | ☐ |
+| ur-actions-11 | vừa |  | ⚠ | Unscramble: p - e - d - o - r - p - d | dropped | ☐ |
+| ur-actions-12 | dễ |  |  | Unscramble: t - i - a - w | wait | ☐ |
+| ur-actions-13 | vừa |  |  | How many children traveled on the bus? | 30 | ☐ |
+| ur-actions-14 | vừa |  |  | Which one is not like the others? | tablet | ☐ |
+| ur-actions-15 | dễ |  | ⚠ | Yesterday Lan ___ (study) for her test. | studied | ☐ |
+| ur-actions-16 | vừa |  |  | Which word do you hear? | start | ☐ |
+| ur-actions-17 | khó |  | ⚠ | Which word do you hear? | moved | ☐ |
+| ur-actions-18 | khó |  | ⚠ | Mai ___ (play) with her cat after school yesterday. | played | ☐ |
+| ur-actions-19 | dễ |  |  | Which one is not like the others? | laptop | ☐ |
+| ur-actions-20 | vừa |  |  | My family likes to ___ to new places by plane. | travel | ☐ |
+| ur-actions-21 | khó |  |  | Tom ___ the guitar every day, so he plays it well. | practices | ☐ |
+| ur-actions-22 | dễ |  |  | Please ___ your hands for the singer. | clap | ☐ |
+| ur-actions-23 | dễ |  |  | Anna has a cat called Kiki. Yesterday Kiki dropped a cup. Anna smiled and cleaned the flo… | Kiki dropped a cup. | ☐ |
+| ur-actions-24 | khó |  | ⚠ | Unscramble: d - e - u - t - i - s - d | studied | ☐ |
+| ur-actions-25 | dễ |  |  | Which word is different? | cupcake | ☐ |
+| ur-actions-26 | dễ |  |  | Which word do you hear? | bake | ☐ |
+| ur-actions-27 | dễ |  |  | I ___ my homework first. Then I play. | finish | ☐ |
+| ur-actions-28 | vừa |  |  | Which action is it? | drop | ☐ |
+| ur-actions-29 | dễ |  |  | Look at the camera and ___! | smile | ☐ |
+| ur-actions-30 | khó |  | ⚠ | Which one is not like the others? | packed | ☐ |
+| ur-actions-31 | vừa |  | ⚠ | Last week Ben traveled to the beach with his dad. They didn’t swim. They played volleybal… | No, he didn’t. | ☐ |
+| ur-actions-32 | vừa |  | ⚠ | Which word is different? | baked | ☐ |
+| ur-actions-33 | vừa |  |  | Nam started his homework at five. He finished it at six. Then he played video games. → Wh… | Nam finished his homework at six. | ☐ |
+| ur-actions-34 | dễ |  |  | Which word is different? | river | ☐ |
+| ur-actions-35 | vừa |  | ⚠ | Which word is different? | start | ☐ |
+| ur-actions-36 | vừa |  |  | Which word do you hear? | pack | ☐ |
+| ur-actions-37 | dễ |  |  | Which action is it? | travel | ☐ |
+| ur-actions-38 | khó |  | ⚠ | Which word do you hear? | carried | ☐ |
+| ur-actions-39 | vừa |  |  | Which word do you hear? | tripped | ☐ |
+| ur-actions-40 | vừa |  | ⚠ | Nam ___ (drop) his cup an hour ago. | dropped | ☐ |
+| ur-actions-41 | vừa |  |  | It rained yesterday, so we didn’t play outside. We stayed home and ___ cookies with Grand… | baked | ☐ |
+| ur-actions-42 | dễ |  |  | Unscramble: n - c - d - a - e | dance | ☐ |
+| ur-actions-43 | vừa |  |  | Which word matches the picture? | play | ☐ |
+| ur-actions-44 | dễ |  |  | Can you help me ___ this heavy box? | carry | ☐ |
+| ur-actions-45 | dễ |  |  | Unscramble: l - i - m - s - e | smile | ☐ |
+| ur-actions-46 | khó |  |  | Tom packed his bag at seven. He waited for the bus, but it didn’t come. So he walked to s… | No, he didn’t. | ☐ |
+| ur-actions-47 | dễ |  |  | Which word do you hear? | wait | ☐ |
+| ur-actions-48 | dễ |  |  | Which word matches the picture? | study | ☐ |
+| ur-actions-49 | vừa |  |  | Which word matches the picture? | move | ☐ |
+| ur-actions-50 | khó |  |  | Which word matches the picture? | wait | ☐ |
+| ur-actions-51 | khó |  | ⚠ | On Monday, Lan ___ hard for her English test. On Tuesday, she got ten points! → Read and … | studied | ☐ |
+| ur-actions-52 | vừa |  | ⚠ | What did Anna do before the holiday? | packed | ☐ |
+| ur-actions-53 | vừa |  |  | Unscramble: v - a - r - e - t - l | travel | ☐ |
+| ur-actions-54 | vừa |  |  | What did Nam play yesterday? | basketball | ☐ |
+| ur-actions-55 | dễ |  |  | Which word do you hear? | smile | ☐ |
+| ur-actions-56 | vừa |  |  | Mai and Lan practiced for the school show. On Friday, they danced and the class clapped. … | Yes, they did. | ☐ |
+| ur-actions-57 | dễ |  |  | What did Mai do at school today? | learned | ☐ |
+| ur-actions-58 | vừa |  |  | We ___ new English words at school. | learn | ☐ |
+| ur-actions-59 | khó |  |  | Lan and Minh ___ in a swimming race every summer. | compete | ☐ |
+| ur-actions-60 | vừa |  |  | The ball can ___ very high. | bounce | ☐ |
+| ur-actions-61 | vừa |  | ⚠ | Which one is not like the others? | dance | ☐ |
+| ur-actions-62 | vừa |  |  | Ready, set, go! The children ___ running. | start | ☐ |
+| ur-actions-63 | dễ |  |  | What did Mom do in the kitchen? | baked | ☐ |
+| ur-actions-64 | dễ |  |  | What does Linh do on Sunday? | She bakes cupcakes. | ☐ |
+| ur-actions-65 | vừa |  |  | Be careful! Don’t ___ the glass. | drop | ☐ |
+| ur-actions-66 | khó |  |  | Which word matches the picture? | compete | ☐ |
+| ur-actions-67 | vừa |  | ⚠ | Last night Mom ___ (bake) a big cake. | baked | ☐ |
+| ur-actions-68 | vừa |  |  | Which one is not like the others? | whiteboard | ☐ |
+| ur-actions-69 | dễ |  |  | Linh baked a cake on Saturday. Her brother helped her. They smiled a lot. → Did Linh bake… | Yes, she did. | ☐ |
+| ur-actions-70 | vừa |  |  | Unscramble: n - u - o - b - e - c | bounce | ☐ |
+| ur-actions-71 | khó |  | ⚠ | Which word is different? | played | ☐ |
+| ur-actions-72 | dễ |  |  | Which one is not like the others? | penguin | ☐ |
+| ur-actions-73 | vừa |  |  | Which word do you hear? | learned | ☐ |
+| ur-actions-74 | dễ |  |  | Which word do you hear? | dance | ☐ |
+| ur-actions-75 | dễ |  |  | Which action is it? | bake | ☐ |
+| ur-actions-76 | khó |  |  | Last month we ___ to a new house in Da Nang. We live there now. | moved | ☐ |
+| ur-actions-77 | dễ |  |  | Ben has a test tomorrow, so he must ___ tonight. | study | ☐ |
+| ur-actions-78 | khó |  |  | Last summer, the Tran family moved to Hue. They packed many boxes. Grandpa carried the li… | Dad carried the heavy boxes. | ☐ |
+| ur-actions-79 | dễ |  |  | How many cookies did Tom bake? | 12 | ☐ |
+| ur-actions-80 | dễ |  |  | Which word matches the picture? | pack | ☐ |
+| ur-actions-81 | dễ |  |  | Which word do you hear? | clap | ☐ |
+| ur-actions-82 | khó |  |  | How did Leo go to school today? | by bus | ☐ |
+| ur-actions-83 | khó |  |  | Unscramble: m - o - p - c - e - t - e | compete | ☐ |
+| ur-actions-84 | vừa |  |  | How many books did Ben pack? | 4 | ☐ |
+| ur-actions-85 | vừa |  |  | Which word is different? | classroom | ☐ |
+| ur-actions-86 | dễ |  |  | Unscramble: p - a - l - c | clap | ☐ |
+| ur-actions-87 | dễ |  |  | The bus is late, so we ___ at the bus stop. | wait | ☐ |
+| ur-actions-88 | vừa |  | ⚠ | The baby ___ (clap) her hands at the party last night. | clapped | ☐ |
+| ur-actions-89 | vừa |  |  | Who finished first? | Kim | ☐ |
+| ur-actions-90 | dễ |  |  | What did Dad do with the shopping bags? | carried | ☐ |
+| ur-actions-91 | vừa |  |  | What did Anna drop? | her pencil | ☐ |
+| ur-actions-92 | vừa |  |  | Kim and Leo competed in a race on Monday. Leo tripped and fell. Kim helped him, and they … | Kim and Leo finished together. | ☐ |
+| ur-actions-93 | khó |  | ⚠ | Unscramble: r - i - c - e - a - r - d | carried | ☐ |
+| ur-actions-94 | dễ |  |  | Lucy loves music. Every evening, she ___ the piano for an hour. → Read and complete. | practices | ☐ |
+| ur-actions-95 | dễ |  |  | Which word matches the picture? | smile | ☐ |
+| ur-actions-96 | vừa |  |  | Which word matches the picture? | finish | ☐ |
+| ur-actions-97 | dễ |  |  | How many minutes did Lucy dance? | 15 | ☐ |
+| ur-actions-98 | dễ |  |  | Mom likes to ___ bread in the oven. | bake | ☐ |
+| ur-actions-99 | vừa |  |  | Let’s ___ our bags for the holiday. | pack | ☐ |
+| ur-actions-100 | dễ |  |  | Unscramble: k - c - a - p | pack | ☐ |
+
+### U4 · Quá khứ đơn (động từ có quy tắc) (100 câu)
+
+| id | độ khó | hình | bẫy | câu hỏi | đáp án đúng | kiểm tra |
+| --- | --- | --- | --- | --- | --- | --- |
+| ur-past-regular-01 | vừa |  | ⚠ | We ___ swim in the river last Sunday. | didn’t | ☐ |
+| ur-past-regular-02 | dễ |  |  | Hoa ___ to music in the car yesterday. | listened | ☐ |
+| ur-past-regular-03 | vừa |  | ⚠ | Mai didn’t ___ her room yesterday. | tidy | ☐ |
+| ur-past-regular-04 | khó |  | ⚠ | Last week we ___ a picnic by the lake. | planned | ☐ |
+| ur-past-regular-05 | dễ |  |  | Find the mistake: She dropd her pencil in class. | dropd → dropped | ☐ |
+| ur-past-regular-06 | dễ |  | ⚠ | We ___ our hands after the song yesterday. | clapped | ☐ |
+| ur-past-regular-07 | dễ |  |  | Did Tom play basketball last Sunday? | No, he didn’t. | ☐ |
+| ur-past-regular-08 | dễ |  |  | The children ___ at the school party last Friday. | danced | ☐ |
+| ur-past-regular-09 | dễ |  |  | ___ you visit your grandma last weekend? | Did | ☐ |
+| ur-past-regular-10 | khó |  |  | Find the mistake: The baby smileed at her grandpa. | smileed → smiled | ☐ |
+| ur-past-regular-11 | vừa |  | ⚠ | Last summer my family ___ in a small hotel by the sea. | stayed | ☐ |
+| ur-past-regular-12 | khó |  | ⚠ | Did they compete in the race last Friday? | No, they didn’t. It rained. | ☐ |
+| ur-past-regular-13 | vừa |  |  | Anna ___ the ball on the floor ten times yesterday. | bounced | ☐ |
+| ur-past-regular-14 | vừa |  |  | A: "Did Ben finish his homework?" / B: "___ He didn’t have time." | No, he didn’t. | ☐ |
+| ur-past-regular-15 | dễ |  | ⚠ | Find the mistake: Tom didn’t washed the dishes last night. | washed → wash | ☐ |
+| ur-past-regular-16 | khó |  | ⚠ | Did you ___ (enjoy) the show last night? | enjoy | ☐ |
+| ur-past-regular-17 | vừa |  |  | What did Lucy bake for the party? | She baked a chocolate cake. | ☐ |
+| ur-past-regular-18 | dễ |  |  | Where did Mai wait for her dad? | At the school gate. | ☐ |
+| ur-past-regular-19 | vừa |  |  | Lucy ___ her bag for the trip last Saturday. | packed | ☐ |
+| ur-past-regular-20 | vừa |  | ⚠ | Find the mistake: My sister doesn’t carry her bag yesterday. | doesn’t → didn’t | ☐ |
+| ur-past-regular-21 | vừa |  |  | Last week our class competed in a sports day. Kim jumped very high. Long tripped and drop… | Long dropped the ball. | ☐ |
+| ur-past-regular-22 | khó |  |  | What ___ you learn at school yesterday? | did | ☐ |
+| ur-past-regular-23 | vừa |  |  | Last week Linh visited the beach with her family. They stayed in a small hotel. Linh coll… | No, she didn’t. | ☐ |
+| ur-past-regular-24 | dễ |  |  | Tom ___ his homework before dinner last night. | finished | ☐ |
+| ur-past-regular-25 | khó |  | ⚠ | Last night Kate ___ for two hours. She wanted to know all the words for her English test … | studied | ☐ |
+| ur-past-regular-26 | khó |  | ⚠ | The little rabbit ___ (hop) across the grass yesterday. | hopped | ☐ |
+| ur-past-regular-27 | vừa |  |  | How did Nam’s family travel to Hue? | By train. | ☐ |
+| ur-past-regular-28 | dễ |  | ⚠ | Which sentence is correct? | We played chess last night. | ☐ |
+| ur-past-regular-29 | vừa |  |  | The rain ___ at six o’clock and stopped at nine. | started | ☐ |
+| ur-past-regular-30 | khó |  | ⚠ | ___ Sam practice the piano last Monday? | Did | ☐ |
+| ur-past-regular-31 | vừa |  |  | Find the mistake: The kids clapped and danceed at the show. | danceed → danced | ☐ |
+| ur-past-regular-32 | dễ |  |  | Grandpa ___ the flowers in the garden last week. | watered | ☐ |
+| ur-past-regular-33 | dễ |  |  | Did you bake a cake yesterday? | Yes, I did. | ☐ |
+| ur-past-regular-34 | dễ |  |  | Last Friday Minh walked to the library. He wanted a book about penguins. He waited for it… | Minh wanted a book about penguins. | ☐ |
+| ur-past-regular-35 | vừa |  | ⚠ | Kevin ___ (copy) the new words into his notebook yesterday. | copied | ☐ |
+| ur-past-regular-36 | dễ |  |  | Last Saturday, Anna baked a cake for her mom. She added cherries on top. Her mom smiled. … | Yes, she did. | ☐ |
+| ur-past-regular-37 | dễ |  |  | What did Tom drop? | His glass of milk. | ☐ |
+| ur-past-regular-38 | dễ |  | ⚠ | Find the mistake: We visit the zoo last Saturday. | visit → visited | ☐ |
+| ur-past-regular-39 | vừa |  |  | A: "Did Kate finish her picture?" / B: "No, she ___." | didn’t | ☐ |
+| ur-past-regular-40 | vừa |  |  | When did you start learning English? | I started two years ago. | ☐ |
+| ur-past-regular-41 | vừa |  | ⚠ | Which sentence is correct? | Did Ann practice the song yesterday? | ☐ |
+| ur-past-regular-42 | vừa |  | ⚠ | Dear Mom, / I ___ clean my room this morning. I’m sorry! I will do it after school. / Mia… | didn’t | ☐ |
+| ur-past-regular-43 | dễ |  |  | A: "Did you clean your room yesterday?" / B: "___ I cleaned it after lunch." | Yes, I did. | ☐ |
+| ur-past-regular-44 | vừa |  |  | Find the mistake: Anna trip on the stairs yesterday morning. | trip → tripped | ☐ |
+| ur-past-regular-45 | khó |  | ⚠ | Yesterday Dad ___ two heavy boxes upstairs. | carried | ☐ |
+| ur-past-regular-46 | khó |  |  | Last Sunday, Peter and his dad moved to a new house. Peter carried his toys. His dad carr… | No, he didn’t. | ☐ |
+| ur-past-regular-47 | vừa |  |  | Jack likes music. Last month he started guitar lessons. He practiced every evening, but h… | Jack started guitar lessons last month. | ☐ |
+| ur-past-regular-48 | vừa |  |  | Did Linh finish her homework? | No, she didn’t. | ☐ |
+| ur-past-regular-49 | dễ |  |  | I ___ (learn) ten new words last Tuesday. | learned | ☐ |
+| ur-past-regular-50 | dễ |  |  | Ben ___ for his dad at the gate yesterday. | waited | ☐ |
+| ur-past-regular-51 | khó |  |  | Which sentence is correct? | The girls stopped and waited for the bu… | ☐ |
+| ur-past-regular-52 | dễ |  | ⚠ | Linh ___ English with her sister last night. | studied | ☐ |
+| ur-past-regular-53 | khó |  | ⚠ | Find the mistake: Mai and Hoa didn’t learned the song. | learned → learn | ☐ |
+| ur-past-regular-54 | khó |  | ⚠ | Why did Anna cry last night? | Because she dropped her ice cream. | ☐ |
+| ur-past-regular-55 | vừa |  |  | Mia ___ the door for her grandma yesterday. | opened | ☐ |
+| ur-past-regular-56 | dễ |  |  | Last Sunday Nam ___ his toys into a big box. Then he carried the box to his new room. → R… | packed | ☐ |
+| ur-past-regular-57 | dễ |  |  | They ___ the classroom after lunch yesterday. | cleaned | ☐ |
+| ur-past-regular-58 | dễ |  |  | Find the mistake: I watch a film with my dad last night. | watch → watched | ☐ |
+| ur-past-regular-59 | vừa |  |  | Peter ___ his toys to his new room last week. | moved | ☐ |
+| ur-past-regular-60 | dễ |  |  | Yesterday Lucy and her friends danced at a birthday party. They clapped and played games.… | Lucy and her friends danced at a party. | ☐ |
+| ur-past-regular-61 | dễ |  |  | Yesterday Ben and Nam played basketball in the gym. Ben bounced the ball very well. They … | No, they didn’t. | ☐ |
+| ur-past-regular-62 | dễ |  |  | My cat ___ onto the table last night. | jumped | ☐ |
+| ur-past-regular-63 | dễ |  |  | Last Sunday Minh ___ (bake) cookies with his grandma. | baked | ☐ |
+| ur-past-regular-64 | vừa |  |  | Who helped you carry the boxes? | My uncle did. | ☐ |
+| ur-past-regular-65 | khó |  |  | What did Sam carry? | A box of books. | ☐ |
+| ur-past-regular-66 | vừa |  | ⚠ | Which sentence is correct? | Leo didn’t move the chairs. | ☐ |
+| ur-past-regular-67 | dễ |  |  | Did Mai and Linh dance at the party? | Yes, they did. | ☐ |
+| ur-past-regular-68 | dễ |  | ⚠ | I ___ like the soup at lunch yesterday. | didn’t | ☐ |
+| ur-past-regular-69 | khó |  |  | Find the mistake: Yesterday Jack hurryed to catch the school bus. | hurryed → hurried | ☐ |
+| ur-past-regular-70 | khó |  |  | Lan’s team ___ in a big race last month. | competed | ☐ |
+| ur-past-regular-71 | dễ |  |  | Hi Ben, / Yesterday I ___ my grandma. We baked bread together. It smelled great! / Lan → … | visited | ☐ |
+| ur-past-regular-72 | vừa |  | ⚠ | Nam didn’t ___ (finish) his lunch yesterday. | finish | ☐ |
+| ur-past-regular-73 | vừa |  |  | Where did your family travel last summer? | To Ha Long Bay. | ☐ |
+| ur-past-regular-74 | vừa |  |  | What did the children practice? | A new dance. | ☐ |
+| ur-past-regular-75 | dễ |  | ⚠ | Find the mistake: Lily playd with her cat yesterday. | playd → played | ☐ |
+| ur-past-regular-76 | dễ |  |  | Nam ___ football in the playground yesterday. | played | ☐ |
+| ur-past-regular-77 | vừa |  |  | On Monday, Tom’s class started a project about plants. Tom planted beans in a cup. He wat… | Yes, he did. | ☐ |
+| ur-past-regular-78 | dễ |  | ⚠ | What did you do last Sunday? | I visited my grandpa. | ☐ |
+| ur-past-regular-79 | khó |  |  | The baby ___ at me when I waved to her. | smiled | ☐ |
+| ur-past-regular-80 | vừa |  |  | Find the mistake: Last week we packed our bags on friday. | friday → Friday | ☐ |
+| ur-past-regular-81 | vừa |  | ⚠ | Yesterday the bus ___ (stop) near our school. | stopped | ☐ |
+| ur-past-regular-82 | vừa |  |  | Jack ___ walk to school last Monday because it rained. | didn’t | ☐ |
+| ur-past-regular-83 | khó |  |  | Yesterday it rained, so Hoa and Nga stayed at home. Hoa studied math. Nga didn’t study. S… | Nga painted a picture. | ☐ |
+| ur-past-regular-84 | dễ |  |  | When did Lucy start her piano lessons? | Last Tuesday. | ☐ |
+| ur-past-regular-85 | dễ |  | ⚠ | Grandma ___ a big apple pie last Sunday. | baked | ☐ |
+| ur-past-regular-86 | dễ |  |  | The girls ___ (dance) in the gym yesterday. | danced | ☐ |
+| ur-past-regular-87 | khó |  | ⚠ | Mom ___ eggs for our breakfast last Sunday. | fried | ☐ |
+| ur-past-regular-88 | dễ |  |  | Mai has a cat called Kiki. Yesterday Kiki jumped onto the table and dropped a cup. Mai cl… | Yes, she did. | ☐ |
+| ur-past-regular-89 | vừa |  | ⚠ | Did your class ___ a song for Teachers’ Day? | practice | ☐ |
+| ur-past-regular-90 | vừa |  |  | On Sunday, Grandma and I cooked lunch. I washed the vegetables and Grandma fried the chic… | Grandma fried the chicken. | ☐ |
+| ur-past-regular-91 | dễ |  |  | What did Ben do last Sunday? | He baked cookies. | ☐ |
+| ur-past-regular-92 | vừa |  |  | Our school sports day started at eight o’clock. First, the boys ___ in a running race. Th… | competed | ☐ |
+| ur-past-regular-93 | vừa |  | ⚠ | Find the mistake: Ben studyed for the test last Monday. | studyed → studied | ☐ |
+| ur-past-regular-94 | vừa |  |  | Which sentence is correct? | I tidied my desk last Thursday. | ☐ |
+| ur-past-regular-95 | dễ |  |  | Did the dog wait for you at the door? | Yes, it did. | ☐ |
+| ur-past-regular-96 | dễ |  | ⚠ | Ben didn’t ___ TV last night. | watch | ☐ |
+| ur-past-regular-97 | vừa |  | ⚠ | My brother ___ over a rock in the park last Sunday. | tripped | ☐ |
+| ur-past-regular-98 | khó |  |  | How many words did you learn yesterday? | I learned twelve words. | ☐ |
+| ur-past-regular-99 | vừa |  | ⚠ | Find the mistake: Did you cleaned the board yesterday? | cleaned → clean | ☐ |
+| ur-past-regular-100 | vừa |  | ⚠ | Oops! Kim ___ her cup in the cafeteria yesterday. | dropped | ☐ |
+
+### Kỹ năng viết: dấu câu & chữ hoa (100 câu)
+
+| id | độ khó | hình | bẫy | câu hỏi | đáp án đúng | kiểm tra |
+| --- | --- | --- | --- | --- | --- | --- |
+| ur-writing-01 | dễ |  |  | Which sentence is written correctly? | Where is the gym? | ☐ |
+| ur-writing-02 | dễ |  |  | Which sentence is written correctly? | My cat is very small. | ☐ |
+| ur-writing-03 | dễ |  | ⚠ | Which sentence is written correctly? | I like cupcakes. | ☐ |
+| ur-writing-04 | dễ |  |  | Which sentence is written correctly? | Do you have a tablet? | ☐ |
+| ur-writing-05 | dễ |  |  | Put the words in order: eats / always / breakfast / Mai | Mai always eats breakfast. | ☐ |
+| ur-writing-06 | dễ |  |  | Put the words in order: swimming / the / is / Ben / lake / in | Ben is swimming in the lake. | ☐ |
+| ur-writing-07 | dễ |  |  | Put the words in order: play / I / games / never / video | I never play video games. | ☐ |
+| ur-writing-08 | dễ |  |  | Put the words in order: playing / are / gym / they / the / in | They are playing in the gym. | ☐ |
+| ur-writing-09 | dễ |  |  | What is the man doing? | swimming | ☐ |
+| ur-writing-10 | dễ |  |  | What is the woman doing? | dancing | ☐ |
+| ur-writing-11 | dễ |  |  | What is the baby doing? | sleeping | ☐ |
+| ur-writing-12 | dễ |  |  | What is the girl doing? | reading | ☐ |
+| ur-writing-13 | dễ |  | ⚠ | Which sentence is correct? | Mai is reading in the classroom. | ☐ |
+| ur-writing-14 | dễ |  | ⚠ | Which sentence is correct? | The cat was on the bookcase. | ☐ |
+| ur-writing-15 | dễ |  |  | Which sentence is correct? | Do you like corn? | ☐ |
+| ur-writing-16 | dễ |  | ⚠ | Which sentence is correct? | I played with my dog yesterday. | ☐ |
+| ur-writing-17 | dễ |  | ⚠ | Which sentence is written correctly? | Tom lives on Main Street. | ☐ |
+| ur-writing-18 | dễ |  | ⚠ | Which sentence is written correctly? | We play football on Fridays. | ☐ |
+| ur-writing-19 | dễ |  |  | Which sentence is written correctly? | Is Anna in the classroom? | ☐ |
+| ur-writing-20 | dễ |  | ⚠ | Which sentence is written correctly? | The penguin is swimming. | ☐ |
+| ur-writing-21 | dễ |  |  | Put the words in order: cold / was / lake / the | The lake was cold. | ☐ |
+| ur-writing-22 | dễ |  |  | Put the words in order: cake / Lucy / baked / a | Lucy baked a cake. | ☐ |
+| ur-writing-23 | dễ |  |  | Put the words in order: cherries / have / some / we | We have some cherries. | ☐ |
+| ur-writing-24 | dễ |  |  | Put the words in order: Sundays / always / on / swim / I | I always swim on Sundays. | ☐ |
+| ur-writing-25 | dễ |  | ⚠ | Which sentence is written correctly? | My dog Max likes the park. | ☐ |
+| ur-writing-26 | dễ |  |  | Which sentence is written correctly? | Can I use your laptop? | ☐ |
+| ur-writing-27 | dễ |  |  | Which sentence is written correctly? | What is your name? | ☐ |
+| ur-writing-28 | dễ |  | ⚠ | Which sentence is written correctly? | Linh and I were at the zoo. | ☐ |
+| ur-writing-29 | dễ |  |  | Put the words in order: sleeping / dog / is / my | My dog is sleeping. | ☐ |
+| ur-writing-30 | dễ |  |  | Put the words in order: park / we / at / were / the | We were at the park. | ☐ |
+| ur-writing-31 | dễ |  |  | Put the words in order: plays / football / Nam / sometimes | Nam sometimes plays football. | ☐ |
+| ur-writing-32 | dễ |  |  | Put the words in order: hands / clapped / children / their / the | The children clapped their hands. | ☐ |
+| ur-writing-33 | dễ |  |  | What did Lucy bake? | cupcakes | ☐ |
+| ur-writing-34 | dễ |  |  | What did Ben buy at the store? | pineapple | ☐ |
+| ur-writing-35 | dễ |  |  | What was the weather like yesterday? | sunny | ☐ |
+| ur-writing-36 | dễ |  |  | What did Grandma cook for dinner? | corn | ☐ |
+| ur-writing-37 | dễ |  | ⚠ | Which sentence is correct? | We have some rice. | ☐ |
+| ur-writing-38 | dễ |  |  | Which sentence is correct? | Tom often watches TV. | ☐ |
+| ur-writing-39 | vừa |  | ⚠ | Which sentence is correct? | There isn’t any milk in the fridge. | ☐ |
+| ur-writing-40 | vừa |  | ⚠ | Which sentence is correct? | How many apples do you want? | ☐ |
+| ur-writing-41 | vừa |  | ⚠ | Which sentence is written correctly? | I have some pineapples, cherries and a … | ☐ |
+| ur-writing-42 | vừa |  |  | Which sentence is written correctly? | Mai has a pen, a ruler and an eraser. | ☐ |
+| ur-writing-43 | vừa |  |  | Which sentence is written correctly? | Did you visit Ben on Sunday? | ☐ |
+| ur-writing-44 | vừa |  | ⚠ | Which sentence is written correctly? | The bears were in the forest. | ☐ |
+| ur-writing-45 | vừa |  |  | Put the words in order: use / often / you / the / do / how / tablet | How often do you use the tablet? | ☐ |
+| ur-writing-46 | vừa |  |  | Put the words in order: there / pineapples / any / are | Are there any pineapples? | ☐ |
+| ur-writing-47 | vừa |  |  | Put the words in order: doing / Linh / homework / is / her | Is Linh doing her homework? | ☐ |
+| ur-writing-48 | vừa |  |  | Put the words in order: radio / listens / Dad / the / rarely / to | Dad rarely listens to the radio. | ☐ |
+| ur-writing-49 | vừa |  |  | Put the words in order: yesterday / was / Tom / where | Where was Tom yesterday? | ☐ |
+| ur-writing-50 | vừa |  |  | Put the words in order: wait / didn’t / bus / we / for / the | We didn’t wait for the bus. | ☐ |
+| ur-writing-51 | vừa |  |  | Put the words in order: soup / is / the / some / bowl / there / in | There is some soup in the bowl. | ☐ |
+| ur-writing-52 | vừa |  |  | Put the words in order: Saturday / danced / the / Anna / party / on / at | Anna danced at the party on Saturday. | ☐ |
+| ur-writing-53 | vừa |  | ⚠ | Which sentence is correct? | Were the ducks on the lake? | ☐ |
+| ur-writing-54 | vừa |  | ⚠ | Which sentence is correct? | Ben dropped his tablet. | ☐ |
+| ur-writing-55 | vừa |  | ⚠ | Which sentence is correct? | Lucy studied for her test on Monday. | ☐ |
+| ur-writing-56 | vừa |  | ⚠ | Which sentence is correct? | Are there any peas on the plate? | ☐ |
+| ur-writing-57 | vừa |  |  | Which sentence is written correctly? | We visited a lake, a river and a waterf… | ☐ |
+| ur-writing-58 | vừa |  |  | Which sentence is written correctly? | How often do you play video games? | ☐ |
+| ur-writing-59 | vừa |  | ⚠ | Which sentence is written correctly? | Nam was at the beach on Tuesday. | ☐ |
+| ur-writing-60 | vừa |  |  | Which sentence is written correctly? | Are there any eggplants in the bag? | ☐ |
+| ur-writing-61 | dễ |  |  | What did we see on the lake? | swan | ☐ |
+| ur-writing-62 | dễ |  |  | What do the boys often play? | basketball | ☐ |
+| ur-writing-63 | vừa |  | ⚠ | What are the children doing? | clapping | ☐ |
+| ur-writing-64 | vừa |  | ⚠ | What is Nam doing? | running | ☐ |
+| ur-writing-65 | vừa |  |  | Put the words in order: running / hallway / aren’t / the / boys / in / the | The boys aren’t running in the hallway. | ☐ |
+| ur-writing-66 | vừa |  |  | Put the words in order: juice / isn’t / carton / much / there / the / in | There isn’t much juice in the carton. | ☐ |
+| ur-writing-67 | vừa |  |  | Put the words in order: box / you / carry / did / the | Did you carry the box? | ☐ |
+| ur-writing-68 | vừa |  |  | Put the words in order: students / there / many / are / how | How many students are there? | ☐ |
+| ur-writing-69 | vừa |  |  | Which sentence is written correctly? | Lucy lives near the Red River. | ☐ |
+| ur-writing-70 | vừa |  |  | Which sentence is written correctly? | I clapped, smiled and danced. | ☐ |
+| ur-writing-71 | vừa |  |  | Which sentence is written correctly? | Was Anna at school on Monday? | ☐ |
+| ur-writing-72 | vừa |  |  | Which sentence is written correctly? | Tom, Ben and Lan are in the gym. | ☐ |
+| ur-writing-73 | vừa |  | ⚠ | Which sentence is correct? | We didn’t walk to school. | ☐ |
+| ur-writing-74 | vừa |  |  | Which sentence is correct? | How often do you clean your room? | ☐ |
+| ur-writing-75 | khó |  | ⚠ | Which sentence is correct? | My brother and I were at the beach on S… | ☐ |
+| ur-writing-76 | khó |  | ⚠ | Which sentence is correct? | She is always happy at school. | ☐ |
+| ur-writing-77 | vừa |  |  | Put the words in order: long / snake / was / very / the | The snake was very long. | ☐ |
+| ur-writing-78 | vừa |  |  | Put the words in order: late / never / is / Kim | Kim is never late. | ☐ |
+| ur-writing-79 | khó |  |  | Put the words in order: yesterday / in / students / weren’t / the / language / lab / the | The students weren’t in the language la… | ☐ |
+| ur-writing-80 | khó |  |  | Put the words in order: clean / does / Mai / whiteboard / how / the / often | How often does Mai clean the whiteboard? | ☐ |
+| ur-writing-81 | vừa |  |  | What did Linh visit last summer? | island | ☐ |
+| ur-writing-82 | vừa |  |  | Where was the camel? | desert | ☐ |
+| ur-writing-83 | vừa |  |  | What did Nam see in the river? | fish | ☐ |
+| ur-writing-84 | vừa |  |  | What is the girl doing now? | singing | ☐ |
+| ur-writing-85 | khó |  |  | Put the words in order: Sunday / were / Mai / where / last / Lan / and | Where were Lan and Mai last Sunday? | ☐ |
+| ur-writing-86 | khó |  |  | Put the words in order: fridge / any / there / is / the / lemonade / in | Is there any lemonade in the fridge? | ☐ |
+| ur-writing-87 | khó |  |  | Put the words in order: gym / bounce / did / Ben / the / ball / in / the | Did Ben bounce the ball in the gym? | ☐ |
+| ur-writing-88 | khó |  |  | Put the words in order: travel / Ben / train / sometimes / and / by / Tom / on / Saturdays | Tom and Ben sometimes travel by train o… | ☐ |
+| ur-writing-89 | khó |  | ⚠ | Which sentence is written correctly? | Ben, Kim and I were in Da Nang last wee… | ☐ |
+| ur-writing-90 | khó |  |  | Which sentence is written correctly? | Were you and Lucy at the lake on Friday? | ☐ |
+| ur-writing-91 | khó |  | ⚠ | Which sentence is written correctly? | My hamster Coco likes corn, peas and ca… | ☐ |
+| ur-writing-92 | khó |  |  | Which sentence is written correctly? | Where were Nam and his dog Lucky yester… | ☐ |
+| ur-writing-93 | khó |  | ⚠ | Which sentence is correct? | Did Nam carry the bag to the classroom? | ☐ |
+| ur-writing-94 | khó |  |  | Which sentence is correct? | Mom packed apples, cherries and a bottl… | ☐ |
+| ur-writing-95 | khó |  | ⚠ | Which sentence is correct? | Was it rainy in Ha Long Bay last week? | ☐ |
+| ur-writing-96 | khó |  | ⚠ | Which sentence is correct? | The children weren’t in the gym yesterd… | ☐ |
+| ur-writing-97 | khó |  |  | Which sentence is written correctly? | Mom and I packed rice, chicken and some… | ☐ |
+| ur-writing-98 | khó |  |  | Which sentence is written correctly? | We traveled to Phu Quoc Island on Tuesd… | ☐ |
+| ur-writing-99 | khó |  | ⚠ | What did the girl do? | smiled | ☐ |
+| ur-writing-100 | khó |  | ⚠ | What did Lan do last night? | studied | ☐ |
+
 # Toán TIMO
 
 ## Tư duy logic – Logical Thinking (200 câu)

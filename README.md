@@ -3,7 +3,7 @@
 A bilingual (Vietnamese / English) quiz app for children in grades 2–3.
 
 - **Science** — 4 topics (living things, physical science, earth & space, scientific inquiry), 120 questions each, with SVG illustrations.
-- **English (Cambridge KET/PET style)** — Present Simple, Present Continuous and Past Simple, 10 subtopics per tense, 100 questions per subtopic, plus mock tests with tense-contrast "trap" questions.
+- **English (Cambridge KET/PET style)** — Present Simple, Present Continuous and Past Simple, 10 subtopics per tense, 100 questions per subtopic, plus mock tests with tense-contrast "trap" questions. A fourth topic, **Units 1–4 Review**, follows the grade-3 class book (gadgets, food, nature, actions; frequency adverbs, present progressive, quantifiers, was/were, regular past, punctuation) with its own **School Test**: 25 questions in Listening / Vocabulary / Reading / Grammar / Writing parts, marked out of 10.
 - Stars, daily streaks, a countdown timer, text-to-speech, and a wardrobe of princess ball gowns unlocked by progress.
 
 Stack: Vite, React 19, TypeScript, Tailwind CSS 4, framer-motion, oxlint.
