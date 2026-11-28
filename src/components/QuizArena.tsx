@@ -53,7 +53,8 @@ export default function QuizArena({ config, onFinish, onExit }: Props) {
   // Chuỗi đúng liên tiếp của môn (tính tiếp từ đầu bài): đủ CORRECT_PER_DRESS thì mở 1 váy và đếm lại.
   const dressRun = answers.reduce(
     (run, a) => (a.correct ? (run + 1 >= CORRECT_PER_DRESS ? 0 : run + 1) : 0),
-    config.dressRunStart ?? 0,
+    // chuỗi đã lưu theo ngưỡng cũ (10) có thể vượt ngưỡng mới: câu đúng kế tiếp sẽ mở váy ngay
+    Math.min(config.dressRunStart ?? 0, CORRECT_PER_DRESS - 1),
   )
   const timeUp = timerEnabled && remaining === 0
   const modalOpen = timeUp || confirmExit
@@ -169,7 +170,7 @@ export default function QuizArena({ config, onFinish, onExit }: Props) {
           <div
             className="flex min-h-12 items-center gap-1.5 rounded-2xl bg-pink-100 px-4 font-black text-pink-700 shadow-soft"
             aria-label={`Chuỗi đúng liên tiếp ${dressRun}/${CORRECT_PER_DRESS} để mở váy`}
-            title="Đúng liên tiếp 10 câu để mở 1 váy / 10 correct in a row unlock a dress"
+            title={`Đúng liên tiếp ${CORRECT_PER_DRESS} câu để mở 1 váy / ${CORRECT_PER_DRESS} correct in a row unlock a dress`}
           >
             <Shirt className="size-6 text-pink-500" />
             <span className="text-xl tabular-nums">{dressRun}/{CORRECT_PER_DRESS}</span>

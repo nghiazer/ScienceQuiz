@@ -1,7 +1,9 @@
 import type { Subject } from '../../types/quiz'
 
 /** Số câu ĐÚNG LIÊN TIẾP trong cùng một môn cần có để mở thêm một váy trong tủ chung. */
-export const CORRECT_PER_DRESS = 10
+export const CORRECT_PER_DRESS = 6
+/** Ngưỡng của các luật cũ (cộng dồn 10 câu đúng mở 1 váy) — chỉ dùng khi chuyển tiến độ cũ, không đổi. */
+export const LEGACY_CORRECT_PER_DRESS = 10
 export const DRESSES_PER_SUBJECT = 100
 
 export type Silhouette =

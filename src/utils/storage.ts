@@ -309,7 +309,7 @@ export function recordQuizResult(prev: Progress, input: RecordInput, today = tod
     ])),
   }
 
-  // Tủ váy chung: cứ 10 câu đúng LIÊN TIẾP trong cùng một môn thì mở thêm một váy (theo thứ tự tủ).
+  // Tủ váy chung: cứ CORRECT_PER_DRESS (6) câu đúng LIÊN TIẾP trong cùng một môn thì mở thêm một váy (theo thứ tự tủ).
   // Mỗi môn có chuỗi riêng, giữ qua các lượt làm bài; trả lời sai hoặc bỏ trống thì chuỗi của môn đó về 0.
   const correctRun = { ...prev.correctRun }
   const unlocked = [...prev.unlockedDresses]

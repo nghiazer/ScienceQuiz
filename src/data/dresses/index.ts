@@ -1,6 +1,6 @@
 import type { Progress, Subject } from '../../types/quiz'
 import { SUBJECT_TOPICS } from '../topics'
-import { CORRECT_PER_DRESS, DRESSES_PER_SUBJECT, type DressDef, type DressLook } from './types'
+import { CORRECT_PER_DRESS, DRESSES_PER_SUBJECT, LEGACY_CORRECT_PER_DRESS, type DressDef, type DressLook } from './types'
 import { SCIENCE_DRESSES } from './science'
 import { ENGLISH_DRESSES } from './english'
 import { MATH_DRESSES } from './math'
@@ -55,7 +55,7 @@ export function totalCorrect(p: Pick<Progress, 'topicStats'>): number {
  */
 export function legacyUnlockedIds(p: Pick<Progress, 'topicStats'>): string[] {
   return SUBJECT_ORDER.flatMap((s) =>
-    DRESSES[s].slice(0, Math.min(DRESSES_PER_SUBJECT, Math.floor(correctFor(p, s) / CORRECT_PER_DRESS))).map((d) => d.id),
+    DRESSES[s].slice(0, Math.min(DRESSES_PER_SUBJECT, Math.floor(correctFor(p, s) / LEGACY_CORRECT_PER_DRESS))).map((d) => d.id),
   )
 }
 
@@ -64,7 +64,7 @@ export function legacyUnlockedIds(p: Pick<Progress, 'topicStats'>): string[] {
  * Chỉ dùng một lần khi nạp tiến độ chưa có `unlockedDresses`, để chuyển sang luật chuỗi đúng mà không mất váy.
  */
 export function pooledUnlockedIds(p: Pick<Progress, 'topicStats'> & Partial<Pick<Progress, 'keptDresses'>>): Set<string> {
-  const earned = Math.min(WARDROBE_SIZE, Math.floor(totalCorrect(p) / CORRECT_PER_DRESS))
+  const earned = Math.min(WARDROBE_SIZE, Math.floor(totalCorrect(p) / LEGACY_CORRECT_PER_DRESS))
   const ids = new Set((p.keptDresses ?? []).filter((id) => ORDER.has(id)))
   for (const d of WARDROBE) {
     if (ids.size >= earned) break
