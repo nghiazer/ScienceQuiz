@@ -99,6 +99,20 @@ export const TOPICS: Record<Topic, TopicMeta> = {
     ring: 'ring-fuchsia-400',
     hex: '#d946ef',
   },
+  'unit-review': {
+    id: 'unit-review',
+    subject: 'english',
+    name_vi: 'Ôn tập Unit 1–4',
+    name_en: 'Units 1–4 Review',
+    desc_vi: 'Từ vựng, ngữ pháp và cách viết câu theo sách trên lớp',
+    desc_en: 'Vocabulary, grammar and writing from the class book',
+    emoji: '📒',
+    gradient: 'from-lime-400 to-green-600',
+    soft: 'bg-lime-100',
+    text: 'text-lime-800',
+    ring: 'ring-lime-400',
+    hex: '#84cc16',
+  },
   logic: {
     id: 'logic',
     subject: 'math',
@@ -259,6 +273,16 @@ export const SUBTOPICS: Record<SubtopicId, { topic: Topic; vi: string; en: strin
   'pa-vs-present': { topic: 'past-simple', vi: 'Phân biệt với hiện tại', en: 'Past vs present' },
   'pa-dialogues': { topic: 'past-simple', vi: 'Hội thoại ngắn', en: 'Short dialogues' },
   'pa-notices': { topic: 'past-simple', vi: 'Bưu thiếp & tin nhắn', en: 'Postcards & messages' },
+  'ur-gadgets-school': { topic: 'unit-review', vi: 'U1 · Đồ công nghệ & trường học', en: 'U1 · Gadgets & school places' },
+  'ur-frequency': { topic: 'unit-review', vi: 'U1 · How often? Trạng từ tần suất', en: 'U1 · How often? Frequency adverbs' },
+  'ur-progressive': { topic: 'unit-review', vi: 'U1 · Hiện tại tiếp diễn', en: 'U1 · Present progressive' },
+  'ur-food': { topic: 'unit-review', vi: 'U2 · Đồ ăn & đồ đựng', en: 'U2 · Food & containers' },
+  'ur-quantifiers': { topic: 'unit-review', vi: 'U2 · some, any, many, much', en: 'U2 · Quantifiers' },
+  'ur-nature-animals': { topic: 'unit-review', vi: 'U3 · Thiên nhiên & con vật', en: 'U3 · Nature & animals' },
+  'ur-was-were': { topic: 'unit-review', vi: 'U3 · Quá khứ của BE (was/were)', en: 'U3 · Past of BE (was / were)' },
+  'ur-actions': { topic: 'unit-review', vi: 'U4 · Từ chỉ hành động & đuôi -ed', en: 'U4 · Action words & -ed spelling' },
+  'ur-past-regular': { topic: 'unit-review', vi: 'U4 · Quá khứ đơn (động từ có quy tắc)', en: 'U4 · Past simple (regular verbs)' },
+  'ur-writing': { topic: 'unit-review', vi: 'Kỹ năng viết: dấu câu & chữ hoa', en: 'Writing: punctuation & capitals' },
   'log-number-patterns': { topic: 'logic', vi: 'Quy luật dãy số', en: 'Number patterns' },
   'log-shape-patterns': { topic: 'logic', vi: 'Quy luật hình và bảng số', en: 'Shape and table patterns' },
   'log-ordering-truth': { topic: 'logic', vi: 'Sắp xếp và nói thật – nói dối', en: 'Ordering and truth-tellers' },
@@ -294,7 +318,7 @@ export const VISIBLE_SUBJECTS: Subject[] = ['science', 'english']
 
 export const SUBJECT_TOPICS: Record<Subject, Topic[]> = {
   science: ['living', 'physical', 'earth', 'inquiry'],
-  english: ['present-simple', 'present-continuous', 'past-simple'],
+  english: ['present-simple', 'present-continuous', 'past-simple', 'unit-review'],
   math: ['logic', 'arithmetic', 'number-theory', 'geometry', 'combinatorics'],
 }
 

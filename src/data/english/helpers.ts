@@ -1,4 +1,4 @@
-import type { Difficulty, EnglishFormat, EnglishQuestionInput, EnglishSubtopicId, EnglishTopic, IllustrationId, OptionIndex, Options } from '../../types/quiz'
+import type { Difficulty, EnglishFormat, EnglishQuestionInput, EnglishSubtopicId, EnglishTask, EnglishTopic, IllustrationId, OptionIndex, Options } from '../../types/quiz'
 
 /** s = câu điền từ, d = hội thoại 2 lượt lời, n = biển báo / tin nhắn */
 type Fmt = 's' | 'd' | 'n'
@@ -11,6 +11,12 @@ export interface Extra {
   trap?: true
   /** hình minh họa */
   ill?: IllustrationId
+  /** dạng bài kiểu đề trên lớp */
+  task?: EnglishTask
+  /** lời máy đọc (dạng Nghe) */
+  au?: string
+  /** tranh emoji */
+  pic?: string
 }
 
 /**
@@ -49,6 +55,9 @@ export function section(topic: EnglishTopic, subtopic: EnglishSubtopicId) {
     if (extra.p) q.passage_en = extra.p
     if (extra.trap) q.trap = true
     if (extra.ill) q.illustrationId = extra.ill
+    if (extra.task) q.task = extra.task
+    if (extra.au) q.audio_en = extra.au
+    if (extra.pic) q.picture = extra.pic
     return q
   }
 }

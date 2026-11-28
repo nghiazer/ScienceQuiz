@@ -1,6 +1,7 @@
 import { SUBJECT_TOPICS, TOPIC_ORDER } from '../data/topics'
 import { questionById } from '../data/questionBank'
-import type { AnswerRecord, Difficulty, OptionIndex, Options, Question, Subject, Topic } from '../types/quiz'
+import { TASKS } from '../data/schoolTasks'
+import type { AnswerRecord, Difficulty, EnglishSkill, EnglishTask, OptionIndex, Options, Question, QuizKind, Subject, Topic } from '../types/quiz'
 
 export function shuffle<T>(arr: readonly T[]): T[] {
   const a = [...arr]
@@ -68,6 +69,17 @@ export const ENGLISH_MOCK_SIZE = 15
 export const MATH_MOCK_SIZE = 25
 export const MOCK_SIZE_BY_SUBJECT: Record<Subject, number> = { science: MOCK_SIZE, english: ENGLISH_MOCK_SIZE, math: MATH_MOCK_SIZE }
 export const MOCK_MINUTES_BY_SUBJECT: Record<Subject, number> = { science: MOCK_MINUTES, english: MOCK_MINUTES, math: 90 }
+/** Bài Kiểm tra trên lớp (Tiếng Anh, Ôn tập Unit 1–4): 25 câu theo 5 phần, 40 phút. */
+export const SCHOOL_TEST_SIZE = 25
+export const SCHOOL_TEST_MINUTES = 40
+/** Chủ điểm Tiếng Anh làm theo đề trên lớp; không đưa vào đề thi thử Cambridge. */
+export const SCHOOL_TOPIC: Topic = 'unit-review'
+/** Các thì dùng cho đề thi thử Cambridge. */
+export const CAMBRIDGE_TENSES: Topic[] = SUBJECT_TOPICS.english.filter((t) => t !== SCHOOL_TOPIC)
+
+export const testMinutes = (kind: QuizKind, subject: Subject): number =>
+  kind === 'school' ? SCHOOL_TEST_MINUTES : MOCK_MINUTES_BY_SUBJECT[subject]
+
 /** Số câu mỗi lượt luyện theo chủ đề (kho có 60 câu mỗi chủ đề). */
 export const TOPIC_SESSION_SIZE = 10
 
@@ -120,12 +132,12 @@ export function buildMockTest(bank: readonly Question[], seen: ReadonlySet<strin
 }
 
 /**
- * Đề thi thử Tiếng Anh: 15 câu trộn 3 thì (5 + 5 + 5), phân bổ độ khó 6/6/3,
+ * Đề thi thử Tiếng Anh (Cambridge): 15 câu trộn 3 thì (5 + 5 + 5), không gồm chủ điểm Ôn tập Unit 1–4, phân bổ độ khó 6/6/3,
  * ưu tiên ít nhất 5 câu "bẫy" phân biệt các thì và câu chưa gặp.
  */
 export function buildEnglishMockTest(bank: readonly Question[], seen: ReadonlySet<string>): Question[] {
   const TRAPS = 5
-  const topics = SUBJECT_TOPICS.english
+  const topics = CAMBRIDGE_TENSES
   const used = new Set<string>()
   const picked: Question[] = []
 
@@ -181,6 +193,52 @@ export function buildMathMockTest(bank: readonly Question[], seen: ReadonlySet<s
   // Đề sắp từ dễ đến khó như đề thi thật.
   const rank: Record<Difficulty, number> = { easy: 0, medium: 1, hard: 2 }
   return shuffle(picked).sort((a, b) => rank[a.difficulty] - rank[b.difficulty]).map(shuffleOptions)
+}
+
+/**
+ * Kế hoạch đề Kiểm tra trên lớp theo bảng "Các dạng bài kiểm tra" của sách: 5 phần theo thứ tự,
+ * mỗi ô là một dạng bài (null = dạng bất kỳ của phần đó). Tổng 25 câu.
+ */
+export const SCHOOL_PLAN: { skill: EnglishSkill; tasks: (EnglishTask | null)[] }[] = [
+  { skill: 'listening', tasks: ['listen-word', 'listen-word', 'listen-number', 'listen-sentence'] },
+  { skill: 'vocabulary', tasks: ['picture-word', 'circle-word', 'odd-one-out', 'vocab-blank', 'unscramble', null] },
+  { skill: 'reading', tasks: ['read-yes-no', 'read-yes-no', 'read-true', 'read-true', 'read-blank'] },
+  { skill: 'grammar', tasks: ['grammar-choose', 'grammar-blank', 'verb-form', 'match-qa', 'find-mistake', null] },
+  { skill: 'writing', tasks: ['punctuation', 'correct-sentence', 'word-order', 'picture-answer'] },
+]
+
+/**
+ * Đề Kiểm tra trên lớp: 25 câu của chủ điểm Ôn tập Unit 1–4, giữ thứ tự 5 phần (Nghe → Từ vựng → Đọc → Ngữ pháp → Viết).
+ * Độ khó cả đề 10 dễ / 10 vừa / 5 khó; ưu tiên câu chưa gặp và rải đều các chủ điểm con (các Unit).
+ */
+export function buildSchoolTest(bank: readonly Question[], seen: ReadonlySet<string>): Question[] {
+  const pool = bank.filter((q) => q.subject === 'english' && q.topic === SCHOOL_TOPIC && q.task)
+  const diffs = shuffle<Difficulty>([...Array<Difficulty>(10).fill('easy'), ...Array<Difficulty>(10).fill('medium'), ...Array<Difficulty>(5).fill('hard')])
+  const used = new Set<string>()
+  const subUse = new Map<string, number>()
+  const picked: Question[] = []
+  // Ứng viên tốt nhất: chưa gặp trước, rồi chủ điểm con ít dùng nhất trong đề (ngẫu nhiên khi ngang nhau).
+  const pick = (candidates: Question[]): boolean => {
+    const free = shuffle(candidates.filter((q) => !used.has(q.id)))
+    if (!free.length) return false
+    const score = (q: Question) => (seen.has(q.id) ? 100 : 0) + (subUse.get(q.subtopic) ?? 0)
+    const q = free.reduce((best, x) => (score(x) < score(best) ? x : best))
+    used.add(q.id)
+    subUse.set(q.subtopic, (subUse.get(q.subtopic) ?? 0) + 1)
+    picked.push(q)
+    return true
+  }
+  const taskOf = (q: Question) => (q.subject === 'english' ? q.task : undefined)
+  let slot = 0
+  for (const part of SCHOOL_PLAN) {
+    const ofSkill = pool.filter((q) => { const t = taskOf(q); return t !== undefined && TASKS[t].skill === part.skill })
+    for (const task of part.tasks) {
+      const diff = diffs[slot++]
+      const ofTask = task ? ofSkill.filter((q) => taskOf(q) === task) : ofSkill
+      if (!pick(ofTask.filter((q) => q.difficulty === diff)) && !pick(ofTask)) pick(ofSkill)
+    }
+  }
+  return picked.map(shuffleOptions)
 }
 
 /** `bank`: kho câu hỏi của môn `subject` (xem src/data/questionBank.ts). */

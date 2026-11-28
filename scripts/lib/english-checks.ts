@@ -1,13 +1,18 @@
 /* Kiểm tra riêng cho ngân hàng Tiếng Anh (Cambridge KET/PET). Dùng trong check-data. */
 import { ENGLISH_QUESTIONS, SUBJECT_TOPICS, SUBTOPICS, TOPICS } from '../../src/data/questions'
 import { ILLUSTRATIONS } from '../../src/components/illustrations/registry'
-import type { EnglishQuestion, EnglishTopic } from '../../src/types/quiz'
+import { TASKS } from '../../src/data/schoolTasks'
+import type { EnglishQuestion, EnglishTask, EnglishTopic } from '../../src/types/quiz'
 
 export const ENGLISH_PER_TOPIC = 1000
 export const ENGLISH_PER_SUBTOPIC = 100
 /** Tối thiểu 12% số câu mỗi thì là câu bẫy phân biệt các thì. */
 const MIN_TRAP_SHARE = 0.12
 const MAX_POSITION_SHARE = 0.4
+/** Chủ điểm làm theo dạng bài của đề trên lớp: mọi câu phải có `task`. */
+const TASK_TOPIC: EnglishTopic = 'unit-review'
+/** Mỗi dạng bài cần tối thiểu bấy nhiêu câu khi chủ điểm đã đủ, để đề Kiểm tra trên lớp luôn bốc đủ. */
+const MIN_PER_TASK = 20
 const VI_CHARS = /[ăâđêôơưáàảãạấầẩẫậắằẳẵặéèẻẽẹếềểễệíìỉĩịóòỏõọốồổỗộớờởỡợúùủũụứừửữựýỳỷỹỵ]/i
 
 export function checkEnglish(): { errors: string[]; lines: string[] } {
@@ -32,8 +37,27 @@ export function checkEnglish(): { errors: string[]; lines: string[] } {
     }
     const blanks = (q.question_en.match(/___/g) ?? []).length
     const blanksAll = blanks + ((q.passage_en ?? '').match(/___/g) ?? []).length
-    if ((q.format === 'sentence' || q.format === 'dialogue') && blanks !== 1) fail(`${q.id}: ${q.format} cần đúng 1 chỗ trống ___ (có ${blanks})`)
-    if (q.format === 'notice' && blanksAll !== 1) fail(`${q.id}: notice cần đúng 1 chỗ trống ___ trong biển báo hoặc câu hỏi (có ${blanksAll})`)
+    if (q.task) {
+      // Câu theo dạng bài đề trên lớp: luật chỗ trống / lời đọc / tranh / đoạn đọc tuỳ dạng bài.
+      const meta = TASKS[q.task]
+      if (!meta) fail(`${q.id}: task không tồn tại: ${q.task}`)
+      else {
+        if (q.topic !== TASK_TOPIC) fail(`${q.id}: chỉ chủ điểm ${TASK_TOPIC} mới dùng task`)
+        if (meta.blank && blanksAll !== 1) fail(`${q.id}: dạng ${q.task} cần đúng 1 chỗ trống ___ (có ${blanksAll})`)
+        if (!meta.blank && blanksAll > 1) fail(`${q.id}: dạng ${q.task} có quá nhiều chỗ trống (${blanksAll})`)
+        if (meta.audio && !q.audio_en?.trim()) fail(`${q.id}: dạng ${q.task} cần lời đọc audio_en`)
+        if (!meta.audio && q.audio_en) fail(`${q.id}: chỉ dạng Nghe mới có audio_en`)
+        if (meta.picture && !q.picture?.trim()) fail(`${q.id}: dạng ${q.task} cần tranh emoji (pic)`)
+        if (meta.passage && !q.passage_en?.trim()) fail(`${q.id}: dạng ${q.task} cần đoạn đọc (p)`)
+      }
+      if (q.picture && /[A-Za-z0-9]/.test(q.picture)) fail(`${q.id}: tranh chỉ gồm emoji, không có chữ/số`)
+      for (const t of [q.audio_en ?? '']) if (VI_CHARS.test(t)) fail(`${q.id}: lời đọc có chữ tiếng Việt`)
+    } else {
+      if (q.topic === TASK_TOPIC) fail(`${q.id}: câu thuộc ${TASK_TOPIC} phải có task (dạng bài)`)
+      if (q.audio_en || q.picture) fail(`${q.id}: audio_en / picture chỉ dùng cho câu có task`)
+      if ((q.format === 'sentence' || q.format === 'dialogue') && blanks !== 1) fail(`${q.id}: ${q.format} cần đúng 1 chỗ trống ___ (có ${blanks})`)
+      if (q.format === 'notice' && blanksAll !== 1) fail(`${q.id}: notice cần đúng 1 chỗ trống ___ trong biển báo hoặc câu hỏi (có ${blanksAll})`)
+    }
     if (q.format === 'dialogue' && !/^A:/m.test(q.question_en)) fail(`${q.id}: hội thoại cần lượt lời A: và B:`)
     if (q.format === 'notice' && !q.passage_en?.trim()) fail(`${q.id}: notice cần passage_en`)
     if (q.format !== 'notice' && q.passage_en) fail(`${q.id}: chỉ notice mới có passage_en`)
@@ -68,8 +92,18 @@ export function checkEnglish(): { errors: string[]; lines: string[] } {
     const d = { easy: 0, medium: 0, hard: 0 }
     for (const q of qs) d[q.difficulty]++
     const pos = [0, 1, 2, 3].map((i) => Math.round((qs.filter((q) => q.correctIndex === i).length / Math.max(qs.length, 1)) * 100) + '%').join('/')
+    if (t === TASK_TOPIC && qs.length >= ENGLISH_PER_TOPIC) {
+      for (const task of Object.keys(TASKS) as EnglishTask[]) {
+        const n = qs.filter((q) => q.task === task).length
+        if (n < MIN_PER_TASK) fail(`chủ điểm ${t}: dạng ${task} chỉ có ${n} câu (cần ≥ ${MIN_PER_TASK})`)
+      }
+    }
     const ill = qs.filter((q) => q.illustrationId).length
     lines.push(`  ${TOPICS[t].name_en.padEnd(19)} ${qs.length} câu  dễ/vừa/khó = ${d.easy}/${d.medium}/${d.hard}  bẫy=${traps}  hình=${ill}  A/B/C/D=${pos}`)
+    if (t === TASK_TOPIC && qs.length) {
+      const per = Object.keys(TASKS).map((k) => `${k}=${qs.filter((q) => q.task === k).length}`).join(' ')
+      lines.push(`    dạng bài: ${per}`)
+    }
   }
   return { errors, lines }
 }

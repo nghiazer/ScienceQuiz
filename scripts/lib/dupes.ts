@@ -38,8 +38,18 @@ const SIM_WARN = 0.8
 // Câu ngữ pháp Tiếng Anh và câu Toán ngắn, theo dạng bài nên giống nhau nhiều hơn: nới ngưỡng, và đáp án đúng được phép lặp (vd. "doesn’t", "12").
 const SIM_ERROR_EN = 0.8
 
-const viText = (q: Question) => (q.subject === 'english' ? `${q.passage_en ?? ''} ${q.question_en}` : q.question_vi)
-const enText = (q: Question) => (q.subject === 'english' ? `${q.passage_en ?? ''} ${q.question_en}` : q.question_en)
+/**
+ * Câu Tiếng Anh có dạng bài (task, chủ điểm Ôn tập Unit 1–4): đề bài thường giống nhau ("Find the odd one out."),
+ * nên so sánh cả lời đọc, tranh (mã emoji) và bộ đáp án đã sắp xếp.
+ */
+const taskExtra = (q: Question) => {
+  if (q.subject !== 'english' || !q.task) return ''
+  const pic = q.picture ? `pic${[...q.picture].map((c) => c.codePointAt(0)?.toString(16)).join('')}` : ''
+  return ` ${q.task} ${q.audio_en ?? ''} ${pic} ${[...q.options_en].sort().join(' ')}`
+}
+const englishText = (q: Question) => (q.subject === 'english' ? `${q.passage_en ?? ''} ${q.question_en}${taskExtra(q)}` : '')
+const viText = (q: Question) => (q.subject === 'english' ? englishText(q) : q.question_vi)
+const enText = (q: Question) => (q.subject === 'english' ? englishText(q) : q.question_en)
 const answerText = (q: Question) => (q.subject === 'english' ? q.options_en[q.correctIndex] : q.options_vi[q.correctIndex])
 
 interface Prepared {

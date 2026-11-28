@@ -14,7 +14,7 @@ export const MAX_SESSION_SEC = 3600
 
 const SUBJECT_IDS: Subject[] = ['science', 'english', 'math']
 const DIFFICULTIES: Difficulty[] = ['easy', 'medium', 'hard']
-const KINDS: QuizKind[] = ['topic', 'mock', 'retry']
+const KINDS: QuizKind[] = ['topic', 'mock', 'retry', 'school']
 
 const emptyStats = () => ({ correct: 0, total: 0 })
 const emptyDifficultyStats = (): Record<Difficulty, TopicStat> => ({ easy: emptyStats(), medium: emptyStats(), hard: emptyStats() })
@@ -27,6 +27,7 @@ export const defaultProgress = (): Progress => ({
   mockCompleted: 0,
   englishMockCompleted: 0,
   mathMockCompleted: 0,
+  schoolTestCompleted: 0,
   perfectCount: 0,
   topicStats: {
     living: emptyStats(),
@@ -36,6 +37,7 @@ export const defaultProgress = (): Progress => ({
     'present-simple': emptyStats(),
     'present-continuous': emptyStats(),
     'past-simple': emptyStats(),
+    'unit-review': emptyStats(),
     logic: emptyStats(),
     arithmetic: emptyStats(),
     'number-theory': emptyStats(),
@@ -157,6 +159,8 @@ export function loadProgress(): Progress {
       recentMistakes: parseMistakes(parsed.recentMistakes),
       // Cửa hàng phụ kiện: bản lưu cũ chưa có thì chưa tiêu xu nào → số dư = tổng số câu đúng từ trước tới nay.
       coinsSpent: runOf(parsed.coinsSpent),
+      // Bài Kiểm tra trên lớp: bản lưu cũ chưa có thì là 0.
+      schoolTestCompleted: runOf(parsed.schoolTestCompleted),
       ownedAccessories: parseOwned(parsed.ownedAccessories),
     }
   } catch {
@@ -292,6 +296,7 @@ export function recordQuizResult(prev: Progress, input: RecordInput, today = tod
     mockCompleted: prev.mockCompleted + (input.kind === 'mock' && input.subject === 'science' ? 1 : 0),
     englishMockCompleted: prev.englishMockCompleted + (input.kind === 'mock' && input.subject === 'english' ? 1 : 0),
     mathMockCompleted: prev.mathMockCompleted + (input.kind === 'mock' && input.subject === 'math' ? 1 : 0),
+    schoolTestCompleted: prev.schoolTestCompleted + (input.kind === 'school' ? 1 : 0),
     perfectCount: prev.perfectCount + (percent === 100 && total > 0 ? 1 : 0),
     topicStats,
     subtopicStats,

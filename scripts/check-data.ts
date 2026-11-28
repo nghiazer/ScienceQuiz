@@ -217,7 +217,7 @@ console.log(`Phụ kiện: ${ACCESSORY_SETS.length} bộ · ${accIds.size} món 
 // Tiếng Anh
 const en = checkEnglish()
 errors.push(...en.errors)
-console.log(`\nTiếng Anh (Cambridge KET/PET): mục tiêu ${ENGLISH_PER_TOPIC} câu mỗi thì`)
+console.log(`\nTiếng Anh (3 thì Cambridge + Ôn tập Unit 1–4): mục tiêu ${ENGLISH_PER_TOPIC} câu mỗi chủ điểm`)
 for (const l of en.lines) console.log(l)
 
 // Toán TIMO

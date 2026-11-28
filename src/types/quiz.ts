@@ -1,6 +1,6 @@
 export type Subject = 'science' | 'english' | 'math'
 export type ScienceTopic = 'living' | 'physical' | 'earth' | 'inquiry'
-export type EnglishTopic = 'present-simple' | 'present-continuous' | 'past-simple'
+export type EnglishTopic = 'present-simple' | 'present-continuous' | 'past-simple' | 'unit-review'
 /** Toán chuẩn TIMO: 5 mảng thi */
 export type MathTopic = 'logic' | 'arithmetic' | 'number-theory' | 'geometry' | 'combinatorics'
 export type Topic = ScienceTopic | EnglishTopic | MathTopic
@@ -26,6 +26,8 @@ export type EnglishSubtopicId =
   | 'pc-future-plans' | 'pc-temporary' | 'pc-vs-simple' | 'pc-dialogues' | 'pc-notices'
   | 'pa-time-words' | 'pa-regular-ed' | 'pa-irregular-1' | 'pa-irregular-2' | 'pa-was-were'
   | 'pa-negative' | 'pa-questions' | 'pa-vs-present' | 'pa-dialogues' | 'pa-notices'
+  | 'ur-gadgets-school' | 'ur-frequency' | 'ur-progressive' | 'ur-food' | 'ur-quantifiers'
+  | 'ur-nature-animals' | 'ur-was-were' | 'ur-actions' | 'ur-past-regular' | 'ur-writing'
 
 export type MathSubtopicId =
   | 'log-number-patterns' | 'log-shape-patterns' | 'log-ordering-truth' | 'log-calendar-age' | 'log-work-backwards'
@@ -68,6 +70,17 @@ export interface ScienceQuestion extends BaseQuestion {
 
 export type EnglishFormat = 'sentence' | 'dialogue' | 'notice'
 
+/** Dạng bài kiểu đề kiểm tra trên lớp (chủ điểm Ôn tập Unit 1–4); mọi dạng vẫn là chọn 1 trong 4. */
+export type EnglishTask =
+  | 'listen-word' | 'listen-number' | 'listen-sentence'
+  | 'picture-word' | 'circle-word' | 'odd-one-out' | 'vocab-blank' | 'unscramble'
+  | 'read-yes-no' | 'read-true' | 'read-blank'
+  | 'grammar-choose' | 'grammar-blank' | 'verb-form' | 'match-qa' | 'find-mistake'
+  | 'punctuation' | 'correct-sentence' | 'word-order' | 'picture-answer'
+
+/** Kỹ năng (phần thi) của đề kiểm tra trên lớp */
+export type EnglishSkill = 'listening' | 'vocabulary' | 'reading' | 'grammar' | 'writing'
+
 /** Câu hỏi tiếng Anh: câu hỏi và đáp án luôn bằng tiếng Anh; chỉ phần giải thích có tiếng Việt. */
 export interface EnglishQuestion extends BaseQuestion {
   subject: 'english'
@@ -80,6 +93,12 @@ export interface EnglishQuestion extends BaseQuestion {
   options_en: Options
   /** Câu bẫy phân biệt các thì, ưu tiên đưa vào đề thi thử */
   trap?: true
+  /** Dạng bài kiểu đề trên lớp (chỉ có ở chủ điểm Ôn tập Unit 1–4) */
+  task?: EnglishTask
+  /** Lời máy đọc cho dạng Nghe (không hiện ra cho tới khi trả lời) */
+  audio_en?: string
+  /** Tranh minh họa bằng emoji cho dạng nhìn tranh */
+  picture?: string
 }
 
 /** Câu Toán TIMO: song ngữ như Khoa học; mọi con số viết bằng chữ số để vi/en khớp nhau. */
@@ -102,7 +121,8 @@ export type ScienceQuestionInput = Omit<ScienceQuestion, 'subject'>
 export type EnglishQuestionInput = Omit<EnglishQuestion, 'subject'>
 export type MathQuestionInput = Omit<MathQuestion, 'subject'>
 
-export type QuizKind = 'topic' | 'mock' | 'retry'
+/** school = bài kiểm tra kiểu trên lớp (Ôn tập Unit 1–4) */
+export type QuizKind = 'topic' | 'mock' | 'retry' | 'school'
 
 export interface AnswerRecord {
   questionId: string
@@ -169,6 +189,8 @@ export interface Progress {
   englishMockCompleted: number
   /** số bài thi thử Toán TIMO đã hoàn thành */
   mathMockCompleted: number
+  /** số bài Kiểm tra trên lớp (Tiếng Anh, Ôn tập Unit 1–4) đã hoàn thành */
+  schoolTestCompleted: number
   perfectCount: number
   topicStats: Record<Topic, TopicStat>
   /** id các câu đã trả lời, dùng để ưu tiên câu mới ở các lượt sau */
