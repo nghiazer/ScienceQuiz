@@ -11,6 +11,24 @@ const HAIR = '#5b3425'
 const GOLD = '#fcd34d'
 const GOLD_DARK = '#d97706'
 
+/*
+ * Tỉ lệ chibi: đầu vẽ theo toạ độ gốc (tâm (120, 64), bán kính 27) rồi phóng to HEAD_K lần quanh điểm (CX, HEAD_PY).
+ * Đồ đội đầu phóng ít hơn (WEAR_K) quanh chân vương miện (y = WEAR_BY) và được dời theo đầu,
+ * để vương miện cao nhất vẫn nằm trong khung (viewBox mở rộng lên trên VIEW_TOP).
+ * Phụ kiện (AccessoryParts) vẫn vẽ theo toạ độ gốc: hoa tai theo nhóm đầu, đồ đội đầu theo nhóm đồ đội đầu.
+ */
+const HEAD_K = 1.28
+const HEAD_PY = 60
+const WEAR_K = 1.18
+const WEAR_BY = 46
+const VIEW_TOP = -12
+const HEAD_T = `translate(${CX} ${HEAD_PY}) scale(${HEAD_K}) translate(${-CX} ${-HEAD_PY})`
+const WEAR_T = `translate(${CX} ${HEAD_PY + (WEAR_BY - HEAD_PY) * HEAD_K}) scale(${WEAR_K}) translate(${-CX} ${-WEAR_BY})`
+/** Tóc phía sau: chỉ nới rộng theo chiều ngang (đỉnh tóc nằm sau đầu, đuôi tóc giữ độ dài cũ). */
+const HAIR_BACK_T = `translate(${CX} 0) scale(${HEAD_K} 1) translate(${-CX} 0)`
+/** Tóc tết rủ từ mép phải của đầu: dời ra theo độ rộng mới của đầu. */
+const BRAID_T = `translate(${Math.round(30 * (HEAD_K - 1) * 10) / 10} 4)`
+
 /** Mép gấu váy: y ở hai đầu, nửa bề rộng, độ phình ở giữa (b > 0 phình xuống, b < 0 hõm lên). */
 interface Hem { y: number; hw: number; b: number }
 
@@ -333,7 +351,7 @@ interface PrincessProps {
   accessories?: WornAccessories
 }
 
-/** Công chúa mặc váy `look`, vẽ bằng SVG (khung 240×330). `still` tắt hiệu ứng động (dùng cho thẻ nhỏ). */
+/** Công chúa (tỉ lệ chibi) mặc váy `look`, vẽ bằng SVG (khung 240×342, y từ VIEW_TOP đến 330). `still` tắt hiệu ứng động (dùng cho thẻ nhỏ). */
 export function PrincessSvg({ look, className = '', title, still = false, accessories }: PrincessProps) {
   const uid = useId().replace(/[^a-zA-Z0-9]/g, '')
   const sil = look.silhouette
@@ -370,7 +388,7 @@ export function PrincessSvg({ look, className = '', title, still = false, access
   })
 
   return (
-    <svg viewBox="0 0 240 330" className={className} role="img" aria-label={title ?? 'Công chúa'} xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox={`0 ${VIEW_TOP} 240 ${330 - VIEW_TOP}`} className={className} role="img" aria-label={title ?? 'Công chúa'} xmlns="http://www.w3.org/2000/svg">
       {title && <title>{title}</title>}
       <defs>
         {look.skirt.length > 1 && (
@@ -476,19 +494,23 @@ export function PrincessSvg({ look, className = '', title, still = false, access
       {acc.hand && <HeldItemBack item={acc.hand} metal={metal} />}
 
       {/* Tóc phía sau */}
-      {hairStyle === 'bun' && <circle cx={CX} cy="33" r="14" fill={hairColor} />}
-      {hairStyle === 'braid' && <circle cx={CX} cy="33" r="12" fill={hairColor} />}
-      {hairStyle === 'curls' && (
-        <g fill={hairColor}>
-          {[[88, 70], [84, 90], [88, 110], [92, 128], [152, 70], [156, 90], [152, 110], [148, 128]].map(([x, y], i) => (
-            <circle key={i} cx={x} cy={y} r="10" />
-          ))}
-        </g>
-      )}
-      <path
-        d={hairStyle === 'long' ? 'M91 56 Q76 130 90 176 L150 176 Q164 130 149 56 Z' : 'M91 58 Q84 118 98 132 L142 132 Q156 118 149 58 Z'}
-        fill={hairColor}
-      />
+      <g transform={HEAD_T}>
+        {hairStyle === 'bun' && <circle cx={CX} cy="33" r="14" fill={hairColor} />}
+        {hairStyle === 'braid' && <circle cx={CX} cy="33" r="12" fill={hairColor} />}
+      </g>
+      <g transform={HAIR_BACK_T}>
+        {hairStyle === 'curls' && (
+          <g fill={hairColor}>
+            {[[88, 70], [84, 90], [88, 110], [92, 128], [152, 70], [156, 90], [152, 110], [148, 128]].map(([x, y], i) => (
+              <circle key={i} cx={x} cy={y} r="10" />
+            ))}
+          </g>
+        )}
+        <path
+          d={hairStyle === 'long' ? 'M91 56 Q76 130 90 176 L150 176 Q164 130 149 56 Z' : 'M91 58 Q84 118 98 132 L142 132 Q156 118 149 58 Z'}
+          fill={hairColor}
+        />
+      </g>
 
       {/* Chân & giày */}
       <rect x="107" y="236" width="9" height="66" rx="4" fill={SKIN} />
@@ -781,35 +803,60 @@ export function PrincessSvg({ look, className = '', title, still = false, access
         </g>
       )}
 
-      {/* Đầu */}
-      <circle cx={CX} cy="64" r="27" fill={SKIN} />
-      <path d="M93 66 Q96 90 120 91 Q144 90 147 66 Q140 86 120 86 Q100 86 93 66Z" fill={SKIN_SHADE} opacity="0.3" />
-      <path d="M93 60 Q94 34 120 34 Q146 34 147 60 Q138 46 120 46 Q102 46 93 60Z" fill={hairColor} />
-      <path d="M100 48 Q108 40 120 40" fill="none" stroke="#fff" strokeOpacity="0.25" strokeWidth="2" strokeLinecap="round" />
-      <ellipse cx="109" cy="68" rx="3.4" ry="4.4" fill="#2b1a12" />
-      <ellipse cx="131" cy="68" rx="3.4" ry="4.4" fill="#2b1a12" />
-      <circle cx="110.2" cy="66.4" r="1.3" fill="#fff" />
-      <circle cx="132.2" cy="66.4" r="1.3" fill="#fff" />
-      <path d="M105.5 64 L102.5 62 M134.5 64 L137.5 62" stroke="#2b1a12" strokeWidth="1.4" strokeLinecap="round" />
-      <circle cx="102" cy="77" r="5" fill="#fb7185" opacity="0.4" />
-      <circle cx="138" cy="77" r="5" fill="#fb7185" opacity="0.4" />
-      <path d="M113 79 Q120 86 127 79 Z" fill="#fb7185" stroke="#c2410c" strokeWidth="1.6" strokeLinejoin="round" />
-      <path d="M104 60 Q109 57 114 59M126 59 Q131 57 136 60" fill="none" stroke={hairColor} strokeWidth="1.8" strokeLinecap="round" />
-      <ellipse cx="120" cy="92" rx="5" ry="2" fill={SKIN_SHADE} opacity="0.5" />
-      {acc.jewelry && <Earrings item={acc.jewelry} metal={metal} />}
-      {look.earrings && !acc.jewelry && (
-        <g stroke="#fff" strokeWidth="0.7">
-          <circle cx="93" cy="74" r="2.2" fill={GOLD} />
-          <circle cx="147" cy="74" r="2.2" fill={GOLD} />
-          <path d="M93 76 L93 80 M147 76 L147 80" stroke={GOLD_DARK} strokeWidth="1" />
-          <Gem x={93} y={84} r={3.4} fill="#f472b6" />
-          <Gem x={147} y={84} r={3.4} fill="#f472b6" />
+      {/* Đầu (chibi: vẽ theo toạ độ gốc, phóng to bằng HEAD_T) */}
+      <g transform={HEAD_T}>
+        <ellipse cx="120" cy="92" rx="5" ry="2" fill={SKIN_SHADE} opacity="0.5" />
+        <circle cx={CX} cy="64" r="27" fill={SKIN} />
+        <path d="M95 70 Q99 90 120 91 Q141 90 145 70 Q139 86 120 87 Q101 86 95 70Z" fill={SKIN_SHADE} opacity="0.25" />
+        {/* Tóc mái: đỉnh tròn, mép dưới lượn thành từng lọn */}
+        <path
+          d="M92 66 Q90 34 120 33 Q150 34 148 66 Q146 54 139 49 Q135 58 128 51 Q121 60 114 51 Q107 58 101 50 Q95 55 92 66Z"
+          fill={hairColor}
+        />
+        <path d="M99 46 Q107 38 119 38" fill="none" stroke="#fff" strokeOpacity="0.3" strokeWidth="2.2" strokeLinecap="round" />
+        {/* Lông mày */}
+        <path d="M104.5 60 Q109 58 113.5 59.5 M126.5 59.5 Q131 58 135.5 60" fill="none" stroke={hairColor} strokeWidth="1.5" strokeLinecap="round" />
+        {/* Mắt to, hai đốm sáng, mi cong */}
+        <g fill="#3b2418">
+          <ellipse cx="109" cy="69" rx="4.5" ry="5.6" />
+          <ellipse cx="131" cy="69" rx="4.5" ry="5.6" />
         </g>
-      )}
+        <g fill="#7c4a32" opacity="0.7">
+          <ellipse cx="109" cy="71.6" rx="3" ry="2.4" />
+          <ellipse cx="131" cy="71.6" rx="3" ry="2.4" />
+        </g>
+        <g fill="#fff">
+          <circle cx="110.8" cy="66.6" r="1.9" />
+          <circle cx="132.8" cy="66.6" r="1.9" />
+          <circle cx="107.4" cy="71.6" r="0.9" />
+          <circle cx="129.4" cy="71.6" r="0.9" />
+        </g>
+        <path
+          d="M104.6 66.4 L101.8 64.4 M105.4 64.6 L103.4 62.2 M135.4 66.4 L138.2 64.4 M134.6 64.6 L136.6 62.2"
+          stroke="#3b2418" strokeWidth="1.2" strokeLinecap="round"
+        />
+        {/* Má hồng + mũi + miệng cười nhỏ */}
+        <ellipse cx="101" cy="77.5" rx="5.2" ry="3.2" fill="#fb7185" opacity="0.38" />
+        <ellipse cx="139" cy="77.5" rx="5.2" ry="3.2" fill="#fb7185" opacity="0.38" />
+        <circle cx="99.5" cy="76.6" r="0.9" fill="#fff" opacity="0.7" />
+        <circle cx="137.5" cy="76.6" r="0.9" fill="#fff" opacity="0.7" />
+        <ellipse cx="120" cy="75" rx="1.1" ry="0.8" fill={SKIN_SHADE} />
+        <path d="M116 79.2 Q120 84.6 124 79.2 Q120 80.6 116 79.2Z" fill="#f43f5e" stroke="#be123c" strokeWidth="1" strokeLinejoin="round" />
+        {acc.jewelry && <Earrings item={acc.jewelry} metal={metal} />}
+        {look.earrings && !acc.jewelry && (
+          <g stroke="#fff" strokeWidth="0.7">
+            <circle cx="93" cy="74" r="2.2" fill={GOLD} />
+            <circle cx="147" cy="74" r="2.2" fill={GOLD} />
+            <path d="M93 76 L93 80 M147 76 L147 80" stroke={GOLD_DARK} strokeWidth="1" />
+            <Gem x={93} y={84} r={3.4} fill="#f472b6" />
+            <Gem x={147} y={84} r={3.4} fill="#f472b6" />
+          </g>
+        )}
+      </g>
 
       {/* Tóc tết / tóc xoăn phía trước */}
       {hairStyle === 'braid' && (
-        <g>
+        <g transform={BRAID_T}>
           <g fill={hairColor}>
             {[0, 1, 2, 3, 4, 5].map((i) => (
               <ellipse key={i} cx={150 + (i % 2 ? 2 : -2)} cy={96 + i * 12} rx="6" ry="7" />
@@ -824,50 +871,52 @@ export function PrincessSvg({ look, className = '', title, still = false, access
         </g>
       )}
 
-      {/* Vương miện / nơ tóc (đồ đội đầu đang đeo thì thay hẳn) */}
-      {acc.head && <HeadPiece item={acc.head} metal={metal} />}
-      {!acc.head && look.tiara === 'simple' && (
-        <g>
-          <path d="M104 44 L107 31 L114 39 L120 27 L126 39 L133 31 L136 44 Q120 49 104 44Z" fill={`url(#${id('gd')})`} stroke={GOLD_DARK} strokeWidth="1" />
-          <circle cx="120" cy="36" r="2.6" fill="#f472b6" />
-        </g>
-      )}
-      {!acc.head && look.tiara === 'jeweled' && (
-        <g>
-          <path d="M101 46 L104 28 L112 38 L120 22 L128 38 L136 28 L139 46 Q120 52 101 46Z" fill={`url(#${id('gd')})`} stroke={GOLD_DARK} strokeWidth="1" />
-          <circle cx="104" cy="28" r="2.6" fill="#fff" stroke={GOLD_DARK} strokeWidth="0.6" />
-          <circle cx="136" cy="28" r="2.6" fill="#fff" stroke={GOLD_DARK} strokeWidth="0.6" />
-          <Gem x={120} y={32} r={5.5} fill="#38bdf8" />
-          <Gem x={110} y={43} r={3} fill="#f472b6" />
-          <Gem x={130} y={43} r={3} fill="#f472b6" />
-        </g>
-      )}
-      {!acc.head && look.tiara === 'grand' && (
-        <g>
-          <path d="M97 47 L100 24 L109 36 L113 14 L120 30 L127 14 L131 36 L140 24 L143 47 Q120 54 97 47Z" fill={`url(#${id('gd')})`} stroke={GOLD_DARK} strokeWidth="1.2" />
-          <circle cx="100" cy="24" r="3" fill="#fff" stroke={GOLD_DARK} strokeWidth="0.6" />
-          <circle cx="140" cy="24" r="3" fill="#fff" stroke={GOLD_DARK} strokeWidth="0.6" />
-          <circle cx="113" cy="14" r="3" fill="#fff" stroke={GOLD_DARK} strokeWidth="0.6" />
-          <circle cx="127" cy="14" r="3" fill="#fff" stroke={GOLD_DARK} strokeWidth="0.6" />
-          <Gem x={120} y={36} r={7} fill="#a855f7" />
-          <Gem x={107} y={44} r={3.4} fill="#38bdf8" />
-          <Gem x={133} y={44} r={3.4} fill="#38bdf8" />
-        </g>
-      )}
-      {!acc.head && look.tiara === 'crown' && (
-        <g>
-          <path d="M98 48 L96 26 Q108 14 120 26 Q132 14 144 26 L142 48 Q120 55 98 48Z" fill={`url(#${id('gd')})`} stroke={GOLD_DARK} strokeWidth="1.2" />
-          <path d="M100 28 Q120 8 140 28" fill="none" stroke={`url(#${id('gd')})`} strokeWidth="4" />
-          <path d="M100 28 Q120 8 140 28 M120 18 V40" fill="none" stroke={GOLD_DARK} strokeWidth="0.8" />
-          <path d="M98 44 Q120 50 142 44" fill="none" stroke="#fff" strokeWidth="2.6" strokeDasharray="0.1 4.5" strokeLinecap="round" />
-          <circle cx="120" cy="14" r="4.5" fill={`url(#${id('gd')})`} stroke={GOLD_DARK} strokeWidth="0.8" />
-          <path d="M120 9 V2 M116.5 5 H123.5" stroke={GOLD_DARK} strokeWidth="1.6" strokeLinecap="round" />
-          <Gem x={120} y={32} r={6.5} fill="#ef4444" />
-          <Gem x={105} y={36} r={3.6} fill="#22c55e" />
-          <Gem x={135} y={36} r={3.6} fill="#22c55e" />
-        </g>
-      )}
-      {!acc.head && !look.tiara && <Bow x={CX + 14} y={30} color={look.accent} />}
+      {/* Vương miện / nơ tóc (đồ đội đầu đang đeo thì thay hẳn); dời và phóng theo đầu chibi bằng WEAR_T */}
+      <g transform={WEAR_T}>
+        {acc.head && <HeadPiece item={acc.head} metal={metal} />}
+        {!acc.head && look.tiara === 'simple' && (
+          <g>
+            <path d="M104 44 L107 31 L114 39 L120 27 L126 39 L133 31 L136 44 Q120 49 104 44Z" fill={`url(#${id('gd')})`} stroke={GOLD_DARK} strokeWidth="1" />
+            <circle cx="120" cy="36" r="2.6" fill="#f472b6" />
+          </g>
+        )}
+        {!acc.head && look.tiara === 'jeweled' && (
+          <g>
+            <path d="M101 46 L104 28 L112 38 L120 22 L128 38 L136 28 L139 46 Q120 52 101 46Z" fill={`url(#${id('gd')})`} stroke={GOLD_DARK} strokeWidth="1" />
+            <circle cx="104" cy="28" r="2.6" fill="#fff" stroke={GOLD_DARK} strokeWidth="0.6" />
+            <circle cx="136" cy="28" r="2.6" fill="#fff" stroke={GOLD_DARK} strokeWidth="0.6" />
+            <Gem x={120} y={32} r={5.5} fill="#38bdf8" />
+            <Gem x={110} y={43} r={3} fill="#f472b6" />
+            <Gem x={130} y={43} r={3} fill="#f472b6" />
+          </g>
+        )}
+        {!acc.head && look.tiara === 'grand' && (
+          <g>
+            <path d="M97 47 L100 24 L109 36 L113 14 L120 30 L127 14 L131 36 L140 24 L143 47 Q120 54 97 47Z" fill={`url(#${id('gd')})`} stroke={GOLD_DARK} strokeWidth="1.2" />
+            <circle cx="100" cy="24" r="3" fill="#fff" stroke={GOLD_DARK} strokeWidth="0.6" />
+            <circle cx="140" cy="24" r="3" fill="#fff" stroke={GOLD_DARK} strokeWidth="0.6" />
+            <circle cx="113" cy="14" r="3" fill="#fff" stroke={GOLD_DARK} strokeWidth="0.6" />
+            <circle cx="127" cy="14" r="3" fill="#fff" stroke={GOLD_DARK} strokeWidth="0.6" />
+            <Gem x={120} y={36} r={7} fill="#a855f7" />
+            <Gem x={107} y={44} r={3.4} fill="#38bdf8" />
+            <Gem x={133} y={44} r={3.4} fill="#38bdf8" />
+          </g>
+        )}
+        {!acc.head && look.tiara === 'crown' && (
+          <g>
+            <path d="M98 48 L96 26 Q108 14 120 26 Q132 14 144 26 L142 48 Q120 55 98 48Z" fill={`url(#${id('gd')})`} stroke={GOLD_DARK} strokeWidth="1.2" />
+            <path d="M100 28 Q120 8 140 28" fill="none" stroke={`url(#${id('gd')})`} strokeWidth="4" />
+            <path d="M100 28 Q120 8 140 28 M120 18 V40" fill="none" stroke={GOLD_DARK} strokeWidth="0.8" />
+            <path d="M98 44 Q120 50 142 44" fill="none" stroke="#fff" strokeWidth="2.6" strokeDasharray="0.1 4.5" strokeLinecap="round" />
+            <circle cx="120" cy="14" r="4.5" fill={`url(#${id('gd')})`} stroke={GOLD_DARK} strokeWidth="0.8" />
+            <path d="M120 9 V2 M116.5 5 H123.5" stroke={GOLD_DARK} strokeWidth="1.6" strokeLinecap="round" />
+            <Gem x={120} y={32} r={6.5} fill="#ef4444" />
+            <Gem x={105} y={36} r={3.6} fill="#22c55e" />
+            <Gem x={135} y={36} r={3.6} fill="#22c55e" />
+          </g>
+        )}
+        {!acc.head && !look.tiara && <Bow x={CX + 14} y={30} color={look.accent} />}
+      </g>
 
       {/* Vòng cổ */}
       {acc.jewelry && (
