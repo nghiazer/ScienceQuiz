@@ -47,12 +47,15 @@ export function shortTime(iso: string): string {
   return `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`
 }
 
-/** Môn hiển thị cho phụ huynh: các môn đang mở, cộng thêm Toán nếu bé đã có dữ liệu Toán. */
+/** Môn hiển thị cho phụ huynh: các môn đang mở, cộng thêm môn đang ẩn nào bé đã có dữ liệu (để không mất lịch sử). */
 export function parentSubjects(p: Progress): Subject[] {
-  const mathUsed =
-    Object.values(TOPICS).some((t) => t.subject === 'math' && p.topicStats[t.id]?.total > 0) ||
-    p.history.some((h) => h.subject === 'math')
-  return mathUsed && !VISIBLE_SUBJECTS.includes('math') ? [...VISIBLE_SUBJECTS, 'math'] : VISIBLE_SUBJECTS
+  const hiddenUsed = (Object.keys(SUBJECT_COLOR) as Subject[]).filter(
+    (s) =>
+      !VISIBLE_SUBJECTS.includes(s) &&
+      (Object.values(TOPICS).some((t) => t.subject === s && p.topicStats[t.id]?.total > 0) ||
+        p.history.some((h) => h.subject === s)),
+  )
+  return [...VISIBLE_SUBJECTS, ...hiddenUsed]
 }
 
 /** Tổng số phút học (làm tròn) từ lịch sử. */

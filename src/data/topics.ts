@@ -311,10 +311,10 @@ export const SUBTOPICS: Record<SubtopicId, { topic: Topic; vi: string; en: strin
 }
 
 /**
- * Các môn hiển thị trên giao diện (thanh chọn môn, môn mở sẵn). Môn Toán TIMO đang ẩn theo yêu cầu;
- * dữ liệu và tiến độ Toán vẫn được giữ. Muốn hiện lại: thêm 'math' vào danh sách này.
+ * Các môn hiển thị trên giao diện (thanh chọn môn, môn mở sẵn). Môn Khoa học đang ẩn theo yêu cầu;
+ * dữ liệu và tiến độ Khoa học vẫn được giữ. Muốn hiện lại: thêm 'science' vào danh sách này.
  */
-export const VISIBLE_SUBJECTS: Subject[] = ['science', 'english']
+export const VISIBLE_SUBJECTS: Subject[] = ['english', 'math']
 
 export const SUBJECT_TOPICS: Record<Subject, Topic[]> = {
   science: ['living', 'physical', 'earth', 'inquiry'],
