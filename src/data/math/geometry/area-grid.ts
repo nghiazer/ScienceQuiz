@@ -303,9 +303,9 @@ export const AREA_GRID: MathQuestionInput[] = [
   // 48
   q('easy',
     ['Nền nhà tắm cần lát 5 hàng, mỗi hàng 4 viên gạch. Thợ đã lát được 17 viên. Còn phải lát thêm bao nhiêu viên?', 'A bathroom floor needs 5 rows of 4 tiles. The builder has laid 17 tiles. How many more tiles are needed?'],
-    [['3 viên', '3 tiles'], ['1 viên', '1 tile'], ['8 viên', '8 tiles'], ['37 viên', '37 tiles']],
-    ['Tìm số gạch của cả nền bằng phép nhân, rồi trừ số đã lát.', 'Cả nền: 5 × 4 = 20 viên. Còn thiếu: 20 − 17 = 3 viên. (8 là lấy 5 + 4 = 9 rồi 17 − 9; 37 là cộng 20 + 17.)'],
-    ['Find all the tiles with a multiplication, then subtract the ones laid.', 'Whole floor: 5 × 4 = 20 tiles. Still needed: 20 − 17 = 3 tiles. (8 comes from 5 + 4 = 9 and 17 − 9; 37 adds 20 + 17.)']),
+    [['3 viên', '3 tiles'], ['1 viên', '1 tile'], ['4 viên', '4 tiles'], ['37 viên', '37 tiles']],
+    ['Tìm số gạch của cả nền bằng phép nhân, rồi trừ số đã lát.', 'Cả nền: 5 × 4 = 20 viên. Còn thiếu: 20 − 17 = 3 viên. (4 là tưởng còn thiếu nguyên 1 hàng 4 viên; 37 là cộng 20 + 17.)'],
+    ['Find all the tiles with a multiplication, then subtract the ones laid.', 'Whole floor: 5 × 4 = 20 tiles. Still needed: 20 − 17 = 3 tiles. (4 assumes a whole row of 4 tiles is missing; 37 adds 20 + 17.)']),
   // 49
   q('medium',
     ['Minh muốn phủ kín hình chữ nhật 4 ô × 3 ô bằng gạch đồ chơi, mỗi viên phủ đúng 1 ô. Gạch được bán theo hộp, mỗi hộp 5 viên. Minh cần mua ít nhất bao nhiêu hộp?', 'Minh wants to cover a 4 × 3 rectangle of squares with toy tiles, each tile covering exactly 1 square. The tiles are sold in boxes of 5. What is the fewest boxes he must buy?'],
@@ -361,7 +361,7 @@ export const AREA_GRID: MathQuestionInput[] = [
     ['Đếm cả bánh bằng phép nhân, rồi trừ 4 miếng góc.', '3 × 3 = 9 miếng; 9 − 4 = 5 miếng (miếng chính giữa và 4 miếng giữa cạnh). (1 là quên các miếng giữa cạnh; 13 là cộng thay vì trừ.)'],
     ['Count the whole cake by multiplying, then take away the 4 corners.', '3 × 3 = 9 pieces; 9 − 4 = 5 pieces (the centre and the 4 middle-edge pieces). (1 forgets the middle-edge pieces; 13 adds instead of subtracting.)']),
   // 58
-  q('medium',
+  q('hard',
     ['Hình chữ nhật có chiều dài gấp 2 lần chiều rộng và diện tích 18 cm² (các cạnh là số cm nguyên). Chiều dài là bao nhiêu?', 'A rectangle\'s length is 2 times its width, and its area is 18 cm² (whole-cm sides). How long is it?'],
     [cm(6), cm(9), cm(3), cm(12)],
     ['Thử chiều rộng 1, 2, 3, … rồi nhân đôi để có chiều dài.', 'Rộng 1 → 1 × 2 = 2; rộng 2 → 2 × 4 = 8; rộng 3 → 3 × 6 = 18 ✓. Chiều dài là 6 cm. (3 cm là chiều rộng; 9 là lấy 18 : 2, nhưng 2 × 9 không có dài gấp 2 lần rộng.)'],
@@ -404,10 +404,10 @@ export const AREA_GRID: MathQuestionInput[] = [
     ['Each square here is not 1 cm² but 2 × 2 = 4 cm².', '5 squares × 4 cm² = 20 cm². (10 is the wrong 5 × 2; 5 treats each square as 1 cm².)']),
   // 65
   q('easy',
-    ['Luống rau có 3 hàng, mỗi hàng 6 cây. Hàng đầu tiên trồng cà rốt, các hàng còn lại trồng cải. Có bao nhiêu cây cải?', 'A vegetable patch has 3 rows of 6 plants. The first row is carrots and the other rows are cabbages. How many cabbages are there?'],
-    [['12 cây', '12 plants'], ['18 cây', '18 plants'], ['6 cây', '6 plants'], ['15 cây', '15 plants']],
-    ['Bỏ hàng cà rốt đi thì còn 3 − 1 = 2 hàng cải.', '2 × 6 = 12 cây cải (hay 18 − 6 = 12). (18 là cả luống; 15 là trừ nhầm 3 thay vì 6.)'],
-    ['Without the carrot row, 3 − 1 = 2 rows of cabbages are left.', '2 × 6 = 12 cabbages (or 18 − 6 = 12). (18 is the whole patch; 15 takes away 3 instead of 6.)']),
+    ['Mai vẽ bảng 3 ô × 3 ô, mỗi ô có diện tích 1 cm², rồi tô đen xen kẽ như bàn cờ sao cho 4 ô ở góc đều màu đen. Phần màu đen có diện tích bao nhiêu?', 'Mai draws a 3 × 3 board where each square has an area of 1 cm², then colours it black and white like a chessboard so that the 4 corner squares are black. What is the area of the black part?'],
+    [cm2(5), cm2(4), cm2(9), cm2(6)],
+    ['Tô xen kẽ thì ô đen không chung cạnh với ô đen: đen ở 4 góc và ô chính giữa.', '4 ô góc + 1 ô giữa = 5 ô đen, mỗi ô 1 cm²: 5 cm². (4 cm² là phần màu trắng; 9 cm² là cả bảng; 6 cm² là đếm 2 đường chéo 3 + 3, tính ô giữa 2 lần.)'],
+    ['On a chessboard pattern no two black squares share a side: black is the 4 corners and the centre.', '4 corners + 1 centre = 5 black squares of 1 cm² each: 5 cm². (4 cm² is the white part; 9 cm² is the whole board; 6 cm² adds the 2 diagonals 3 + 3, counting the centre twice.)']),
   // 66
   q('medium',
     ['Các mảnh giấy màu hình vuông có cạnh 3 cm. Cần bao nhiêu mảnh để dán kín bìa vở 12 cm × 6 cm (không chồng, không cắt mảnh nào)?', 'Square pieces of coloured paper have 3 cm sides. How many pieces are needed to cover a 12 cm × 6 cm notebook cover exactly (no overlaps, no cutting)?'],
@@ -417,15 +417,15 @@ export const AREA_GRID: MathQuestionInput[] = [
   // 67
   q('easy',
     ['Hình vuông 4 ô × 4 ô được cắt theo các đường kẻ dọc thành 4 dải bằng nhau. Mỗi dải có diện tích bao nhiêu ô vuông?', 'A square of 4 × 4 squares is cut along the vertical lines into 4 equal strips. What is the area of each strip in squares?'],
-    [sq(4), sq(16), sq(1), sq(8)],
+    [sq(4), sq(16), ['1 ô vuông', '1 square'], sq(8)],
     ['Mỗi dải chính là 1 cột của hình vuông.', 'Mỗi cột có 4 ô, nên mỗi dải 4 ô vuông (16 : 4 = 4). (16 là cả hình; 1 là chỉ một ô.)'],
     ['Each strip is just 1 column of the square.', 'Each column has 4 squares, so each strip is 4 squares (16 ÷ 4 = 4). (16 is the whole square; 1 is a single square.)']),
   // 68
   q('hard',
-    ['Một hình vuông được cắt thành 2 hình chữ nhật bằng nhau. Mỗi hình chữ nhật có chu vi 18 cm. Diện tích hình vuông ban đầu là bao nhiêu?', 'A square is cut into 2 equal rectangles. Each rectangle has a perimeter of 18 cm. What was the area of the square?'],
-    [cm2(36), cm2(18), cm2(81), cm2(72)],
-    ['Chu vi mỗi hình chữ nhật = 2 cạnh hình vuông + 2 nửa cạnh = 3 cạnh hình vuông.', '3 cạnh = 18 cm → cạnh 18 : 3 = 6 cm. Diện tích: 6 × 6 = 36 cm². (18 là diện tích một hình chữ nhật; 81 là tưởng cạnh 9 cm.)'],
-    ['Each rectangle\'s perimeter = 2 sides of the square + 2 half sides = 3 sides of the square.', '3 sides = 18 cm → side 18 ÷ 3 = 6 cm. Area: 6 × 6 = 36 cm². (18 is one rectangle\'s area; 81 assumes a 9 cm side.)']),
+    ['Một hình vuông được cắt thành 2 hình chữ nhật bằng nhau. Mỗi hình chữ nhật có chu vi 24 cm. Diện tích hình vuông ban đầu là bao nhiêu?', 'A square is cut into 2 equal rectangles. Each rectangle has a perimeter of 24 cm. What was the area of the square?'],
+    [cm2(64), cm2(32), cm2(144), cm2(36)],
+    ['Chu vi mỗi hình chữ nhật = 2 cạnh hình vuông + 2 nửa cạnh = 3 cạnh hình vuông.', '3 cạnh = 24 cm → cạnh 24 : 3 = 8 cm. Diện tích: 8 × 8 = 64 cm². (32 là diện tích một hình chữ nhật; 144 là tưởng cạnh 24 : 2 = 12 cm; 36 là tưởng cạnh 24 : 4 = 6 cm.)'],
+    ['Each rectangle\'s perimeter = 2 sides of the square + 2 half sides = 3 sides of the square.', '3 sides = 24 cm → side 24 ÷ 3 = 8 cm. Area: 8 × 8 = 64 cm². (32 is one rectangle\'s area; 144 assumes a side of 24 ÷ 2 = 12 cm; 36 assumes a side of 24 ÷ 4 = 6 cm.)']),
   // 69
   q('easy',
     ['Trên giấy kẻ ô, Linh tô một hình vuông 4 ô × 4 ô, rồi tô thêm 1 hàng 4 ô sát cạnh trên. Linh đã tô tất cả bao nhiêu ô?', 'On grid paper, Linh colours a square of 4 × 4 squares, then colours 1 more row of 4 squares along the top. How many squares has she coloured altogether?'],
@@ -487,7 +487,7 @@ export const AREA_GRID: MathQuestionInput[] = [
     ['Mỗi đường chéo đi qua 5 ô; hai đường chéo cắt nhau ở ô chính giữa.', '5 + 5 = 10, nhưng ô giữa bị đếm 2 lần: 10 − 1 = 9 ô. (10 là quên phần chung; 8 là trừ tới 2.)'],
     ['Each diagonal passes through 5 squares; the two cross at the centre square.', '5 + 5 = 10, but the centre is counted twice: 10 − 1 = 9 squares. (10 forgets the shared square; 8 takes away 2.)']),
   // 79
-  q('hard',
+  q('medium',
     ['Tờ nhãn dán có 6 hàng, mỗi hàng 6 nhãn. Lan bóc hết 2 hàng trên cùng, rồi bóc tiếp tất cả những nhãn còn lại ở cột ngoài cùng bên trái. Tờ còn lại bao nhiêu nhãn?', 'A label sheet has 6 rows of 6 labels. Lan peels off the whole top 2 rows, then peels off all the labels still left in the far-left column. How many labels are left on the sheet?'],
     [['20 nhãn', '20 labels'], ['18 nhãn', '18 labels'], ['24 nhãn', '24 labels'], ['25 nhãn', '25 labels']],
     ['Sau khi bóc 2 hàng, cột bên trái chỉ còn 4 nhãn chứ không còn 6.', 'Còn 4 hàng × 6 = 24 nhãn. Cột trái còn 4 nhãn: 24 − 4 = 20 nhãn (4 hàng × 5 cột). (18 là trừ cả 6 nhãn của cột; 24 là quên cột.)'],
@@ -499,7 +499,7 @@ export const AREA_GRID: MathQuestionInput[] = [
     ['Cắt rồi ghép lại không làm mất hay thêm phần nào, nên diện tích giữ nguyên.', 'Hình mới vẫn có diện tích 6 cm². (18 là 6 × 3; 2 là 6 : 3; 9 là 6 + 3 — số mảnh không làm đổi diện tích.)'],
     ['Cutting and rearranging neither loses nor adds any part, so the area stays the same.', 'The new shape still has an area of 6 cm². (18 is 6 × 3; 2 is 6 ÷ 3; 9 is 6 + 3 — the number of pieces does not change the area.)']),
   // 81
-  q('medium',
+  q('hard',
     ['Tấm chăn búp bê gồm 4 hàng, mỗi hàng 4 miếng vải vuông, mỗi miếng có cạnh 3 cm. Diện tích tấm chăn là bao nhiêu?', 'A doll\'s quilt has 4 rows of 4 square patches, and each patch has 3 cm sides. What is the area of the quilt?'],
     [cm2(144), cm2(48), cm2(16), cm2(36)],
     ['Tìm số miếng vải, rồi nhân với diện tích một miếng.', '4 × 4 = 16 miếng, mỗi miếng 3 × 3 = 9 cm²: 16 × 9 = 144 cm² (hay cạnh chăn 12 cm: 12 × 12 = 144). (48 là nhân nhầm 16 × 3; 16 là số miếng.)'],
@@ -517,7 +517,7 @@ export const AREA_GRID: MathQuestionInput[] = [
     ['Ba hình 5 × 5, 7 × 3, 8 × 2 có cùng chu vi 20 cm với hình 6 × 4 — nhưng cùng chu vi chưa chắc cùng diện tích.', '6 × 4 = 24 cm². 3 × 8 = 24 cm² ✓; 5 × 5 = 25; 7 × 3 = 21; 8 × 2 = 16.'],
     ['5 × 5, 7 × 3 and 8 × 2 all share the 20 cm perimeter of 6 × 4 — but the same perimeter does not mean the same area.', '6 × 4 = 24 cm². 3 × 8 = 24 cm² ✓; 5 × 5 = 25; 7 × 3 = 21; 8 × 2 = 16.']),
   // 84
-  q('hard',
+  q('medium',
     ['Hình chữ nhật dài 3 cm, rộng 2 cm. Nếu tăng cả chiều dài và chiều rộng lên gấp 2 lần thì diện tích tăng lên gấp mấy lần?', 'A rectangle is 3 cm long and 2 cm wide. If both the length and the width are made 2 times as long, how many times bigger does the area become?'],
     [['4 lần', '4 times'], ['2 lần', '2 times'], ['8 lần', '8 times'], ['24 lần', '24 times']],
     ['Vẽ ra: hình mới chia được thành 2 hàng × 2 cột hình cũ.', 'Cũ: 3 × 2 = 6 cm². Mới: 6 × 4 = 24 cm². 24 : 6 = 4 lần. (2 lần là quên rằng cả hai chiều đều gấp đôi; 24 là diện tích mới, không phải số lần.)'],
@@ -536,10 +536,10 @@ export const AREA_GRID: MathQuestionInput[] = [
     ['List the pairs that multiply to 12, then find each perimeter.', '1 × 12: 26 cm; 2 × 6: 16 cm; 3 × 4: 14 cm. The smallest is 14 cm (the shape closest to a square). (26 is the biggest perimeter; 12 mixes it up with the area.)']),
   // 87
   q('medium',
-    ['Hình vuông cạnh 4 cm và hình vuông cạnh 2 cm được đặt sát nhau (không chồng lên nhau). Hình ghép có diện tích bao nhiêu?', 'A square with 4 cm sides and a square with 2 cm sides are placed side by side (no overlap). What is the area of the combined shape?'],
-    [cm2(20), cm2(36), cm2(24), cm2(12)],
-    ['Tính diện tích từng hình vuông rồi cộng — hình ghép không phải hình vuông cạnh 4 + 2 = 6 cm.', '4 × 4 = 16 cm², 2 × 2 = 4 cm²: 16 + 4 = 20 cm². (36 là 6 × 6; 24 là cả hình chữ nhật 6 × 4 bao ngoài.)'],
-    ['Find each square\'s area and add — the shape is not a square with 4 + 2 = 6 cm sides.', '4 × 4 = 16 cm², 2 × 2 = 4 cm²: 16 + 4 = 20 cm². (36 is 6 × 6; 24 is the whole 6 × 4 rectangle around it.)']),
+    ['Hình vuông cạnh 5 cm và hình vuông cạnh 3 cm được đặt sát nhau (không chồng lên nhau). Hình ghép có diện tích bao nhiêu?', 'A square with 5 cm sides and a square with 3 cm sides are placed side by side (no overlap). What is the area of the combined shape?'],
+    [cm2(34), cm2(64), cm2(40), cm2(16)],
+    ['Tính diện tích từng hình vuông rồi cộng — hình ghép không phải hình vuông cạnh 5 + 3 = 8 cm.', '5 × 5 = 25 cm², 3 × 3 = 9 cm²: 25 + 9 = 34 cm². (64 là 8 × 8; 40 là cả hình chữ nhật 8 × 5 bao ngoài; 16 là trừ 25 − 9 thay vì cộng.)'],
+    ['Find each square\'s area and add — the shape is not a square with 5 + 3 = 8 cm sides.', '5 × 5 = 25 cm², 3 × 3 = 9 cm²: 25 + 9 = 34 cm². (64 is 8 × 8; 40 is the whole 8 × 5 rectangle around it; 16 subtracts 25 − 9 instead of adding.)']),
   // 88
   q('hard',
     ['Bảng có 4 ô × 4 ô. Có thể đặt nhiều nhất bao nhiêu thanh 1 ô × 3 ô lên bảng, nằm theo đường kẻ, không chồng lên nhau và không thò ra ngoài?', 'A board has 4 × 4 squares. What is the greatest number of 1 × 3 bars that can be placed on it along the lines, with no overlaps and nothing sticking out?'],

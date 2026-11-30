@@ -256,10 +256,10 @@ export const CUBES_NETS: MathQuestionInput[] = [
     ['The corner cube takes away 3 outside faces, but uncovers 3 new faces in the gap.', 'Lose 3 faces, gain 3 faces of the neighbouring cubes: 24 − 3 + 3 = 24. The number does not change.']),
   // 41
   q('easy',
-    ['Hộp sữa của An có dạng hình hộp chữ nhật. Hộp sữa có bao nhiêu đỉnh (góc)?', 'An\'s milk carton has the shape of a cuboid. How many corners does the carton have?'],
-    ['8', '12', '6', '4'],
-    ['Hình hộp chữ nhật có số đỉnh giống hình lập phương; chỉ khác là các mặt là hình chữ nhật.', 'Mặt trên có 4 góc, mặt dưới có 4 góc: 4 + 4 = 8 đỉnh. (12 là số cạnh, 6 là số mặt.)'],
-    ['A cuboid has the same number of corners as a cube; only its faces are rectangles.', 'The top has 4 corners and the bottom has 4 corners: 4 + 4 = 8 corners. (12 is the edges, 6 is the faces.)']),
+    ['Mẹ cắt chiếc bánh hình lập phương làm đôi bằng 1 nhát dao thẳng đứng qua chính giữa. Mỗi nửa bánh có bao nhiêu mặt phẳng?', 'Mum cuts a cube-shaped cake in half with 1 straight cut down through the middle. How many flat faces does each half have?'],
+    ['6', '3', '5', '7'],
+    ['Nhát cắt chia đôi khối bánh nhưng tạo ra 1 mặt mới (mặt cắt) cho mỗi nửa.', 'Mỗi nửa có mặt trên, mặt đáy, mặt trước, mặt sau, 1 mặt bên cũ và 1 mặt cắt mới: 6 mặt. (3 là lấy 6 : 2; 5 là quên mặt cắt; 7 là cộng mặt cắt vào cả 6 mặt cũ.)'],
+    ['The cut halves the cake but gives each half 1 new face (the cut face).', 'Each half has a top, a bottom, a front, a back, 1 old side and 1 new cut face: 6 faces. (3 is 6 ÷ 2; 5 forgets the cut face; 7 adds the cut face to all 6 old faces.)']),
   // 42
   q('easy',
     ['Mỗi mặt của một hình lập phương là hình gì?', 'What shape is each face of a cube?'],
@@ -286,16 +286,16 @@ export const CUBES_NETS: MathQuestionInput[] = [
     ['Two opposite faces never touch.', '2 + 5 = 7, so 2 and 5 are opposite faces and can never share an edge. The other pairs do not add up to 7, so they sit next to each other.']),
   // 46
   q('easy',
-    ['Mai xếp các khối lập phương thành một tấm phẳng (chỉ 1 tầng) gồm 2 hàng, mỗi hàng 4 khối. Mai dùng bao nhiêu khối?', 'Mai lays cubes flat (only 1 layer) in 2 rows with 4 cubes in each row. How many cubes does she use?'],
-    ['8', '6', '12', '4'],
-    ['Có 2 hàng bằng nhau, mỗi hàng 4 khối.', '4 + 4 = 8, hay 2 × 4 = 8 khối. (6 là cộng nhầm 2 + 4.)'],
-    ['There are 2 equal rows of 4 cubes.', '4 + 4 = 8, or 2 × 4 = 8 cubes. (6 comes from adding 2 + 4.)']),
+    ['Mai đặt một hộp hình lập phương nằm trên bàn. Có bao nhiêu cạnh của hộp chạm mặt bàn?', 'Mai puts a cube-shaped box on a table. How many edges of the box touch the table?'],
+    ['4', '1', '8', '12'],
+    ['Hộp nằm trên bàn bằng mặt đáy; chỉ các cạnh của mặt đáy chạm bàn.', 'Mặt đáy là hình vuông có 4 cạnh, cả 4 cạnh đều nằm sát mặt bàn: 4 cạnh. (1 là số mặt chạm bàn; 8 là cộng cả 4 cạnh của mặt trên; 12 là mọi cạnh của hộp.)'],
+    ['The box rests on its bottom face; only the edges of that face touch the table.', 'The bottom face is a square with 4 edges, and all 4 lie on the table: 4 edges. (1 is the number of faces on the table; 8 adds the 4 edges of the top; 12 is every edge of the box.)']),
   // 47
   q('easy',
-    ['Lan có 12 khối lập phương. Lan xây các tháp, mỗi tháp cao đúng 3 khối. Lan xây được bao nhiêu tháp?', 'Lan has 12 cubes. She builds towers that are exactly 3 cubes tall. How many towers can she build?'],
-    ['4', '3', '9', '6'],
-    ['Chia 12 khối thành các nhóm, mỗi nhóm 3 khối.', '12 : 3 = 4 tháp (3 + 3 + 3 + 3 = 12). (9 là lấy 12 − 3.)'],
-    ['Split the 12 cubes into groups of 3.', '12 ÷ 3 = 4 towers (3 + 3 + 3 + 3 = 12). (9 comes from 12 − 3.)']),
+    ['Lan sơn mặt trên và mặt đáy của một hộp hình lập phương màu đỏ, các mặt còn lại màu xanh. Có bao nhiêu mặt màu xanh?', 'Lan paints the top and the bottom of a cube-shaped box red, and the other faces blue. How many faces are blue?'],
+    ['4', '2', '6', '3'],
+    ['Hình lập phương có 6 mặt, kể cả các mặt ở phía sau bị che.', '6 mặt bớt 2 mặt đỏ (trên, đáy): 6 − 2 = 4 mặt xanh (trước, sau, trái, phải). (2 là số mặt đỏ; 6 là cả hộp; 3 là chỉ đếm mặt nhìn thấy.)'],
+    ['A cube has 6 faces, including the hidden ones at the back.', '6 faces minus the 2 red ones (top, bottom): 6 − 2 = 4 blue faces (front, back, left, right). (2 is the red faces; 6 is the whole box; 3 counts only the faces you can see.)']),
   // 48
   q('easy',
     ['Khoa cắt một tấm bìa rồi gấp thành chiếc hộp hình lập phương KHÔNG có nắp. Tấm bìa gồm bao nhiêu ô vuông?', 'Khoa cuts a piece of card and folds it into a cube-shaped box WITHOUT a lid. How many squares does the card have?'],
@@ -407,10 +407,10 @@ export const CUBES_NETS: MathQuestionInput[] = [
     ['The whole dice has 1 + 2 + 3 + 4 + 5 + 6 = 21 dots.', 'Tuấn sees 3 + 1 + 2 = 6 dots. The 3 hidden faces: 21 − 6 = 15 (or 4 + 6 + 5 = 15).']),
   // 66
   q('medium',
-    ['Mai đặt một con xúc xắc (mặt đối diện cộng lại bằng 7) lên bàn, mặt trên có 6 chấm. Tổng số chấm ở 4 mặt xung quanh là bao nhiêu?', 'Mai puts a dice (opposite faces add up to 7) on a table with 6 dots on top. What is the total of the dots on the 4 side faces?'],
-    ['14', '15', '20', '7'],
-    ['Lấy tổng 21 chấm của cả con xúc xắc, bớt mặt trên và mặt dưới.', 'Mặt dưới: 7 − 6 = 1. Bốn mặt xung quanh: 21 − 6 − 1 = 14 (2 + 3 + 4 + 5 = 14). (15 là quên bớt mặt dưới.)'],
-    ['Take the 21 dots of the whole dice and remove the top and the bottom.', 'Bottom: 7 − 6 = 1. The 4 sides: 21 − 6 − 1 = 14 (2 + 3 + 4 + 5 = 14). (15 forgets to remove the bottom.)']),
+    ['Hà có 30 khối lập phương nhỏ. Hà ghép một khối lập phương đặc to nhất có thể (không để trống bên trong). Hà còn thừa bao nhiêu khối nhỏ?', 'Hà has 30 small cubes. She builds the biggest solid cube she can (nothing empty inside). How many small cubes are left over?'],
+    ['3', '22', '21', '27'],
+    ['Khối lập phương đặc cần số khối = số khối một tầng × số tầng; thử cỡ 2, 3, 4.', '2 × 2 × 2 = 8; 3 × 3 × 3 = 27; 4 × 4 × 4 = 64 (quá 30). Ghép cỡ 3 × 3 × 3 hết 27 khối, thừa 30 − 27 = 3. (22 là chỉ ghép cỡ 2 × 2 × 2; 21 là chỉ xếp 1 tầng 3 × 3; 27 là số khối đã dùng.)'],
+    ['A solid cube needs cubes per layer × layers; try sizes 2, 3, 4.', '2 × 2 × 2 = 8; 3 × 3 × 3 = 27; 4 × 4 × 4 = 64 (more than 30). The 3 × 3 × 3 cube uses 27, leaving 30 − 27 = 3. (22 builds only 2 × 2 × 2; 21 makes just 1 layer of 3 × 3; 27 is the cubes used.)']),
   // 67
   q('medium',
     ['Mẹ có một chiếc bánh hình lập phương. Mỗi nhát dao cắt thẳng xuyên qua cả bánh, không xếp lại các miếng. Cần ít nhất bao nhiêu nhát để được 8 khối lập phương nhỏ bằng nhau?', 'Mum has a cube-shaped cake. Each cut goes straight through the whole cake, and the pieces are not moved. What is the fewest cuts needed to get 8 equal small cubes?'],
@@ -420,9 +420,9 @@ export const CUBES_NETS: MathQuestionInput[] = [
   // 68
   q('medium',
     ['Lan dùng vừa hết 36 cm dây kẽm để làm khung một hình lập phương. Mỗi cạnh của khung dài bao nhiêu xăng-ti-mét?', 'Lan uses exactly 36 cm of wire to make a cube frame. How long is each edge of the frame, in centimetres?'],
-    ['3', '6', '9', '4'],
-    ['Khung lập phương có 12 cạnh dài bằng nhau.', '36 cm chia đều cho 12 cạnh: 36 : 12 = 3 cm (vì 12 × 3 = 36). (6 là chia cho 6 mặt, 9 là chia cho 4, 4 là chia cho 9 cạnh nhìn thấy.)'],
-    ['A cube frame has 12 equal edges.', '36 cm shared by 12 edges: 36 ÷ 12 = 3 cm (since 12 × 3 = 36). (6 divides by the 6 faces, 9 divides by 4, 4 divides by the 9 visible edges.)']),
+    ['3', '6', '9', '12'],
+    ['Khung lập phương có 12 cạnh dài bằng nhau.', '36 cm chia đều cho 12 cạnh: 36 : 12 = 3 cm (vì 12 × 3 = 36). (6 là chia cho 6 mặt, 9 là chia cho 4, 12 là số cạnh chứ không phải độ dài một cạnh.)'],
+    ['A cube frame has 12 equal edges.', '36 cm shared by 12 edges: 36 ÷ 12 = 3 cm (since 12 × 3 = 36). (6 divides by the 6 faces, 9 divides by 4, 12 is the number of edges, not the length of one.)']),
   // 69
   q('medium',
     ['Một mặt của hình lập phương có chu vi 20 cm. Tổng độ dài tất cả các cạnh của hình lập phương là bao nhiêu xăng-ti-mét?', 'One face of a cube has a perimeter of 20 cm. What is the total length of all the edges of the cube, in centimetres?'],
@@ -493,7 +493,7 @@ export const CUBES_NETS: MathQuestionInput[] = [
     ['Muốn tới đỉnh xa nhất, kiến phải đi đủ 3 hướng: ngang, sâu và lên.', 'Đường ngắn nhất đi qua 3 cạnh: 5 × 3 = 15 cm. (10 là 2 cạnh, chỉ tới góc đối diện trên cùng một mặt; 60 là cả 12 cạnh.)'],
     ['To reach the farthest corner, the ant must move in all 3 directions: across, back and up.', 'The shortest route uses 3 edges: 5 × 3 = 15 cm. (10 is 2 edges, which only reaches the opposite corner of one face; 60 is all 12 edges.)']),
   // 80
-  q('medium',
+  q('hard',
     ['Linh sơn 6 mặt của một hộp lập phương, mỗi mặt một màu (các mặt được phép trùng màu), sao cho hai mặt có chung cạnh luôn khác màu. Linh cần ít nhất bao nhiêu màu?', 'Linh paints the 6 faces of a cube box, one colour per face (faces may share a colour), so that two faces sharing an edge always have different colours. What is the fewest colours she needs?'],
     ['3', '2', '4', '6'],
     ['Ở một đỉnh có 3 mặt chạm nhau từng đôi, nên phải có ít nhất 3 màu.', 'Sơn mỗi cặp mặt đối diện cùng một màu (trên–dưới đỏ, trước–sau xanh, trái–phải vàng): mặt chung cạnh luôn khác màu. Cần 3 màu.'],
@@ -530,7 +530,7 @@ export const CUBES_NETS: MathQuestionInput[] = [
     ['Mỗi đường đi mỗi hướng (ngang, sâu, lên) đúng 1 lần, theo một thứ tự nào đó.', 'Bước 1 có 3 cạnh để chọn, bước 2 còn 2 hướng, bước 3 còn 1: 3 × 2 × 1 = 6 đường. (3 là chỉ đếm bước đầu, 9 là 3 × 3.)'],
     ['Each route goes across, back and up once each, in some order.', 'Step 1 has 3 edges to choose from, step 2 has 2 directions left, step 3 has 1: 3 × 2 × 1 = 6 routes. (3 counts only the first step, 9 is 3 × 3.)']),
   // 86
-  q('hard',
+  q('medium',
     ['Hai con xúc xắc (mỗi con có các mặt từ 1 đến 6 chấm) được dán áp mặt vào nhau: mặt 3 chấm của con thứ nhất dán vào mặt 5 chấm của con thứ hai. Tổng số chấm ở mặt ngoài là bao nhiêu?', 'Two dice (each with faces of 1 to 6 dots) are glued face to face: the 3-dot face of the first dice is glued to the 5-dot face of the second. What is the total of the dots on the outside?'],
     ['34', '42', '35', '26'],
     ['Mỗi con có 21 chấm; chỉ 2 mặt dán vào nhau bị giấu.', 'Hai con: 21 + 21 = 42 chấm. Bị giấu: 3 + 5 = 8 chấm, nên 42 − 8 = 34. (35 là bớt 7 như mặt đối diện, nhưng 3 và 5 nằm trên 2 con khác nhau.)'],

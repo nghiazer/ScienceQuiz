@@ -272,7 +272,7 @@ export const PERIMETER: MathQuestionInput[] = [
     ['The top side of the square is inside (under the roof), so it is not part of the outline.', '3 sides of the square: 5 × 3 = 15; add 2 roof sides: 15 + 4 + 4 = 23. The outline is 23 cm. (28 cm also counts the 5 cm side under the roof.)']),
   // 44
   q('easy',
-    ['Một hình tứ giác có 4 cạnh dài 3 cm, 4 cm, 5 cm và 6 cm. Chu vi hình tứ giác là bao nhiêu?', 'A quadrilateral has 4 sides of 3 cm, 4 cm, 5 cm and 6 cm. What is its perimeter?'],
+    ['Một hình tứ giác có 4 cạnh dài 3 cm, 4 cm, 5 cm và 6 cm. Chu vi hình tứ giác là bao nhiêu?', 'A shape with 4 sides has sides of 3 cm, 4 cm, 5 cm and 6 cm. What is its perimeter?'],
     ['18 cm', '12 cm', '24 cm', '15 cm'],
     ['Các cạnh khác nhau thì cộng lần lượt cả 4 cạnh, không nhân.', '3 + 4 + 5 + 6 = 18. Chu vi là 18 cm. (12 cm và 15 cm là bỏ sót 1 cạnh; 24 cm là lấy 6 × 4.)'],
     ['When the sides differ, add all 4 of them one by one; do not multiply.', '3 + 4 + 5 + 6 = 18. The perimeter is 18 cm. (12 cm and 15 cm each miss 1 side; 24 cm is 6 × 4.)']),
@@ -303,9 +303,9 @@ export const PERIMETER: MathQuestionInput[] = [
   // 49
   q('easy',
     ['Một miếng ghép gỗ hình lục giác có 6 cạnh bằng nhau, mỗi cạnh 3 cm. Chu vi miếng ghép là bao nhiêu?', 'A wooden puzzle piece is a hexagon with 6 equal sides of 3 cm each. What is its perimeter?'],
-    ['18 cm', '12 cm', '15 cm', '9 cm'],
-    ['Hình lục giác có 6 cạnh. Các cạnh bằng nhau: chu vi = 1 cạnh × 6.', '3 × 6 = 18. Chu vi là 18 cm. (12 cm là nhân 4 như hình vuông, 9 cm là cộng 3 + 6.)'],
-    ['A hexagon has 6 sides. With equal sides, perimeter = 1 side × 6.', '3 × 6 = 18. The perimeter is 18 cm. (12 cm multiplies by 4 as for a square, 9 cm adds 3 + 6.)']),
+    ['18 cm', '12 cm', '15 cm', '21 cm'],
+    ['Hình lục giác có 6 cạnh. Các cạnh bằng nhau: chu vi = 1 cạnh × 6.', '3 × 6 = 18. Chu vi là 18 cm. (12 cm là nhân 4 như hình vuông, 15 cm là thiếu 1 cạnh, 21 cm là thừa 1 cạnh.)'],
+    ['A hexagon has 6 sides. With equal sides, perimeter = 1 side × 6.', '3 × 6 = 18. The perimeter is 18 cm. (12 cm multiplies by 4 as for a square, 15 cm misses 1 side, 21 cm adds 1 side too many.)']),
   // 50
   q('medium',
     ['Sân trường hình chữ nhật dài 40 m, rộng 20 m. Sáng nay Bình chạy quanh sân được 360 m. Bình đã chạy mấy vòng sân?', 'The schoolyard is a rectangle 40 m long and 20 m wide. This morning Bình ran 360 m around the yard. How many laps did he run?'],
@@ -345,7 +345,7 @@ export const PERIMETER: MathQuestionInput[] = [
     { ill: 'ma-grid-area' }),
   // 56
   q('medium',
-    ['Một hình tứ giác có chu vi 20 cm. Ba cạnh của nó dài 4 cm, 5 cm và 6 cm. Cạnh thứ tư dài bao nhiêu?', 'A quadrilateral has a perimeter of 20 cm. Three of its sides are 4 cm, 5 cm and 6 cm. How long is the fourth side?'],
+    ['Một hình tứ giác (hình có 4 cạnh) có chu vi 20 cm. Ba cạnh của nó dài 4 cm, 5 cm và 6 cm. Cạnh thứ tư dài bao nhiêu?', 'A shape with 4 sides has a perimeter of 20 cm. Three of its sides are 4 cm, 5 cm and 6 cm. How long is the fourth side?'],
     ['5 cm', '15 cm', '35 cm', '9 cm'],
     ['Chu vi = tổng 4 cạnh, nên cạnh còn lại = chu vi − tổng 3 cạnh đã biết.', '4 + 5 + 6 = 15; 20 − 15 = 5. Cạnh thứ tư dài 5 cm. (15 cm là dừng ở bước cộng, 9 cm là quên trừ cạnh 4 cm.)'],
     ['Perimeter = all 4 sides added, so the last side = perimeter − the 3 known sides.', '4 + 5 + 6 = 15; 20 − 15 = 5. The fourth side is 5 cm. (15 cm stops after adding, 9 cm forgets to take away the 4 cm side.)']),
@@ -381,10 +381,10 @@ export const PERIMETER: MathQuestionInput[] = [
     ['Double the side and all 4 sides double, so the perimeter only doubles (it is the area that is 4 times).', '3 × 4 = 12; 6 × 4 = 24; 24 ÷ 12 = 2. It is 2 times. (12 is the difference 24 − 12, not how many times.)']),
   // 62
   q('hard',
-    ['Một hình chữ nhật có chu vi 24 cm. Chiều dài hơn chiều rộng 4 cm. Chiều dài là bao nhiêu?', 'A rectangle has a perimeter of 24 cm. Its length is 4 cm more than its width. What is its length?'],
-    ['8 cm', '4 cm', '14 cm', '6 cm'],
-    ['Nửa chu vi = dài + rộng. Biết tổng và hiệu: số lớn = (tổng + hiệu) : 2.', '24 : 2 = 12; (12 + 4) : 2 = 8. Chiều dài 8 cm (rộng 4 cm). (14 cm là quên chia đôi chu vi, 6 cm là quên phần hơn 4 cm.)'],
-    ['Half the perimeter = length + width. Know the sum and the difference: bigger = (sum + difference) ÷ 2.', '24 ÷ 2 = 12; (12 + 4) ÷ 2 = 8. The length is 8 cm (width 4 cm). (14 cm forgets to halve the perimeter, 6 cm ignores the 4 cm difference.)']),
+    ['Một hình chữ nhật có chu vi 32 cm. Chiều dài hơn chiều rộng 4 cm. Chiều dài là bao nhiêu?', 'A rectangle has a perimeter of 32 cm. Its length is 4 cm more than its width. What is its length?'],
+    ['10 cm', '6 cm', '18 cm', '8 cm'],
+    ['Nửa chu vi = dài + rộng. Biết tổng và hiệu: số lớn = (tổng + hiệu) : 2.', '32 : 2 = 16; (16 + 4) : 2 = 10. Chiều dài 10 cm (rộng 6 cm). (6 cm là chiều rộng, 18 cm là quên chia đôi chu vi, 8 cm là chia chu vi cho 4 như hình vuông.)'],
+    ['Half the perimeter = length + width. Know the sum and the difference: bigger = (sum + difference) ÷ 2.', '32 ÷ 2 = 16; (16 + 4) ÷ 2 = 10. The length is 10 cm (width 6 cm). (6 cm is the width, 18 cm forgets to halve the perimeter, 8 cm divides the perimeter by 4 as for a square.)']),
   // 63
   q('easy',
     ['Một hình vuông có cạnh 5 cm. Một hình chữ nhật dài 6 cm, rộng 3 cm. Hình nào có chu vi lớn hơn?', 'A square has 5 cm sides. A rectangle is 6 cm long and 3 cm wide. Which one has the longer perimeter?'],
@@ -405,10 +405,10 @@ export const PERIMETER: MathQuestionInput[] = [
     ['The coloured shape is a square whose side is 3 cell sides; count only the cell sides on the outer edge.', '3 × 4 = 12. The perimeter is 12 cell sides. (9 is the number of cells, 36 adds the sides of all 9 cells, 6 is only 2 sides.)']),
   // 66
   q('medium',
-    ['Hà dắt chó đi đúng 2 vòng quanh bãi cỏ hình tam giác có 3 cạnh dài 60 m, 80 m và 100 m. Hà đi được bao nhiêu mét?', 'Hà walks her dog exactly 2 laps around a triangular lawn with 3 sides of 60 m, 80 m and 100 m. How far does she walk?'],
-    ['480 m', '240 m', '242 m', '720 m'],
-    ['Tính 1 vòng (chu vi tam giác), rồi nhân với số vòng.', '60 + 80 + 100 = 240; 240 × 2 = 480. Hà đi được 480 m. (240 m là 1 vòng, 242 m là cộng 2 thay vì nhân 2, 720 m là 3 vòng.)'],
-    ['Find 1 lap (the triangle\'s perimeter), then multiply by the number of laps.', '60 + 80 + 100 = 240; 240 × 2 = 480. Hà walks 480 m. (240 m is 1 lap, 242 m adds 2 instead of multiplying, 720 m is 3 laps.)']),
+    ['Hà vẽ một hình vuông cạnh 8 cm, rồi kẻ 1 đường dọc và 1 đường ngang đi qua chính giữa, chia nó thành 4 hình vuông nhỏ bằng nhau. Tổng độ dài tất cả các đường Hà đã vẽ (kể cả viền ngoài) là bao nhiêu?', 'Hà draws a square with 8 cm sides, then draws 1 line down and 1 line across through the middle, splitting it into 4 equal small squares. What is the total length of all the lines she drew (the outside edge too)?'],
+    ['48 cm', '32 cm', '64 cm', '40 cm'],
+    ['Mỗi đường kẻ giữa dài bằng cạnh hình vuông lớn và chỉ được vẽ 1 lần.', 'Viền: 8 × 4 = 32 cm. Hai đường giữa: 8 + 8 = 16 cm. Tổng: 32 + 16 = 48 cm. (32 cm là chỉ tính viền; 40 cm là quên 1 đường; 64 cm là cộng chu vi 4 hình nhỏ, đếm mỗi đường giữa 2 lần.)'],
+    ['Each middle line is as long as a side of the big square and is drawn only once.', 'Outside: 8 × 4 = 32 cm. The two middle lines: 8 + 8 = 16 cm. Total: 32 + 16 = 48 cm. (32 cm counts only the outside; 40 cm forgets 1 line; 64 cm adds the 4 small perimeters, counting each middle line twice.)']),
   // 67
   q('hard',
     ['Một tờ giấy hình vuông được cắt thành 3 dải hình chữ nhật bằng nhau, các đường cắt song song với một cạnh. Mỗi dải có chu vi 16 cm. Chu vi tờ giấy hình vuông là bao nhiêu?', 'A square sheet of paper is cut into 3 equal rectangular strips, with cuts parallel to one side. Each strip has a perimeter of 16 cm. What was the perimeter of the square sheet?'],
@@ -440,7 +440,7 @@ export const PERIMETER: MathQuestionInput[] = [
     ['Ghép theo cạnh dài nên hình mới dài 6 cm, rộng 2 + 2 = 4 cm; cạnh chung nằm bên trong.', '(6 + 4) × 2 = 20. Chu vi là 20 cm. (32 cm là cộng 16 + 16, 28 cm là ghép nhầm theo cạnh ngắn thành 12 cm × 2 cm.)'],
     ['Joined along the long sides, the new shape is 6 cm long and 2 + 2 = 4 cm wide; the shared side is inside.', '(6 + 4) × 2 = 20. The perimeter is 20 cm. (32 cm adds 16 + 16, 28 cm joins along the short sides by mistake, giving 12 cm × 2 cm.)']),
   // 72
-  q('hard',
+  q('medium',
     ['Nam xếp các hình vuông cạnh 1 cm thành một hàng ngang, cạnh kề cạnh. Hình nhận được có chu vi 30 cm. Nam đã dùng bao nhiêu hình vuông?', 'Nam puts squares with 1 cm sides in one row, side by side. The shape he gets has a perimeter of 30 cm. How many squares did he use?'],
     [['14 hình', '14 squares'], ['15 hình', '15 squares'], ['13 hình', '13 squares'], ['28 hình', '28 squares']],
     ['Hàng gồm □ hình vuông là hình chữ nhật dài □ cm, rộng 1 cm: chu vi = □ + □ + 1 + 1. Làm ngược lại.', '30 − 2 = 28 (hai cạnh dài); 28 : 2 = 14. Kiểm tra: (14 + 1) × 2 = 30. Dùng 14 hình. (15 là quên 2 cạnh ở hai đầu, 28 là quên chia 2.)'],
@@ -452,11 +452,11 @@ export const PERIMETER: MathQuestionInput[] = [
     ['Dây quanh mép bảng dài bằng chu vi: cộng đủ 2 cạnh dài và 2 cạnh rộng.', '2 + 1 + 2 + 1 = 6. Cô cần 6 m. (3 m mới là nửa vòng, 4 m chỉ là 2 cạnh dài, 2 là diện tích.)'],
     ['Tinsel around the edge is as long as the perimeter: add 2 long and 2 short sides.', '2 + 1 + 2 + 1 = 6. She needs 6 m. (3 m is half way round, 4 m is only the 2 long sides, 2 is the area.)']),
   // 74
-  q('medium',
-    ['Bình uốn một sợi dây thép thành hình vuông cạnh 6 cm. Bình gỡ ra rồi uốn lại đúng sợi dây đó thành hình chữ nhật dài 8 cm. Chiều rộng hình chữ nhật là bao nhiêu?', 'Bình bends a wire into a square with 6 cm sides. He unbends it and uses the same wire to make a rectangle 8 cm long. How wide is the rectangle?'],
-    ['4 cm', '16 cm', '8 cm', '6 cm'],
-    ['Cùng một sợi dây nên hai hình có cùng chu vi. Nửa chu vi = dài + rộng.', 'Dây: 6 × 4 = 24 cm; 24 : 2 = 12; 12 − 8 = 4. Chiều rộng 4 cm. (16 cm là lấy 24 − 8, 8 cm là tổng 2 chiều rộng chưa chia đôi.)'],
-    ['It is the same wire, so both shapes have the same perimeter. Half the perimeter = length + width.', 'Wire: 6 × 4 = 24 cm; 24 ÷ 2 = 12; 12 − 8 = 4. The width is 4 cm. (16 cm is 24 − 8, 8 cm is both widths together, not yet halved.)']),
+  q('hard',
+    ['Bình dùng vừa hết 42 cm dây thép để làm hình gồm 2 hình vuông bằng nhau nằm cạnh nhau, chung 1 cạnh (giống quân đô-mi-nô: hình chữ nhật có 1 đoạn chia đôi ở giữa). Chu vi viền ngoài của hình là bao nhiêu?', 'Bình uses exactly 42 cm of wire to make 2 equal squares side by side that share 1 side (like a domino: a rectangle with 1 line splitting it in the middle). What is the perimeter of the outside edge of the shape?'],
+    ['36 cm', '42 cm', '48 cm', '24 cm'],
+    ['Đếm số cạnh bằng nhau mà dây tạo ra: 6 cạnh ở viền ngoài và 1 cạnh chung ở giữa.', 'Dây gồm 6 + 1 = 7 cạnh: 42 : 7 = 6 cm mỗi cạnh. Viền ngoài có 6 cạnh: 6 × 6 = 36 cm. (42 cm là tính cả đoạn giữa; 48 cm là 2 hình vuông rời nhau; 24 cm là chu vi 1 hình vuông.)'],
+    ['Count the equal sides the wire makes: 6 on the outside edge and 1 shared side in the middle.', 'The wire makes 6 + 1 = 7 sides: 42 ÷ 7 = 6 cm each. The outside edge has 6 sides: 6 × 6 = 36 cm. (42 cm includes the middle line; 48 cm is 2 separate squares; 24 cm is the perimeter of 1 square.)']),
   // 75
   q('easy',
     ['Ghép 3 ô vuông cạnh 1 cm thành hình chữ L: 2 ô nằm cạnh nhau ở hàng dưới, 1 ô đặt lên trên ô bên trái. Chu vi hình chữ L là bao nhiêu?', 'Join 3 squares with 1 cm sides into an L: 2 squares side by side in the bottom row and 1 square on top of the left one. What is the perimeter of the L?'],
@@ -520,9 +520,9 @@ export const PERIMETER: MathQuestionInput[] = [
   // 85
   q('easy',
     ['Khoa đặt 4 cây bút chì dài bằng nhau, mỗi cây 15 cm, nối đầu nhau thành một hình vuông. Chu vi hình vuông là bao nhiêu?', 'Khoa lays 4 equal pencils, each 15 cm long, end to end to make a square. What is the perimeter of the square?'],
-    ['60 cm', '30 cm', '45 cm', '19 cm'],
-    ['Mỗi cây bút là một cạnh; chu vi là tổng độ dài cả 4 cây.', '15 × 4 = 60. Chu vi là 60 cm. (45 cm là thiếu 1 cây, 30 cm là 2 cây, 19 là cộng 15 + 4.)'],
-    ['Each pencil is one side; the perimeter is the length of all 4 pencils.', '15 × 4 = 60. The perimeter is 60 cm. (45 cm misses 1 pencil, 30 cm is 2 pencils, 19 adds 15 + 4.)']),
+    ['60 cm', '30 cm', '45 cm', '15 cm'],
+    ['Mỗi cây bút là một cạnh; chu vi là tổng độ dài cả 4 cây.', '15 × 4 = 60. Chu vi là 60 cm. (45 cm là thiếu 1 cây, 30 cm là 2 cây, 15 cm chỉ là 1 cây, tức 1 cạnh.)'],
+    ['Each pencil is one side; the perimeter is the length of all 4 pencils.', '15 × 4 = 60. The perimeter is 60 cm. (45 cm misses 1 pencil, 30 cm is 2 pencils, 15 cm is just 1 pencil, that is 1 side.)']),
   // 86
   q('medium',
     ['Mỗi bước chân của Nam dài 50 cm. Nam đi đúng 1 vòng sát mép căn phòng hình vuông cạnh 4 m. Nam đi bao nhiêu bước?', 'Each of Nam\'s steps is 50 cm long. He walks exactly 1 lap along the walls of a square room with 4 m sides. How many steps does he take?'],
