@@ -12,7 +12,7 @@ description: Run all ScienceQuiz quality gates (oxlint, check:data, tsc/build, l
    - `cần đúng 1 chỗ trống ___` → exactly one blank (in question, or in passage for notices).
    - `đáp án ở vị trí X chiếm …%` → positions drifted; with `section()` this only happens when items were added by hand.
    - `vượt mục tiêu` → over the cap; remove/replace items or consciously raise the constants (see `CLAUDE.md`).
-   - Duplicate/near-duplicate pair → rewrite one sentence (different verb/context). Add to `scripts/dupes-allowlist.json` only when the two items genuinely test different things, with a specific `reason`.
+   - Duplicate/near-duplicate pair (same or different subtopic; maths also flags `khác chủ điểm … cùng đáp án đúng`) → rewrite one sentence (different verb/context). Add to `scripts/dupes-allowlist.json` only when the two items genuinely test different things, with a specific `reason`.
    - `illustrationId không tồn tại` → register it (see `/add-illustration`).
 3. `check:data` prints `tiến độ` lines and `cảnh báo` warnings; they are not failures but report them in your summary.
 4. When data changed, run `npm run ledger` so `docs/question-ledger.md` is in sync (never edit it by hand).

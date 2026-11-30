@@ -34,7 +34,10 @@ export function jaccard(a: Set<string>, b: Set<string>): number {
 }
 
 const SIM_ERROR = 0.65
-const SIM_WARN = 0.8
+// Khác chủ điểm (cùng môn; Tiếng Anh: cùng thì): giống từ mức này là lỗi — trước đây chỉ cảnh báo, nên câu lặp giữa các chủ điểm lọt qua.
+const SIM_CROSS = 0.8
+// Toán khác chủ điểm: đề giống vừa phải mà cùng đáp án đúng thường là cùng một bài viết lại (vd. "36 : □ = □" ở hai chủ điểm).
+const SIM_CROSS_MATH_SAME_ANSWER = 0.6
 // Câu ngữ pháp Tiếng Anh và câu Toán ngắn, theo dạng bài nên giống nhau nhiều hơn: nới ngưỡng, và đáp án đúng được phép lặp (vd. "doesn’t", "12").
 const SIM_ERROR_EN = 0.8
 
@@ -101,8 +104,16 @@ export function findDupes(qs: Question[], allow: AllowEntry[]): DupeReport {
         errors.push(`${pair}: câu hỏi gần giống nhau (độ giống ${sim.toFixed(2)}) cùng chủ điểm ${p.subtopic}`)
       } else if (sameAnswer && !allowed(p.id, q.id)) {
         errors.push(`${pair}: cùng chủ điểm ${p.subtopic} và cùng đáp án đúng "${answerText(p)}"`)
-      } else if (!sameSub && sim >= SIM_WARN) {
-        warnings.push(`${pair}: câu hỏi rất giống nhau (${sim.toFixed(2)}) khác chủ điểm`)
+      } else if (!sameSub && sim >= SIM_CROSS && !allowed(p.id, q.id)) {
+        errors.push(`${pair}: câu hỏi gần giống nhau (độ giống ${sim.toFixed(2)}) khác chủ điểm`)
+      } else if (
+        !sameSub &&
+        p.subject === 'math' &&
+        sim >= SIM_CROSS_MATH_SAME_ANSWER &&
+        normalize(answerText(p)) === normalize(answerText(q)) &&
+        !allowed(p.id, q.id)
+      ) {
+        errors.push(`${pair}: khác chủ điểm nhưng đề giống nhau (độ giống ${sim.toFixed(2)}) và cùng đáp án đúng "${answerText(p)}"`)
       }
     }
   }

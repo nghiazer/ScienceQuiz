@@ -5796,7 +5796,7 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | ari-money-time-units-48 | dễ |  | Lan có 4 tờ tiền, mỗi tờ 500 đồng. Lan có tất cả bao nhiêu tiền? | 2000 đồng | ☐ |
 | ari-money-time-units-49 | dễ |  | Bình nước có 3 lít nước. Bình có bao nhiêu mi-li-lít nước? | 3000 ml | ☐ |
 | ari-money-time-units-50 | dễ |  | Mẹ mua 5 hộp sữa như nhau hết 40 nghìn đồng. Mỗi hộp sữa giá bao nhiêu? | 8 nghìn đồng | ☐ |
-| ari-money-time-units-51 | dễ |  | Kim ngắn của đồng hồ nằm giữa số 4 và số 5, kim dài chỉ vào số 6. Đồng hồ chỉ mấy giờ? | 4:30 | ☐ |
+| ari-money-time-units-51 | dễ |  | Kim ngắn của đồng hồ nằm giữa số 2 và số 3, kim dài chỉ vào số 9. Thêm 15 phút nữa thì đồ… | 3:00 | ☐ |
 | ari-money-time-units-52 | dễ |  | Quả dưa hấu nặng 2 kg. Quả bí nặng 800 g. Cả hai quả nặng bao nhiêu? | 2 kg 800 g | ☐ |
 | ari-money-time-units-53 | dễ |  | Ngày nào Bình cũng tập đàn 20 phút, kể cả thứ Bảy và Chủ nhật. Trong 1 tuần Bình tập bao … | 140 phút | ☐ |
 | ari-money-time-units-54 | dễ |  | Nhà An cách trường 800 m. An đi từ nhà đến trường rồi lại đi về nhà. An đi tất cả bao nhi… | 1 km 600 m | ☐ |
@@ -6286,7 +6286,7 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | num-digit-count-61 | vừa |  | Bảng trăm có 100 ô ghi các số từ 1 đến 100. Chữ số 9 xuất hiện bao nhiêu lần trên bảng? | 20 | ☐ |
 | num-digit-count-62 | vừa |  | Minh viết ra mọi số chẵn từ 10 đến 98: 10, 12, 14, … Minh viết được bao nhiêu số? | 45 | ☐ |
 | num-digit-count-63 | vừa |  | Khoa có 5 hạt để gắn lên bàn tính có cột chục và cột đơn vị. Phải dùng hết 5 hạt, cột chụ… | 5 | ☐ |
-| num-digit-count-64 | vừa |  | Số 21 có chữ số hàng chục gấp 2 lần chữ số hàng đơn vị. Có bao nhiêu số có 2 chữ số như v… | 4 | ☐ |
+| num-digit-count-64 | vừa |  | Hà đánh số các trang sách từ trang 1 đến trang 30. Hà phải viết chữ số 2 bao nhiêu lần? | 13 | ☐ |
 | num-digit-count-65 | vừa |  | Hà đếm cách 3: 4, 7, 10, …, 31. Hà đã đọc bao nhiêu số? | 10 | ☐ |
 | num-digit-count-66 | vừa |  | Một phòng thay đồ có 60 tủ, đánh số từ 1 đến 60. Có bao nhiêu tủ mang số có chữ số 6? | 7 | ☐ |
 | num-digit-count-67 | vừa |  | Thư viện lớp dán nhãn cho các cuốn sách mang số từ 50 đến 100. Các nhãn có tất cả bao nhi… | 103 | ☐ |
@@ -7359,7 +7359,7 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | com-systematic-list-85 | khó |  | Có bao nhiêu số có 3 chữ số mà nhân ba chữ số với nhau được 6? | 9 | ☐ |
 | com-systematic-list-86 | khó |  | 4 bạn An, Bình, Chi, Dũng mỗi bạn viết một tấm thiệp, bỏ chung vào hộp. Sau đó mỗi bạn lấ… | 9 | ☐ |
 | com-systematic-list-87 | khó |  | Cô chọn 3 bạn trong 5 bạn An, Bình, Chi, Dũng, Hà đi thi vẽ. An và Bình không được cùng đ… | 7 | ☐ |
-| com-systematic-list-88 | khó |  | Dùng 3 chữ số khác nhau lấy trong 0, 1, 2, 3 để viết số có 3 chữ số. Có bao nhiêu số chẵn? | 10 | ☐ |
+| com-systematic-list-88 | khó |  | Viết các số có 3 chữ số, mỗi chữ số là 1, 2, 3 hoặc 4 (được lặp lại), sao cho tổng 3 chữ … | 10 | ☐ |
 | com-systematic-list-89 | khó |  | Mai, Lan và Hà chạy thi. Có thể có bạn về đích cùng lúc (hòa nhau). Kết quả xếp hạng có t… | 13 | ☐ |
 | com-systematic-list-90 | khó |  | Bình có 3 tấm thẻ số 1, 2, 3. Bình dùng 1 thẻ, 2 thẻ hoặc cả 3 thẻ xếp cạnh nhau thành mộ… | 15 | ☐ |
 

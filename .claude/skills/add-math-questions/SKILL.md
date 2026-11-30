@@ -44,7 +44,7 @@ export const QUICK_CALC: MathQuestionInput[] = [
 - **Digits identical vi↔en, in the same order**, in the question and in each option. Always write numbers as digits (12, not "mười hai"/"twelve"). Write things that are numbers in one language but words in the other as words in both: weekdays (`thứ Hai` / `Monday`, never `thứ 2`), months (`tháng Ba` / `March`). Times `8:30` and dates written the same way in both are fine.
 - Distribution per subtopic: ~36 easy / 36 medium / 18 hard (each 50-item batch ~20 / 20 / 10). Per area at 450: ≥15% hard, ≥25% easy.
 - Answer-position balance ≤40% per slot (automatic if you only append with the helper).
-- No near-duplicate stems in the same subtopic (similarity ≥0.8 is an error).
+- No near-duplicate stems (similarity ≥0.8 is an error, in the same subtopic or across subtopics). Across subtopics, similarity ≥0.6 **with the same correct answer** is also an error — the same problem reworded in another subtopic. Before writing, skim the neighbouring subtopics (e.g. `num-digit-count` vs `com-systematic-list`, `ari-missing-number` vs `ari-balance-unknown`) so you do not re-ask their items.
 
 ## Quality bar (reviewer checks this)
 - **Solve every item yourself, independently, after writing it.** Exactly one option is correct; recount figures and enumerations; check that no distractor is also correct.
