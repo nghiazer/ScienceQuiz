@@ -5,7 +5,7 @@ description: Write or extend bilingual (Vietnamese + English) TIMO-style maths o
 
 # Add TIMO maths questions
 
-Subject `math` follows the TIMO (Thailand International Mathematical Olympiad) Primary 2–3 heat round: 5 areas × 5 subtopics, **40 questions per subtopic, 200 per area, 1000 total** (`MATH_PER_SUBTOPIC` / `MATH_PER_TOPIC` in `scripts/lib/math-checks.ts`; going over is an error).
+Subject `math` follows the TIMO (Thailand International Mathematical Olympiad) Primary 2–3 heat round: 5 areas × 5 subtopics, **90 questions per subtopic, 450 per area, 2250 total** (`MATH_PER_SUBTOPIC` / `MATH_PER_TOPIC` in `scripts/lib/math-checks.ts`; going over is an error).
 
 | Area (`topic`) | Subtopics (file in `src/data/math/<area>/`) |
 | --- | --- |
@@ -36,13 +36,13 @@ export const QUICK_CALC: MathQuestionInput[] = [
     ['…', '…'], ['…', '…'], { ill: 'ma-clock' }),
 ]
 ```
-- `mathSection` rotates the correct answer through A–D (40 items → 10 per slot). At play time, all-number options are **sorted ascending** and other options are shuffled, so never write "A and B" style options or "all of the above".
+- `mathSection` rotates the correct answer through A–D (90 items → 23/23/22/22 per slot). At play time, all-number options are **sorted ascending** and other options are shuffled, so never write "A and B" style options or "all of the above".
 - Explanation is built as `🧠 Ý tưởng: … \n✏️ Lời giải: …` / `🧠 Idea: … \n✏️ Solution: …`; each language ≤ 360 chars total. The solution must state the final answer; when the correct option contains exactly one number, `check:data` requires that number to appear in `explanation_en` (catches a wrong `correctIndex`).
 
 ## Rules (enforced by `check:data`)
 - vi and en question text, options and explanation all present; 4 distinct options per language.
 - **Digits identical vi↔en, in the same order**, in the question and in each option. Always write numbers as digits (12, not "mười hai"/"twelve"). Write things that are numbers in one language but words in the other as words in both: weekdays (`thứ Hai` / `Monday`, never `thứ 2`), months (`tháng Ba` / `March`). Times `8:30` and dates written the same way in both are fine.
-- Distribution per subtopic: ~16 easy / 16 medium / 8 hard. Per area at 200: ≥15% hard, ≥25% easy.
+- Distribution per subtopic: ~36 easy / 36 medium / 18 hard (each 50-item batch ~20 / 20 / 10). Per area at 450: ≥15% hard, ≥25% easy.
 - Answer-position balance ≤40% per slot (automatic if you only append with the helper).
 - No near-duplicate stems in the same subtopic (similarity ≥0.8 is an error).
 

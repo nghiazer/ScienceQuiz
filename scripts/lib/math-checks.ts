@@ -3,8 +3,8 @@ import { MATH_QUESTIONS, SUBJECT_TOPICS, SUBTOPICS, TOPICS } from '../../src/dat
 import { ILLUSTRATIONS } from '../../src/components/illustrations/registry'
 import type { MathTopic } from '../../src/types/quiz'
 
-export const MATH_PER_SUBTOPIC = 40
-export const MATH_PER_TOPIC = 200
+export const MATH_PER_SUBTOPIC = 90
+export const MATH_PER_TOPIC = 450
 /** Lời giải Toán cần dài hơn giải thích Khoa học một chút. */
 const MAX_EXPLANATION = 360
 const MAX_POSITION_SHARE = 0.4
