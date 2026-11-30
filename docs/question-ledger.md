@@ -5042,7 +5042,7 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | log-number-patterns-56 | dễ |  | Lan đếm lùi: 30, 27, 24, 20, 18, 15 nhưng đọc nhầm một số. Lan đọc nhầm số nào? | 20 | ☐ |
 | log-number-patterns-57 | dễ |  | Các nhà bên trái một con phố mang số 101, 103, 105, 107. Nhà tiếp theo bên trái mang số m… | 109 | ☐ |
 | log-number-patterns-58 | dễ |  | Dãy số lặp lại: 1, 2, 3, 1, 2, 3, 1, ? Số thay cho dấu ? là số nào? | 2 | ☐ |
-| log-number-patterns-59 | dễ |  | Trong dãy 19, 28, 37, 46, mỗi số có tổng hai chữ số bằng 10. Số tiếp theo của dãy là số n… | 55 | ☐ |
+| log-number-patterns-59 | vừa |  | Trong dãy 19, 28, 37, 46, mỗi số có tổng hai chữ số bằng 10. Số tiếp theo của dãy là số n… | 55 | ☐ |
 | log-number-patterns-60 | dễ |  | An xếp que diêm thành các hình tam giác rời nhau: 1 tam giác dùng 3 que, 2 tam giác dùng … | 18 | ☐ |
 | log-number-patterns-61 | vừa |  | Mỗi ngày số người biết một bí mật lại tăng: 1, 3, 9, 27 người. Theo quy luật đó, ngày tiế… | 81 | ☐ |
 | log-number-patterns-62 | vừa |  | Quy luật ẩn trong dãy 1, 3, 7, 15, 31, ? là gì? Hãy tìm số tiếp theo. | 63 | ☐ |
@@ -5050,7 +5050,7 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | log-number-patterns-64 | vừa |  | Số nào thay cho dấu ?: 2, 6, 12, 20, 30, ? | 42 | ☐ |
 | log-number-patterns-65 | vừa |  | Tìm quy luật của dãy 2, 5, 10, 17, 26 rồi cho biết số tiếp theo. | 37 | ☐ |
 | log-number-patterns-66 | vừa |  | Trong dãy 1, 2, 2, 3, 3, 3, 4, 4, 4, 4, …, mỗi số được viết số lần bằng chính nó. Số thứ … | 5 | ☐ |
-| log-number-patterns-67 | vừa |  | Mai xâu vòng, trên các hạt ghi số theo thứ tự: 2, 4, 6, 8, 2, 4, 6, 8, … Hạt thứ 11 ghi s… | 6 | ☐ |
+| log-number-patterns-67 | dễ |  | Mai xâu vòng, trên các hạt ghi số theo thứ tự: 2, 4, 6, 8, 2, 4, 6, 8, … Hạt thứ 11 ghi s… | 6 | ☐ |
 | log-number-patterns-68 | vừa |  | Một dãy bắt đầu từ 100 và mỗi số kém số trước 4: 100, 96, 92, … Số đứng ở vị trí thứ 10 l… | 64 | ☐ |
 | log-number-patterns-69 | vừa |  | Dãy 2, 5, 8, 11, … cứ thêm 3. Số 29 đứng ở vị trí thứ mấy trong dãy? | thứ 10 | ☐ |
 | log-number-patterns-70 | vừa |  | Có bao nhiêu số trong dãy 4, 8, 12, 16, …, 44, 48? | 12 | ☐ |
@@ -5062,7 +5062,7 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | log-number-patterns-76 | vừa |  | Viết các số lẻ theo thứ tự: 1, 3, 5, 7, … Số lẻ thứ 20 là số nào? | 39 | ☐ |
 | log-number-patterns-77 | vừa |  | Mỗi ngày An đọc số trang gấp đôi ngày hôm trước. Ngày số 4 An đọc 48 trang. Ngày số 1 An … | 6 | ☐ |
 | log-number-patterns-78 | vừa |  | Dãy 1, 5, 9, 13, … cứ thêm 4. Số nào dưới đây có trong dãy? | 37 | ☐ |
-| log-number-patterns-79 | vừa |  | Dãy số 1, 2, 6, 24, … được tạo bằng phép nhân. Số tiếp theo là số nào? | 120 | ☐ |
+| log-number-patterns-79 | khó |  | Dãy số 1, 2, 6, 24, … được tạo bằng phép nhân. Số tiếp theo là số nào? | 120 | ☐ |
 | log-number-patterns-80 | vừa |  | 1 chiếc cốc cao 10 cm. Khi chồng cốc lên nhau, mỗi cốc thêm vào làm chồng cao thêm 2 cm. … | 28 cm | ☐ |
 | log-number-patterns-81 | khó |  | Dãy số lặp lại 2, 5, 1, 2, 5, 1, 2, 5, 1, … Tính tổng 20 số đầu tiên của dãy. | 55 | ☐ |
 | log-number-patterns-82 | khó |  | Trong dãy 1, 1, 2, 3, 5, 8, 13, …, mỗi số (từ số thứ ba) bằng tổng hai số đứng ngay trước… | 8 | ☐ |
@@ -5070,8 +5070,8 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | log-number-patterns-84 | khó |  | Dãy A: 5, 8, 11, 14, … (cứ thêm 3). Dãy B: 4, 8, 12, 16, … (cứ thêm 4). Số 8 có trong cả … | 20 | ☐ |
 | log-number-patterns-85 | khó |  | Các số được xếp thành hàng: / Hàng 1: 1 / Hàng 2: 2, 3 / Hàng 3: 4, 5, 6 / Hàng 4: 7, 8, … | 29 | ☐ |
 | log-number-patterns-86 | khó |  | Dãy 3, 7, 11, 15, … cứ thêm 4. Có bao nhiêu số của dãy nằm giữa 10 và 100? | 23 | ☐ |
-| log-number-patterns-87 | khó |  | Số tem trong album của Nam cứ mỗi tháng lại gấp đôi. Sau 10 tháng thì album vừa đầy. Sau … | 9 tháng | ☐ |
-| log-number-patterns-88 | khó |  | Hà xếp que tính thành một hàng tam giác liền nhau (2 tam giác cạnh nhau chung 1 que): 1 t… | 15 | ☐ |
+| log-number-patterns-87 | khó |  | Số tem trong album của Nam cứ mỗi tháng lại gấp đôi. Sau 10 tháng thì album vừa đầy. Sau … | 8 tháng | ☐ |
+| log-number-patterns-88 | vừa |  | Hà xếp que tính thành một hàng hình vuông liền nhau (2 hình vuông cạnh nhau chung 1 que):… | 10 | ☐ |
 | log-number-patterns-89 | khó |  | Quan sát kĩ khoảng cách giữa các số: 12, 21, 34, 43, 56, ? Số thay cho dấu ? là số nào? | 65 | ☐ |
 | log-number-patterns-90 | khó |  | Ngày số 1 Linh bỏ 1 đồng xu vào heo đất, ngày số 2 bỏ 2 đồng, ngày số 3 bỏ 3 đồng, cứ thế… | ngày số 8 | ☐ |
 
@@ -5123,22 +5123,22 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | log-shape-patterns-42 | dễ |  | Lan định xâu hạt theo nhóm 🔴🔵 lặp lại nhưng xâu nhầm đúng 1 hạt: 🔴🔵🔴🔵🔵🔵🔴🔵. Hạt … | 5 | ☐ |
 | log-shape-patterns-43 | dễ |  | Minh ghép gạch vuông thành các hình vuông lớn: hình 1 có 1 viên, hình 2 có 4 viên (2 × 2)… | 16 | ☐ |
 | log-shape-patterns-44 | dễ |  | Khoa viết: A a B b C c D … Chữ tiếp theo là chữ gì? | d | ☐ |
-| log-shape-patterns-45 | dễ |  | Sân nhà Tuấn lát gạch đen trắng như bàn cờ: / Hàng 1: ⬛⬜⬛⬜⬛⬜ / Hàng 2: ⬜⬛⬜⬛⬜⬛ / Ô đầu tiê… | Màu đen ⬛ | ☐ |
+| log-shape-patterns-45 | dễ |  | Sân nhà Tuấn có 5 hàng gạch, lát đen trắng xen kẽ như bàn cờ: / Hàng 1: ⬛⬜⬛⬜⬛⬜ / Hàng 2: … | 15 | ☐ |
 | log-shape-patterns-46 | dễ |  | Bình xếp đồ chơi thành hàng: 🚲🚗🚲🚗🚲 (xe đạp có 2 bánh, ô tô có 4 bánh). Cả hàng có ba… | 14 | ☐ |
 | log-shape-patterns-47 | dễ |  | Máy thần kỳ biến số: 10 → 6, 15 → 11, 20 → ?. Số ra là bao nhiêu? | 16 | ☐ |
-| log-shape-patterns-48 | dễ |  | Đồng hồ báo thức của Linh reo lúc 7:00, 7:30, 8:00, 8:30, … Lần reo tiếp theo là lúc mấy … | 9:00 | ☐ |
+| log-shape-patterns-48 | dễ |  | Vy vẽ các mặt xúc xắc theo quy luật: ⚀ ⚁ ⚀ ⚂ ⚀ ⚃ ⚀ … Mặt tiếp theo có mấy chấm? | 5 chấm | ☐ |
 | log-shape-patterns-49 | dễ |  | Mai viết chữ cái tiếng Anh: A A B B C C D D … Chữ thứ 9 là chữ gì? | E | ☐ |
 | log-shape-patterns-50 | dễ |  | Rạp xiếc xếp ghế: hàng 1 có 4 ghế, hàng 2 có 6 ghế, hàng 3 có 8 ghế, cứ thế tiếp tục. Hàn… | 12 | ☐ |
 | log-shape-patterns-51 | dễ |  | An xâu hạt theo nhóm 🔴⚪⚪ lặp lại: 🔴⚪⚪🔴⚪⚪🔴 … Hạt đỏ 🔴 thứ 3 là hạt thứ mấy trong chuỗ… | 7 | ☐ |
 | log-shape-patterns-52 | dễ | ma-shape-pattern | Nhìn hình: các hình xếp theo một quy luật. Từ ô 1 đến ô 11 có bao nhiêu hình tròn? | 6 | ☐ |
 | log-shape-patterns-53 | dễ |  | Khoa xâu chuỗi hạt đối xứng: nửa bên phải giống nửa bên trái như soi gương, hạt 🟢 ở chín… | Hạt đỏ 🔴 | ☐ |
-| log-shape-patterns-54 | dễ |  | Các tam giác theo cùng một quy luật: / Tam giác 1: góc 1, 2, 3 → giữa 6 / Tam giác 2: góc… | 10 | ☐ |
+| log-shape-patterns-54 | vừa |  | Các tam giác theo cùng một quy luật: / Tam giác 1: góc 1, 2, 3 → giữa 6 / Tam giác 2: góc… | 10 | ☐ |
 | log-shape-patterns-55 | dễ |  | Các số trong bảng theo một quy luật: / 2 \| 4 \| 6 / 8 \| 10 \| 12 / 14 \| ? \| 18 / Số ? là ba… | 16 | ☐ |
-| log-shape-patterns-56 | dễ |  | 1 con bọ rùa 🐞 có 6 chân. 2 con có 12 chân, 3 con có 18 chân. 5 con bọ rùa có bao nhiêu … | 30 | ☐ |
+| log-shape-patterns-56 | dễ |  | Một bông hoa có 5 cánh đánh số 1 đến 5 theo vòng tròn. Con ong 🐝 đậu ở cánh 1, rồi mỗi l… | 3 | ☐ |
 | log-shape-patterns-57 | dễ |  | Vy gấp đôi tờ giấy nhiều lần. Chưa gấp: 1 lớp. Gấp 1 lần: 2 lớp. Gấp 2 lần: 4 lớp. Gấp 3 … | 8 | ☐ |
 | log-shape-patterns-58 | dễ |  | Phúc viết số vào các hình theo quy luật: 🔺1 🔺2 🔵3 🔺4 🔺5 🔵6 🔺7 … Hình 🔵 tiếp theo … | 9 | ☐ |
-| log-shape-patterns-59 | dễ |  | Bảo dán hình lên bể cá: 🐟🐟🐢🐟🐟🐢🐟 … Hình thứ 10 là con gì? | Con cá 🐟 | ☐ |
-| log-shape-patterns-60 | dễ |  | Nam xâu hạt theo nhóm 🔺🔵🔵 lặp lại nhưng làm rơi mất 1 hạt, nên chuỗi còn: 🔺🔵🔵🔺🔵🔺… | Hạt tròn 🔵 | ☐ |
+| log-shape-patterns-59 | dễ |  | Bảo dán hình lên bể cá: 🐟🐟🐢🐟🐟🐢🐟 … Trong 10 hình đầu tiên có bao nhiêu con rùa 🐢? | 3 | ☐ |
+| log-shape-patterns-60 | dễ |  | Nam xâu hạt theo nhóm 🔺🔵🔵 lặp lại nhưng làm rơi mất 1 hạt, nên chuỗi còn: 🔺🔵🔵🔺🔵🔺… | 2 | ☐ |
 | log-shape-patterns-61 | vừa | ma-shape-pattern | Nhìn hình: nếu cứ xếp tiếp theo đúng quy luật đó, ô số 30 sẽ là hình gì? | Hình tròn | ☐ |
 | log-shape-patterns-62 | vừa |  | Xếp ki bowling thành hình tam giác: 1 hàng cần 1 ki, 2 hàng cần 3 ki, 3 hàng cần 6 ki, 4 … | 21 | ☐ |
 | log-shape-patterns-63 | vừa |  | Linh xếp thẻ: chữ lặp lại A, B, C và màu lặp lại đỏ, xanh: / A đỏ, B xanh, C đỏ, A xanh, … | A xanh | ☐ |
@@ -5152,11 +5152,11 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | log-shape-patterns-71 | vừa |  | Lan xiên hoa quả vào que dài theo nhóm 🍓🍋🍋 lặp lại. Quả dâu 🍓 thứ 10 là quả thứ mấy t… | 28 | ☐ |
 | log-shape-patterns-72 | vừa |  | Minh dán 12 nhãn dán theo quy luật ⭐🌙🌙⭐🌙🌙 … Mỗi ⭐ được 5 điểm, mỗi 🌙 được 2 điểm. Mi… | 36 | ☐ |
 | log-shape-patterns-73 | vừa |  | Tháp số 3 tầng: mỗi viên bằng tổng hai viên ngay dưới nó. / Đỉnh: 20 / Tầng giữa: 8 \| ? /… | 7 | ☐ |
-| log-shape-patterns-74 | vừa |  | Hà xếp kẹo thành hình chữ nhật: hình 1 là 1 hàng 2 viên, hình 2 là 2 hàng 3 viên, hình 3 … | 20 | ☐ |
-| log-shape-patterns-75 | vừa |  | An viết dãy: 1, 2, 2, 3, 3, 3, 4, 4, 4, 4, … (số 2 viết 2 lần, số 3 viết 3 lần, …). Số th… | 6 | ☐ |
+| log-shape-patterns-74 | dễ |  | Hà xếp kẹo thành hình chữ nhật: hình 1 là 1 hàng 2 viên, hình 2 là 2 hàng 3 viên, hình 3 … | 20 | ☐ |
+| log-shape-patterns-75 | vừa |  | An viết dãy: 1, 2, 2, 3, 3, 3, 4, 4, 4, 4, … (số 2 viết 2 lần, số 3 viết 3 lần, …). Tổng … | 30 | ☐ |
 | log-shape-patterns-76 | vừa |  | Bình xếp lần lượt ▲■▲■ … bằng que tính, các hình rời nhau (▲ cần 3 que, ■ cần 4 que). Bìn… | 10 | ☐ |
-| log-shape-patterns-77 | vừa |  | Mai xếp que diêm thành hàng ô vuông và ghi lại số que: 1 ô: 4 que, 2 ô: 7 que, 3 ô: 10 qu… | 14 | ☐ |
-| log-shape-patterns-78 | vừa |  | Quan sát các số: 1, 121, 12321, 1234321, … Tổng các chữ số của số thứ 5 là bao nhiêu? | 25 | ☐ |
+| log-shape-patterns-77 | vừa |  | Mai xếp que diêm thành hàng hình 5 cạnh nối nhau (2 hình cạnh nhau chung 1 que) và ghi lạ… | 18 | ☐ |
+| log-shape-patterns-78 | vừa |  | Quan sát các hàng số: / Hàng 1: 1 / Hàng 2: 1 2 1 / Hàng 3: 1 2 3 2 1 / … / Tổng các số ở… | 25 | ☐ |
 | log-shape-patterns-79 | vừa |  | Nam viết các số 1, 2, 3, … vào bảng 5 cột, mỗi hàng viết từ trái sang phải: / 1 \| 2 \| 3 \|… | 2 | ☐ |
 | log-shape-patterns-80 | vừa | ma-shape-pattern | Nhìn hình: nếu cứ tiếp tục quy luật đó cho đến ô số 50, thì từ ô 1 đến ô 50 có bao nhiêu … | 25 | ☐ |
 | log-shape-patterns-81 | khó |  | Lan viết các chữ đi lên rồi đi xuống: A B C D C B A B C D C B A … Chữ thứ 41 là chữ gì? | C | ☐ |
@@ -5168,7 +5168,7 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | log-shape-patterns-87 | khó |  | Linh viết số vào bảng 4 cột kiểu "rắn bò": hàng 1 viết từ trái sang phải, hàng 2 từ phải … | 3 | ☐ |
 | log-shape-patterns-88 | khó |  | Minh viết chữ cái tiếng Anh thành từng nhóm, nhóm sau dài hơn nhóm trước 1 chữ: / A \| A B… | D | ☐ |
 | log-shape-patterns-89 | khó |  | Tháp số 4 tầng: mỗi viên bằng tổng hai viên ngay dưới nó. Hàng dưới cùng là 2, 1, 3, □ và… | 6 | ☐ |
-| log-shape-patterns-90 | khó |  | Phúc viết các số thành hình tam giác: hàng 1 có 1 số, hàng 2 có 2 số, hàng 3 có 3 số, … /… | 29 | ☐ |
+| log-shape-patterns-90 | khó |  | Phúc xếp chấm tròn thành hình tam giác: hàng 1 có 1 chấm, hàng 2 có 2 chấm, hàng 3 có 3 c… | 4 | ☐ |
 
 ### Sắp xếp và nói thật – nói dối (90 câu)
 
@@ -5214,11 +5214,11 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | log-ordering-truth-38 | khó |  | Trong túi có 1 quả bóng màu đỏ, xanh hoặc vàng. 3 bạn đoán màu. / Lan: "Bóng màu đỏ." / H… | Xanh | ☐ |
 | log-ordering-truth-39 | khó |  | 5 bạn Ánh, Bảo, Cúc, Đào, Em ngồi trên 5 ghế xếp hàng ngang, đánh số 1 đến 5 từ trái sang… | Ghế 3 | ☐ |
 | log-ordering-truth-40 | khó |  | Hưng cao hơn Ích. Kha thấp hơn Ích. Lộc cao hơn Hưng. Mạnh thấp hơn Lộc nhưng cao hơn Hưn… | Mạnh | ☐ |
-| log-ordering-truth-41 | dễ |  | Trên giá có một hàng truyện tranh. Quyển truyện màu đỏ là quyển thứ 6 tính từ bên trái và… | 8 | ☐ |
-| log-ordering-truth-42 | dễ |  | 3 con búp bê đứng thành một hàng: áo xanh, áo hồng, áo tím. Búp bê áo hồng không đứng đầu… | Búp bê áo xanh | ☐ |
+| log-ordering-truth-41 | dễ |  | Trên giá có một hàng truyện tranh. Quyển truyện màu đỏ là quyển thứ 6 tính từ bên trái. B… | 9 | ☐ |
+| log-ordering-truth-42 | dễ |  | 3 con búp bê đứng thành một hàng: váy xanh, váy hồng, váy tím. Búp bê váy hồng không đứng… | Búp bê váy xanh | ☐ |
 | log-ordering-truth-43 | dễ |  | Khoa đứng ở bậc thang thứ 7. Khoa bước xuống 3 bậc, rồi bước lên 5 bậc. Bây giờ Khoa đứng… | 9 | ☐ |
 | log-ordering-truth-44 | dễ |  | Trong cuộc thi bơi, Đức về thứ 2. Long về ngay sau Đức. Minh về ngay sau Long. Minh về th… | 4 | ☐ |
-| log-ordering-truth-45 | dễ |  | Bút đỏ dài hơn bút xanh. Bút xanh dài hơn bút vàng. Bút vàng dài hơn bút tím. Có bao nhiê… | 2 | ☐ |
+| log-ordering-truth-45 | dễ |  | Bút chì đỏ dài hơn bút chì xanh. Bút chì xanh dài hơn bút chì vàng. Bút chì vàng dài hơn … | 2 | ☐ |
 | log-ordering-truth-46 | dễ |  | Trên một con phố có 5 ngôi nhà liền nhau. Nhà Bình ở chính giữa. Nhà Hà ở ngay bên trái n… | 2 | ☐ |
 | log-ordering-truth-47 | dễ |  | Cô giáo giấu một ngôi sao dưới 1 trong 4 chiếc cốc đánh số 1, 2, 3, 4. Cô nói: "Ngôi sao … | 4 | ☐ |
 | log-ordering-truth-48 | dễ |  | Sáng nay An dậy lúc 6:30, Bình dậy lúc 6:15, Chi dậy lúc 6:45, Dũng dậy lúc 7:00. Ai dậy … | An | ☐ |
@@ -5251,7 +5251,7 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | log-ordering-truth-75 | vừa |  | 5 bạn xếp một hàng dọc. Vy đứng sau Uyên. Tâm đứng trước Uyên. Sang đứng sau Vy. Phương đ… | Uyên | ☐ |
 | log-ordering-truth-76 | vừa |  | Hùng có một số viên bi. Lâm nói: "Hùng có nhiều hơn 5 viên." Mẹ nói: "Hùng có ít hơn 8 vi… | 7 | ☐ |
 | log-ordering-truth-77 | vừa |  | 3 bạn đứng trên một cầu thang. Lan đứng cao hơn Mai 4 bậc. Hoa đứng thấp hơn Lan 6 bậc. M… | 2 | ☐ |
-| log-ordering-truth-78 | vừa |  | Một hàng có 11 bạn. Thắng đứng thứ 4 tính từ đầu hàng. Cô giáo bảo cả hàng quay ngược lại… | 8 | ☐ |
+| log-ordering-truth-78 | vừa |  | Một hàng có 11 bạn. Thắng đứng thứ 4 tính từ đầu hàng. Có 2 bạn đến muộn đứng thêm vào cu… | 10 | ☐ |
 | log-ordering-truth-79 | vừa |  | Một trong 3 bạn Khôi, Lực, Nhân được điểm 10. / Khôi nói: "Lực được điểm 10." / Lực nói: … | Nhân | ☐ |
 | log-ordering-truth-80 | vừa |  | 12 bạn xếp hàng, mang số 1 đến 12 tính từ đầu hàng. Các bạn mang số chẵn bước ra khỏi hàn… | 5 | ☐ |
 | log-ordering-truth-81 | khó |  | 10 bạn chạy thi, không ai về cùng lúc. Số bạn về trước Hiếu gấp đôi số bạn về sau Hiếu. H… | 7 | ☐ |
@@ -5334,14 +5334,14 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | log-calendar-age-63 | vừa |  | Ông hơn Nam 58 tuổi. 5 năm nữa Nam 12 tuổi. Năm nay ông bao nhiêu tuổi? | 65 | ☐ |
 | log-calendar-age-64 | vừa |  | Tổng số tuổi của hai chị em là 15. Chị hơn em 3 tuổi. Chị bao nhiêu tuổi? | 9 | ☐ |
 | log-calendar-age-65 | vừa |  | Em 6 tuổi. Tuổi anh gấp 2 lần tuổi em. 3 năm nữa tổng số tuổi hai anh em là bao nhiêu? | 24 | ☐ |
-| log-calendar-age-66 | vừa |  | Khoa tập đàn từ thứ Hai đến thứ Sáu, mỗi ngày 20 phút. Mỗi tuần Khoa tập đàn bao nhiêu ph… | 100 | ☐ |
+| log-calendar-age-66 | vừa |  | Khoa tập đàn mỗi ngày 15 phút, chỉ nghỉ ngày Chủ nhật. Mỗi tuần Khoa tập đàn bao nhiêu ph… | 90 | ☐ |
 | log-calendar-age-67 | vừa |  | Trong một tháng, ngày 7 là thứ Năm. Thứ Năm đầu tiên của tháng đó là ngày bao nhiêu? | Ngày 7 | ☐ |
 | log-calendar-age-68 | vừa |  | Một tháng có 31 ngày, ngày 1 là thứ Ba. Tháng đó có bao nhiêu ngày thứ Năm? | 5 | ☐ |
 | log-calendar-age-69 | vừa |  | Năm nay bố 36 tuổi, gấp 4 lần tuổi Mai. Mai hơn em trai 3 tuổi. Em trai Mai mấy tuổi? | 6 | ☐ |
 | log-calendar-age-70 | vừa |  | Lan đi ngủ lúc 9 giờ tối và thức dậy lúc 6 giờ sáng hôm sau. Lan ngủ bao nhiêu giờ? | 9 | ☐ |
 | log-calendar-age-71 | vừa |  | Trên tờ lịch, cột Chủ nhật có các ngày 3, 10, 17, … Ngày 28 của tháng đó là thứ mấy? | Thứ Năm | ☐ |
 | log-calendar-age-72 | vừa |  | 5 năm trước, tổng số tuổi của hai chị em là 9. Năm nay tổng số tuổi của hai chị em là bao… | 19 | ☐ |
-| log-calendar-age-73 | vừa |  | Một tháng có 30 ngày, ngày 4 là thứ Sáu. Cộng tất cả các ngày thứ Sáu trong tháng đó thì … | 58 | ☐ |
+| log-calendar-age-73 | khó |  | Một tháng có 30 ngày, ngày 4 là thứ Sáu. Cộng tất cả các ngày thứ Sáu trong tháng đó thì … | 58 | ☐ |
 | log-calendar-age-74 | vừa |  | 3 năm nữa Hà 10 tuổi. Em của Hà kém Hà 4 tuổi. Năm nay em Hà mấy tuổi? | 3 | ☐ |
 | log-calendar-age-75 | vừa |  | Một chú mèo ngủ 16 giờ mỗi ngày. Trong 3 ngày, chú mèo thức bao nhiêu giờ? | 24 | ☐ |
 | log-calendar-age-76 | vừa |  | Hôm nay là thứ Ba, ngày 4. Mai học 4 buổi đàn, mỗi thứ Ba 1 buổi, buổi đầu tiên là hôm na… | Ngày 25 | ☐ |
@@ -5357,7 +5357,7 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | log-calendar-age-86 | khó |  | Anh nói với em gái: "Khi anh bằng tuổi em bây giờ thì em mới 2 tuổi." Năm nay anh 10 tuổi… | 6 | ☐ |
 | log-calendar-age-87 | khó |  | Một tháng có 30 ngày, trong đó có 5 ngày thứ Hai và 5 ngày thứ Ba. Ngày 30 của tháng đó l… | Thứ Ba | ☐ |
 | log-calendar-age-88 | khó |  | Năm nay ông 60 tuổi, cháu 6 tuổi. Khi tuổi ông gấp 4 lần tuổi cháu thì cháu bao nhiêu tuổ… | 18 | ☐ |
-| log-calendar-age-89 | khó |  | 2 ngày sau hôm qua là thứ Hai. Hôm nay là thứ mấy? | Chủ nhật | ☐ |
+| log-calendar-age-89 | vừa |  | 2 ngày sau hôm qua là thứ Hai. Hôm nay là thứ mấy? | Chủ nhật | ☐ |
 | log-calendar-age-90 | khó |  | 3 anh em có tổng số tuổi là 27. Anh cả hơn anh hai 3 tuổi, anh hai hơn em út 3 tuổi. Em ú… | 6 | ☐ |
 
 ### Tính ngược từ cuối (90 câu)
@@ -5411,15 +5411,15 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | log-work-backwards-45 | dễ |  | Có 14 chiếc ô tô chạy ra khỏi bãi đỗ xe và không có xe nào vào. Bãi còn lại 26 chiếc ô tô… | 40 | ☐ |
 | log-work-backwards-46 | dễ |  | Từ sáng đến trưa, nhiệt độ tăng thêm 6 °C. Buổi trưa nhiệt độ là 31 °C. Buổi sáng nhiệt đ… | 25 °C | ☐ |
 | log-work-backwards-47 | dễ |  | Tháp của Lan cao gấp 3 lần tháp của Mai. Tháp của Lan có 27 khối gỗ. Tháp của Mai có bao … | 9 | ☐ |
-| log-work-backwards-48 | dễ |  | Ở lượt chơi thứ hai, Bình ghi thêm 15 điểm và tổng điểm của Bình là 42 điểm. Sau lượt thứ… | 27 | ☐ |
+| log-work-backwards-48 | dễ |  | Ở lượt chơi thứ hai, Bình bị mất một nửa số điểm đang có và chỉ còn 18 điểm. Sau lượt thứ… | 36 | ☐ |
 | log-work-backwards-49 | dễ |  | Bút chì của Minh bị gọt ngắn đi 4 cm, bây giờ dài 13 cm. Lúc mới mua, bút chì dài bao nhi… | 17 cm | ☐ |
 | log-work-backwards-50 | dễ |  | Mẹ chia đều một đĩa bánh cho 4 bạn nhỏ, mỗi bạn được 7 cái và không còn thừa cái nào. Đĩa… | 28 | ☐ |
-| log-work-backwards-51 | dễ |  | Tuần này cây đậu của Linh cao thêm 7 cm, bây giờ cây cao 25 cm. Tuần trước cây đậu cao ba… | 18 cm | ☐ |
+| log-work-backwards-51 | dễ |  | Linh đi thang máy xuống 5 tầng và bước ra ở tầng 3 để đến phòng khám. Linh đã vào thang m… | 8 | ☐ |
 | log-work-backwards-52 | dễ |  | Lan đã đọc 18 trang và còn 25 trang nữa thì hết quyển truyện. Quyển truyện có bao nhiêu t… | 43 | ☐ |
 | log-work-backwards-53 | dễ |  | Một đoàn tàu đến Huế lúc 11:00 sau khi chạy 3 giờ. Tàu khởi hành lúc mấy giờ? | 8:00 | ☐ |
 | log-work-backwards-54 | dễ |  | Bố đổ thêm 15 lít nước vào bể cá, bây giờ bể có 40 lít. Lúc đầu bể có bao nhiêu lít nước? | 25 lít | ☐ |
 | log-work-backwards-55 | dễ |  | Nam đứng trên một cái ghế cao 30 cm thì đỉnh đầu Nam cách sàn 150 cm. Nam cao bao nhiêu x… | 120 cm | ☐ |
-| log-work-backwards-56 | dễ |  | Cửa hàng giảm giá một chiếc ô tô đồ chơi 15 nghìn đồng, giá mới là 45 nghìn đồng. Giá cũ … | 60 nghìn đồng | ☐ |
+| log-work-backwards-56 | dễ |  | Mai cắt đi 12 cm từ một sợi ruy băng. Phần còn lại dài đúng bằng một nửa sợi ruy băng lúc… | 24 cm | ☐ |
 | log-work-backwards-57 | dễ |  | Linh gập đôi một sợi dây thì sợi dây gập lại dài 16 cm. Sợi dây dài bao nhiêu xăng-ti-mét? | 32 cm | ☐ |
 | log-work-backwards-58 | dễ |  | Mẹ làm bánh gấp đôi công thức và dùng hết 8 thìa đường. Công thức bình thường cần mấy thì… | 4 | ☐ |
 | log-work-backwards-59 | dễ |  | Tuấn và Hà cùng ghép một bức tranh. Mỗi bạn ghép đúng một nửa số mảnh, Tuấn ghép 45 mảnh.… | 90 | ☐ |
@@ -5440,7 +5440,7 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | log-work-backwards-74 | vừa |  | An cho Bình 5 viên bi. Bây giờ hai bạn có số bi bằng nhau, mỗi bạn 12 viên. Lúc đầu An có… | 10 | ☐ |
 | log-work-backwards-75 | vừa |  | Lan ngủ 10 giờ và thức dậy lúc 6:30 sáng. Tối hôm trước Lan đi ngủ lúc mấy giờ? | 8:30 | ☐ |
 | log-work-backwards-76 | vừa |  | Trên bờ ao có một đàn ếch. Một nửa số ếch nhảy xuống nước, rồi 3 con từ dưới nước nhảy lê… | 14 | ☐ |
-| log-work-backwards-77 | vừa |  | Số kiến trong một tổ mỗi ngày tăng gấp đôi. Ngày thứ 5 trong tổ có 48 con kiến. Ngày thứ … | 6 | ☐ |
+| log-work-backwards-77 | vừa |  | Số kiến trong một tổ mỗi ngày tăng gấp đôi. Ngày thứ 5 trong tổ có 56 con kiến. Ngày thứ … | 7 | ☐ |
 | log-work-backwards-78 | vừa |  | Mai cho Lan 3 nhãn dán, sau đó Lan cho Mai 7 nhãn dán. Bây giờ Mai có 20 nhãn dán. Lúc đầ… | 16 | ☐ |
 | log-work-backwards-79 | vừa |  | Trong trò cờ rắn, Hà tiến lên 6 ô, rồi gặp con rắn nên bị lùi 9 ô, dừng ở ô số 14. Lúc đầ… | 17 | ☐ |
 | log-work-backwards-80 | vừa |  | Ông cho mỗi đứa cháu 10 nghìn đồng. Sau khi cho 3 đứa cháu, ông còn 25 nghìn đồng. Lúc đầ… | 55 nghìn đồng | ☐ |
@@ -5527,12 +5527,12 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | ari-quick-calc-64 | vừa |  | Mỗi hộp có 7 cây bút. Nam có 6 hộp, Lan có 3 hộp và 7 cây bút lẻ. Tính nhanh 7 × 6 + 7 × … | 70 | ☐ |
 | ari-quick-calc-65 | vừa |  | Tuấn mua 12 gói bi, mỗi gói 25 viên. Tính 25 × 12 = ? | 300 | ☐ |
 | ari-quick-calc-66 | vừa |  | So sánh hai tích: 6 × 8 và 7 × 7. Tích nào lớn hơn và lớn hơn bao nhiêu? | 7 × 7 lớn hơn 1 | ☐ |
-| ari-quick-calc-67 | vừa |  | Không cần tính, hiệu 54 − 19 và hiệu 55 − 20 thế nào với nhau? | Hai hiệu bằng nhau | ☐ |
+| ari-quick-calc-67 | vừa |  | Không cần tính tích: 25 × 6 = 50 × □. Hỏi □ = ? | 3 | ☐ |
 | ari-quick-calc-68 | vừa |  | Bốn lớp thu được 64, 29, 36 và 71 kg giấy vụn. Cả bốn lớp thu được bao nhiêu kg? | 200 | ☐ |
 | ari-quick-calc-69 | vừa |  | Tính nhanh: 199 + 298 + 397 = ? | 894 | ☐ |
 | ari-quick-calc-70 | vừa |  | Tính nhanh: 45 + 45 + 45 + 45 = ? | 180 | ☐ |
 | ari-quick-calc-71 | vừa |  | Tính nhanh: 5 + 10 + 15 + 20 + 25 + 30 + 35 + 40 + 45 + 50 = ? | 275 | ☐ |
-| ari-quick-calc-72 | vừa |  | Tính nhanh: 1 + 11 + 21 + 31 + 41 = ? | 105 | ☐ |
+| ari-quick-calc-72 | vừa |  | Tính nhanh: 35 × 4 = ? | 140 | ☐ |
 | ari-quick-calc-73 | vừa |  | Tính lần lượt từ trái sang phải: 48 + 52 − 48 + 52 = ? | 104 | ☐ |
 | ari-quick-calc-74 | vừa |  | Tính nhanh: 25 + 25 + 25 + 25 + 25 + 25 + 25 + 25 = ? | 200 | ☐ |
 | ari-quick-calc-75 | vừa |  | Lan có 34 viên sỏi trắng và 58 viên sỏi đen. Hà có 34 viên sỏi trắng và 49 viên sỏi đen. … | 9 | ☐ |
@@ -5542,12 +5542,12 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | ari-quick-calc-79 | vừa |  | Tính nhanh: 72 − 36 + 28 − 64 = ? | 0 | ☐ |
 | ari-quick-calc-80 | vừa |  | Không cần tính, 9 × 8 bằng 10 × 8 trừ đi bao nhiêu? | 8 | ☐ |
 | ari-quick-calc-81 | khó |  | Tính nhanh: 100 + 99 − 98 − 97 + 96 + 95 − 94 − 93 + 92 + 91 − 90 − 89 = ? | 12 | ☐ |
-| ari-quick-calc-82 | khó |  | Tính nhanh: 98 + 97 + 96 + 95 + 94 = ? | 480 | ☐ |
-| ari-quick-calc-83 | khó |  | Tính nhanh: 100 − 1 − 2 − 3 − 4 − 5 − 6 − 7 − 8 − 9 − 10 = ? | 45 | ☐ |
+| ari-quick-calc-82 | khó |  | Tính nhanh: 99 + 98 + 97 + 96 + 95 + 94 + 93 + 92 + 91 = ? | 855 | ☐ |
+| ari-quick-calc-83 | khó |  | Tính nhanh: 99 × 9 + 9 = ? | 900 | ☐ |
 | ari-quick-calc-84 | khó |  | Tính nhanh: 11 + 22 + 33 + 44 + 55 + 66 + 77 + 88 + 99 = ? | 495 | ☐ |
-| ari-quick-calc-85 | khó |  | Tính nhanh: 37 + 38 + 39 + 40 + 41 + 42 + 43 = ? | 280 | ☐ |
-| ari-quick-calc-86 | khó |  | Tính nhanh: 6 × 9 + 4 × 9 + 6 × 1 + 4 × 1 = ? | 100 | ☐ |
-| ari-quick-calc-87 | khó |  | Tính nhanh: 2 + 5 + 8 + 11 + 14 + 17 + 20 + 23 + 26 + 29 = ? | 155 | ☐ |
+| ari-quick-calc-85 | khó |  | Tính nhanh: 21 + 22 + 23 + … + 39 = ? | 570 | ☐ |
+| ari-quick-calc-86 | khó |  | Tính nhanh: 7 × 6 + 7 × 5 − 7 + 3 × 7 = ? | 91 | ☐ |
+| ari-quick-calc-87 | khó |  | Tính nhanh: 5 × 5 × 5 × 8 = ? | 1000 | ☐ |
 | ari-quick-calc-88 | khó |  | Tính nhanh: 101 + 102 + 103 + 104 + 105 + 106 + 107 + 108 + 109 = ? | 945 | ☐ |
 | ari-quick-calc-89 | khó |  | Tính nhanh: 8 + 46 + 392 + 2 + 54 + 108 = ? | 610 | ☐ |
 | ari-quick-calc-90 | khó |  | Bình viết hai dãy tính: / 1 + 2 + 3 + … + 10 / 11 + 12 + 13 + … + 20 / Dãy dưới lớn hơn d… | 100 | ☐ |
@@ -5630,13 +5630,13 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | ari-missing-number-72 | vừa |  | Điền số thích hợp vào □: □ : 5 = 4 (dư 3) | 23 | ☐ |
 | ari-missing-number-73 | vừa |  | Số lớn nhất nào điền vào □ để 7 × □ nhỏ hơn 50? | 7 | ☐ |
 | ari-missing-number-74 | vừa |  | Biết: 🍌 + 🍌 + 🍌 = 21 và 🍌 + 🍓 = 12. / 🍓 là số nào? | 5 | ☐ |
-| ari-missing-number-75 | vừa |  | Ba số có tổng là 100. Hai số đầu là 35 và 28. Số thứ ba là bao nhiêu? | 37 | ☐ |
+| ari-missing-number-75 | vừa |  | Ba số có tổng là 100. Hai trong ba số đó là 35 và 28. Số còn lại là bao nhiêu? | 37 | ☐ |
 | ari-missing-number-76 | vừa |  | Hiệu của hai số là 27. Số bé là 48. Số lớn là bao nhiêu? | 75 | ☐ |
 | ari-missing-number-77 | vừa |  | Tích của hai số là 56. Một số là 8. Tổng của hai số là bao nhiêu? | 15 | ☐ |
 | ari-missing-number-78 | vừa |  | Cả hai ô □ đều là cùng một số: □ × 3 = □ + 12. Đó là số nào? | 6 | ☐ |
 | ari-missing-number-79 | vừa |  | Điền số thích hợp vào □: 10 + 20 + 30 + □ = 25 + 35 + 45 | 45 | ☐ |
 | ari-missing-number-80 | vừa |  | Điền chữ số vào □: □00 − 245 = 355 | 6 | ☐ |
-| ari-missing-number-81 | khó |  | Kim tự tháp số 3 tầng: mỗi ô bằng tổng hai ô ngay dưới nó. / Hàng dưới: 4, □, 6. Ô trên c… | 10 | ☐ |
+| ari-missing-number-81 | khó |  | Kim tự tháp số 4 tầng: mỗi ô bằng tổng hai ô ngay dưới nó. / Hàng dưới: 2, 3, □, 1. Ô trê… | 8 | ☐ |
 | ari-missing-number-82 | khó |  | Biết: □ + △ = 15 và □ − △ = 3. / □ là số nào? | 9 | ☐ |
 | ari-missing-number-83 | khó |  | Cộng các số chẵn liên tiếp: 2 + 4 + 6 + … + □ = 56. Số cuối cùng □ là bao nhiêu? | 14 | ☐ |
 | ari-missing-number-84 | khó |  | □ có thể là 0, 1, 2, 3, … Có bao nhiêu số điền được vào □ để 45 + □ < 52? | 7 | ☐ |
@@ -5710,7 +5710,7 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | ari-word-problems-57 | dễ |  | Nam có 3 bút đỏ, 5 bút xanh và 4 bút đen. Nam cho Bình 2 cây bút. Hỏi Nam còn bao nhiêu c… | 10 | ☐ |
 | ari-word-problems-58 | dễ |  | Bể có 60 lít nước. Mỗi ngày dùng hết 10 lít. Hỏi sau mấy ngày thì bể hết nước? | 6 | ☐ |
 | ari-word-problems-59 | dễ |  | Mỗi gói có 25 nhãn dán. Mai mua 4 gói. Hỏi Mai có bao nhiêu nhãn dán? | 100 | ☐ |
-| ari-word-problems-60 | dễ |  | Hà cao 128 cm. Hà đứng lên một cái ghế cao 35 cm. Hỏi đỉnh đầu Hà cách sàn nhà bao nhiêu … | 163 cm | ☐ |
+| ari-word-problems-60 | dễ |  | Một cái kệ sách cao 128 cm. Minh đặt lên nóc kệ một chồng sách cao 35 cm. Hỏi đỉnh chồng … | 163 cm | ☐ |
 | ari-word-problems-61 | vừa |  | Các bạn đứng thành một hàng ngang. Nam đứng thứ 8 tính từ trái sang và thứ 6 tính từ phải… | 13 | ☐ |
 | ari-word-problems-62 | vừa |  | Hôm nay Bình đọc từ đầu trang 10 đến hết trang 15. Hỏi hôm nay Bình đọc bao nhiêu trang? | 6 | ☐ |
 | ari-word-problems-63 | vừa |  | Sợi ruy băng dài 50 cm. Mai cắt ra 3 đoạn, mỗi đoạn dài 10 cm. Hỏi phần ruy băng còn lại … | 20 cm | ☐ |
@@ -5734,11 +5734,11 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | ari-word-problems-81 | khó |  | Mai và Lan có tất cả 26 hạt cườm. Lan và Hà có tất cả 30 hạt. Mai và Hà có tất cả 24 hạt.… | 16 | ☐ |
 | ari-word-problems-82 | khó |  | Một chú ốc sên ở đáy giếng sâu 10 m. Ban ngày ốc leo lên 3 m, ban đêm ốc tụt xuống 2 m. H… | Ngày thứ 8 | ☐ |
 | ari-word-problems-83 | khó |  | Bãi xe có xe đạp và xe ba bánh, tất cả 9 chiếc. Xe đạp có 2 bánh, xe ba bánh có 3 bánh. Đ… | 5 | ☐ |
-| ari-word-problems-84 | khó |  | Năm nay tổng số tuổi của ông, bố và Nam là 110. Nam năm nay 8 tuổi. Hỏi 5 năm trước, tổng… | 95 | ☐ |
+| ari-word-problems-84 | khó |  | Năm nay tổng số tuổi của ông, bố và Nam là 110. Nam năm nay 3 tuổi. Hỏi 5 năm trước, tổng… | 97 | ☐ |
 | ari-word-problems-85 | khó |  | Ba hộp có 15, 23 và 31 cây bút. Cần chuyển ít nhất bao nhiêu cây bút để ba hộp có số bút … | 8 | ☐ |
-| ari-word-problems-86 | khó |  | Một mảnh vườn hình vuông mỗi cạnh dài 12 m. Người ta cắm cọc rào quanh vườn, cứ 3 m một c… | 16 | ☐ |
+| ari-word-problems-86 | khó |  | Một mảnh vườn hình chữ nhật dài 12 m, rộng 6 m. Người ta cắm cọc rào quanh vườn, cứ 3 m m… | 12 | ☐ |
 | ari-word-problems-87 | khó |  | Ba lớp có tất cả 96 học sinh. Lớp A nhiều hơn lớp B 4 bạn, lớp B nhiều hơn lớp C 4 bạn. H… | 36 | ☐ |
-| ari-word-problems-88 | khó |  | Một bình đầy nước nặng 9 kg. Khi bình còn một nửa nước thì nặng 5 kg. Hỏi bình không có n… | 1 kg | ☐ |
+| ari-word-problems-88 | khó |  | Mai, Lan và Hà có tất cả 60 cái kẹo. Mai cho Lan 5 cái, rồi Lan cho Hà 8 cái. Lúc này ba … | 25 | ☐ |
 | ari-word-problems-89 | khó |  | Xe buýt xuất phát không có ai. Ở bến 1 có 15 người lên xe. Ở mỗi bến sau đó có 3 người xu… | 23 | ☐ |
 | ari-word-problems-90 | khó |  | 4 năm nữa, tuổi của Lan sẽ gấp đôi tuổi của Lan cách đây 4 năm. Hỏi năm nay Lan bao nhiêu… | 12 | ☐ |
 
@@ -5793,7 +5793,7 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | ari-money-time-units-45 | dễ |  | Hà mua một quyển truyện giá 65 nghìn đồng và đưa tờ 100 nghìn đồng. Hà được trả lại bao n… | 35 nghìn đồng | ☐ |
 | ari-money-time-units-46 | dễ |  | 1 ngày có 24 giờ. Hỏi 2 ngày có bao nhiêu giờ? | 48 giờ | ☐ |
 | ari-money-time-units-47 | dễ |  | Mỗi bước chân của bố dài 60 cm. Bố bước 5 bước. Bố đi được bao nhiêu xăng-ti-mét? | 300 cm | ☐ |
-| ari-money-time-units-48 | dễ |  | Lan có 4 đồng xu, mỗi đồng xu 500 đồng. Lan có tất cả bao nhiêu tiền? | 2000 đồng | ☐ |
+| ari-money-time-units-48 | dễ |  | Lan có 4 tờ tiền, mỗi tờ 500 đồng. Lan có tất cả bao nhiêu tiền? | 2000 đồng | ☐ |
 | ari-money-time-units-49 | dễ |  | Bình nước có 3 lít nước. Bình có bao nhiêu mi-li-lít nước? | 3000 ml | ☐ |
 | ari-money-time-units-50 | dễ |  | Mẹ mua 5 hộp sữa như nhau hết 40 nghìn đồng. Mỗi hộp sữa giá bao nhiêu? | 8 nghìn đồng | ☐ |
 | ari-money-time-units-51 | dễ |  | Kim ngắn của đồng hồ nằm giữa số 4 và số 5, kim dài chỉ vào số 6. Đồng hồ chỉ mấy giờ? | 4:30 | ☐ |
@@ -5802,7 +5802,7 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | ari-money-time-units-54 | dễ |  | Nhà An cách trường 800 m. An đi từ nhà đến trường rồi lại đi về nhà. An đi tất cả bao nhi… | 1 km 600 m | ☐ |
 | ari-money-time-units-55 | dễ |  | Bữa tiệc bắt đầu lúc 6:00. Linh đến sớm 15 phút. Linh đến lúc mấy giờ? | 5:45 | ☐ |
 | ari-money-time-units-56 | dễ |  | Quyển truyện giá 9 nghìn đồng. Quả bóng rẻ hơn quyển truyện 4 nghìn đồng. Quả bóng giá ba… | 5 nghìn đồng | ☐ |
-| ari-money-time-units-57 | dễ |  | Con mèo nặng 4 kg. Con chó nặng gấp 3 lần con mèo. Con chó nặng bao nhiêu? | 12 kg | ☐ |
+| ari-money-time-units-57 | dễ |  | Con mèo nặng 4 kg 500 g, con chó con nặng 3 kg 800 g. Con mèo nặng hơn con chó con bao nh… | 700 g | ☐ |
 | ari-money-time-units-58 | dễ |  | Mỗi ngày Linh uống 4 cốc nước, mỗi cốc 200 ml. Mỗi ngày Linh uống bao nhiêu nước? | 800 ml | ☐ |
 | ari-money-time-units-59 | dễ |  | Hộp bút giá 25 nghìn đồng. Mai đưa 2 tờ 20 nghìn đồng. Mai được trả lại bao nhiêu tiền? | 15 nghìn đồng | ☐ |
 | ari-money-time-units-60 | dễ |  | Tàu hỏa khởi hành lúc 9:50 và đến nơi lúc 10:20. Tàu đi hết bao nhiêu phút? | 30 phút | ☐ |
@@ -5900,26 +5900,26 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | ari-balance-unknown-57 | dễ |  | Bập bênh ở vườn thú thăng bằng: một đầu có 2 chú khỉ 🐒, đầu kia có 1 chú gấu con 🐻. Mỗi… | 24 kg | ☐ |
 | ari-balance-unknown-58 | dễ |  | 40 = □ + □ + □ + □ / Hỏi □ = ? (các ô là cùng một số) | 10 | ☐ |
 | ari-balance-unknown-59 | dễ |  | Cân thăng bằng: đĩa trái có túi bột và quả cân 2 kg, đĩa phải có quả cân 7 kg. / Đặt thêm… | 1 kg | ☐ |
-| ari-balance-unknown-60 | dễ |  | Con mèo nặng 4 kg. Con chó nặng gấp 3 lần con mèo. Đặt con chó lên đĩa trái, con mèo lên … | 8 kg | ☐ |
+| ari-balance-unknown-60 | dễ |  | Con thỏ nặng 3 kg. Con dê con nặng gấp 4 lần con thỏ. Đặt con dê lên đĩa trái, con thỏ lê… | 9 kg | ☐ |
 | ari-balance-unknown-61 | vừa |  | Cân thăng bằng: đĩa trái có 5 cái cốc ☕ giống nhau, đĩa phải có 2 cái cốc như thế và 12 k… | 4 | ☐ |
 | ari-balance-unknown-62 | vừa |  | Trong hộp đồ chơi của Nam: / 1 xe tải 🚚 nặng bằng 4 ô tô 🚗. / 1 ô tô nặng bằng 2 xe đạp… | 2 | ☐ |
 | ari-balance-unknown-63 | vừa |  | Mỗi hình thay cho một số. Hình tam giác bằng 3 hình tròn gộp lại: / ▲ = ● + ● + ● / ▲ + ●… | 9 | ☐ |
 | ari-balance-unknown-64 | vừa |  | Bố nặng 60 kg ngồi một đầu bập bênh. An và Bình ngồi đầu kia thì bập bênh thăng bằng. An … | 32 kg | ☐ |
 | ari-balance-unknown-65 | vừa |  | Cân thăng bằng: đĩa trái có 1 bình nước 🏺 và 2 cái cốc, đĩa phải có 8 cái cốc. Các cốc n… | 12 | ☐ |
-| ari-balance-unknown-66 | vừa |  | ★ + ★ + 5 = 21 / Hỏi ★ = ? | 8 | ☐ |
+| ari-balance-unknown-66 | vừa |  | ★ + ★ + ★ + 5 = 41 − ★ / Hỏi ★ = ? | 9 | ☐ |
 | ari-balance-unknown-67 | vừa |  | □ − 6 = 18 − □ / Hỏi □ = ? (hai ô là cùng một số) | 12 | ☐ |
 | ari-balance-unknown-68 | vừa |  | Trong trò chơi đổi thẻ của Linh: / 1 thẻ đỏ 🟥 đổi được 2 thẻ xanh 🟦. / 1 thẻ xanh đổi đ… | 9 | ☐ |
 | ari-balance-unknown-69 | vừa |  | Một túi đựng 4 quả cam như nhau nặng 850 g. Riêng cái túi nặng 50 g. / Hỏi 1 quả cam nặng… | 200 g | ☐ |
 | ari-balance-unknown-70 | vừa |  | Bậc thang nhân đôi: mỗi hình bằng 2 lần hình đứng trước nó. / ▲ + ▲ = ● / ● + ● = ■ / Biế… | 5 | ☐ |
 | ari-balance-unknown-71 | vừa |  | Khoa đổ cát lên cân đĩa. Đĩa trái nặng hơn đĩa phải 10 g. / Khoa chuyển một ít cát từ đĩa… | 5 g | ☐ |
-| ari-balance-unknown-72 | vừa |  | ◆ + ◆ = ● + 4 / ● = 6 / Hỏi ◆ = ? | 5 | ☐ |
+| ari-balance-unknown-72 | vừa |  | Cân thăng bằng: đĩa trái có 2 🎁, đĩa phải có 1 ⚽ và quả cân 4 kg. / 3 ⚽ nặng tất cả 18 k… | 5 kg | ☐ |
 | ari-balance-unknown-73 | vừa |  | Trong vườn của bà, 4 quả đào 🍑 nặng bằng 6 quả chanh 🍋. Mai muốn cân thăng bằng 9 quả c… | 6 | ☐ |
 | ari-balance-unknown-74 | vừa |  | An đứng lên cân thấy 25 kg. An đeo cặp sách thì cân chỉ 28 kg. Bình đeo đúng cái cặp đó t… | 29 kg | ☐ |
 | ari-balance-unknown-75 | vừa |  | 🌸 + 🌸 = 🍀 / 🍀 + 🌸 = 15 / Hỏi 🍀 = ? | 10 | ☐ |
 | ari-balance-unknown-76 | vừa |  | Ở sạp hoa quả: / Quả dưa lưới 🍈 nặng 1 kg. / Quả dứa 🍍 nặng hơn quả dưa lưới 2 kg. / Qu… | 10 kg | ☐ |
-| ari-balance-unknown-77 | vừa |  | 36 : □ = □ / Hỏi □ = ? (hai ô là cùng một số) | 6 | ☐ |
-| ari-balance-unknown-78 | vừa |  | □ × □ + □ = 30 / Hỏi □ = ? (các ô là cùng một số) | 5 | ☐ |
-| ari-balance-unknown-79 | vừa |  | Bập bênh thăng bằng: một đầu là mẹ nặng 48 kg, đầu kia là Hà và em bé. Hà nặng gấp 3 lần … | 12 kg | ☐ |
+| ari-balance-unknown-77 | vừa |  | Đĩa trái: 3 🍐 và 1 🍎. Đĩa phải: 1 🍐 và 5 🍎. Cân thăng bằng. / 1 🍎 nặng bằng 2 khối. … | 4 | ☐ |
+| ari-balance-unknown-78 | vừa |  | 1 🎃 nặng bằng 2 🍈 và quả cân 1 kg. 1 🍈 nặng bằng 1 🍍 và quả cân 1 kg. 1 🍍 nặng 2 kg.… | 7 kg | ☐ |
+| ari-balance-unknown-79 | vừa |  | Bập bênh thăng bằng: một đầu là mẹ nặng 48 kg, đầu kia là Hà và em trai của Hà. Hà nặng g… | 12 kg | ☐ |
 | ari-balance-unknown-80 | vừa |  | Đĩa trái có 2 quả táo 🍎, đĩa phải có 3 quả cam 🍊. Đĩa trái chúi xuống. Các quả táo nặng… | 1 quả táo | ☐ |
 | ari-balance-unknown-81 | khó |  | Cái cân đĩa của Tuấn bị lệch: khi chưa đặt gì, đĩa trái đã nặng hơn đĩa phải 2 g. / Tuấn … | 28 g | ☐ |
 | ari-balance-unknown-82 | khó |  | 🚗 + 🚲 + 🛴 = 20 / 🚗 + 🚲 = 13 / 🚲 + 🛴 = 12 / Hỏi 🚲 = ? | 5 | ☐ |
@@ -5998,12 +5998,12 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | num-odd-even-58 | dễ |  | Cô giáo phát thẻ số: bạn nào cầm thẻ số chẵn thì đứng lên. Bạn nào vẫn ngồi? | Hà cầm thẻ 35 | ☐ |
 | num-odd-even-59 | dễ |  | Hùng nghĩ ra một số lẻ rồi cộng thêm 1. Kết quả là số gì? | Luôn là số chẵn | ☐ |
 | num-odd-even-60 | dễ |  | An đi bơi vào tất cả các ngày lẻ của tháng Tư (ngày 1, 3, 5, …). Tháng Tư có 30 ngày. An … | 15 | ☐ |
-| num-odd-even-61 | vừa |  | Một tòa nhà có 50 tầng, đánh số từ 1 đến 50. Thang máy A chỉ dừng ở các tầng số chẵn. Tha… | 25 | ☐ |
+| num-odd-even-61 | vừa |  | Một tòa nhà có 50 tầng, đánh số từ 1 đến 50. Thang máy A chỉ dừng ở các tầng số chẵn lớn … | 20 | ☐ |
 | num-odd-even-62 | vừa |  | Trên bảng số từ 1 đến 100, Linh dán một ngôi sao lên mỗi số lẻ có 2 chữ số. Linh dán bao … | 45 | ☐ |
 | num-odd-even-63 | vừa |  | Lấy số chẵn lớn nhất có 2 chữ số trừ đi số lẻ nhỏ nhất có 2 chữ số. Kết quả là bao nhiêu? | 87 | ☐ |
 | num-odd-even-64 | vừa |  | Mai nhân các số lẻ 1, 3, 5, 7, 9 với nhau. Chữ số hàng đơn vị của kết quả là chữ số nào? | 5 | ☐ |
 | num-odd-even-65 | vừa |  | Bình xếp hộp quà thành 10 hàng: hàng 1 có 2 hộp, hàng 2 có 4 hộp, hàng 3 có 6 hộp, … mỗi … | 110 | ☐ |
-| num-odd-even-66 | vừa |  | Trong các số từ 1 đến 25, số các số lẻ nhiều hơn số các số chẵn bao nhiêu? | 1 | ☐ |
+| num-odd-even-66 | vừa |  | Bàn cờ 5 × 5 được tô xen kẽ ô đen, ô trắng như bàn cờ vua. Rô-bốt đứng ở một ô góc màu đe… | Luôn là ô trắng | ☐ |
 | num-odd-even-67 | vừa |  | Có 3 thẻ số 2, 5, 7. Dùng 2 thẻ khác nhau để ghép thành số có 2 chữ số. Ghép được bao nhi… | 2 | ☐ |
 | num-odd-even-68 | vừa |  | Bảng phi tiêu có vòng ngoài 3 điểm và vòng trong 5 điểm. Lan ném 4 phi tiêu, phi tiêu nào… | 16 | ☐ |
 | num-odd-even-69 | vừa |  | Bình tính: 13 + 25 + 37 + 49 + 51 = 174. Mai nói ngay là Bình sai mà không cần tính lại. … | Tổng của 5 số lẻ phải là số lẻ, mà 174 … | ☐ |
@@ -6013,13 +6013,13 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | num-odd-even-73 | vừa |  | Cầu thang có 15 bậc. Minh bước mỗi bước 2 bậc; nếu chỉ còn 1 bậc thì bước 1 bậc. Minh cần… | 8 | ☐ |
 | num-odd-even-74 | vừa |  | Tuấn nghĩ một số bất kỳ, nhân số đó với 2 rồi cộng thêm 1. Kết quả luôn là: | Số lẻ | ☐ |
 | num-odd-even-75 | vừa |  | Có bao nhiêu số chẵn có 2 chữ số mà chữ số hàng chục là 3? | 5 | ☐ |
-| num-odd-even-76 | vừa |  | 11 bạn đứng thành một vòng tròn. Có thể xếp để bạn trai và bạn gái đứng xen kẽ (không có … | Không, vì 11 là số lẻ | ☐ |
+| num-odd-even-76 | khó |  | 11 bạn đứng thành một vòng tròn. Có thể xếp để bạn trai và bạn gái đứng xen kẽ (không có … | Không, vì 11 là số lẻ | ☐ |
 | num-odd-even-77 | vừa |  | Trong trò chơi, Nam có rất nhiều thẻ 2 điểm và đúng 1 thẻ 5 điểm. Nam phải dùng thẻ 5 điể… | 17 | ☐ |
 | num-odd-even-78 | vừa |  | Tôi là một số chẵn có 2 chữ số. Tổng hai chữ số của tôi bằng 3, và chữ số hàng chục lớn h… | 30 | ☐ |
 | num-odd-even-79 | vừa |  | An có 25 viên bi, Bình có 18 viên bi. An cho Bình một số viên bi. Có thể làm cho hai bạn … | Không, vì tổng 43 viên là số lẻ | ☐ |
 | num-odd-even-80 | vừa |  | Lan cộng các số chẵn từ 2 đến 20. Hà cộng các số lẻ từ 1 đến 19. Tổng của Lan lớn hơn tổn… | 10 | ☐ |
 | num-odd-even-81 | khó |  | Nam viết liền các số lẻ từ 1 đến 99: 1, 3, 5, …, 99. Nam phải viết tất cả bao nhiêu chữ s… | 95 | ☐ |
-| num-odd-even-82 | khó |  | Có bao nhiêu số có 2 chữ số mà cả chữ số hàng chục và chữ số hàng đơn vị đều là chữ số lẻ? | 25 | ☐ |
+| num-odd-even-82 | vừa |  | Có bao nhiêu số có 2 chữ số mà chữ số hàng chục là chữ số chẵn và chữ số hàng đơn vị là c… | 20 | ☐ |
 | num-odd-even-83 | khó |  | Một chú ếch đứng ở số 0 trên tia số. Mỗi lần ếch nhảy 1 bước sang phải hoặc 1 bước sang t… | 3 | ☐ |
 | num-odd-even-84 | khó |  | Một nhóm có 7 bạn. Có thể nào mỗi bạn bắt tay với đúng 3 bạn khác trong nhóm không? | Không thể, vì 7 × 3 = 21 là số lẻ | ☐ |
 | num-odd-even-85 | khó |  | Tìm hiệu của số lớn nhất và số nhỏ nhất có 3 chữ số khác nhau mà cả 3 chữ số đều chẵn. | 660 | ☐ |
@@ -6182,7 +6182,7 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | num-multiples-52 | dễ |  | Trên tia số, ếch xanh mỗi bước nhảy 3, ếch vàng mỗi bước nhảy 5, cùng xuất phát từ 0. Số … | 15 | ☐ |
 | num-multiples-53 | dễ |  | 20 bạn đứng thành một hàng. Bạn thứ 4, thứ 8, thứ 12, … được nhận bóng bay. Có bao nhiêu … | 5 | ☐ |
 | num-multiples-54 | dễ |  | Lan học đàn cứ 7 ngày một lần. Buổi học đầu tiên là ngày 3 của tháng. Ngày nào dưới đây L… | 24 | ☐ |
-| num-multiples-55 | dễ |  | Mỗi vé xem xiếc giá 5 xu. Bình trả vừa đúng 45 xu. Bình mua bao nhiêu vé? | 9 | ☐ |
+| num-multiples-55 | dễ |  | Mỗi vé xem xiếc giá 5 nghìn đồng. Bình trả vừa đúng 45 nghìn đồng. Bình mua bao nhiêu vé? | 9 | ☐ |
 | num-multiples-56 | dễ |  | Mỗi con nhện có 8 chân. Linh đếm chân của 5 con nhện theo cách đếm thêm 8: 8, 16, 24, … S… | 40 | ☐ |
 | num-multiples-57 | dễ |  | Một hộp đựng 7 cái bánh. Cửa hàng cần hơn 50 cái bánh và chỉ mua cả hộp. Cửa hàng nhận đư… | 56 | ☐ |
 | num-multiples-58 | dễ |  | Dãy nào chỉ gồm các số trong bảng nhân 3? | 3, 9, 12 | ☐ |
@@ -6295,12 +6295,12 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | num-digit-count-70 | vừa |  | Số nhỏ nhất có 3 chữ số là 100, số lớn nhất là 999. Từ 100 đến 999 có bao nhiêu số? | 900 | ☐ |
 | num-digit-count-71 | vừa |  | Khoa muốn chọn mật mã là một số có 2 chữ số, hai chữ số phải khác nhau. Khoa có bao nhiêu… | 81 | ☐ |
 | num-digit-count-72 | vừa |  | Nam viết mọi số có 3 chữ số, bắt đầu từ 100, và dừng lại ngay trước số 250. Nam viết bao … | 150 | ☐ |
-| num-digit-count-73 | vừa |  | Có bao nhiêu số có 2 chữ số mà cả hai chữ số đều là số lẻ? | 25 | ☐ |
+| num-digit-count-73 | vừa |  | Mã phòng ở khu vui chơi là một số có 2 chữ số. Chữ số đầu lớn hơn 6, chữ số cuối nhỏ hơn … | 9 | ☐ |
 | num-digit-count-74 | vừa |  | An đọc truyện từ trang 25 đến trang 40. Trong các trang đó, có bao nhiêu trang mang số lẻ? | 8 | ☐ |
 | num-digit-count-75 | vừa |  | Một tòa nhà gắn số cho các hộp thư từ 100 đến 150. Mỗi chữ số là một miếng dán. Cần bao n… | 153 | ☐ |
 | num-digit-count-76 | vừa |  | Từ 1 đến 100, có bao nhiêu số có tổng các chữ số bằng 9? | 10 | ☐ |
 | num-digit-count-77 | vừa |  | Tuấn viết các số tròn chục từ 10 đến 100: 10, 20, …, 100. Tuấn viết bao nhiêu chữ số? | 21 | ☐ |
-| num-digit-count-78 | vừa |  | Một số có 3 chữ số có dạng 1□5, ô trống là một chữ số bất kì. Có bao nhiêu số như vậy? | 10 | ☐ |
+| num-digit-count-78 | vừa |  | Một số có 3 chữ số có dạng □4□ (hai ô trống có thể là hai chữ số khác nhau). Có bao nhiêu… | 90 | ☐ |
 | num-digit-count-79 | vừa |  | Nam dán số cho các tủ, bắt đầu từ tủ số 1, và dùng hết 21 chữ số. Nam đã dán số cho bao n… | 15 | ☐ |
 | num-digit-count-80 | vừa |  | Biển số đẹp là số có 3 chữ số với ba chữ số giống nhau, như 777. Có bao nhiêu biển số đẹp… | 9 | ☐ |
 | num-digit-count-81 | khó |  | Nhà in in số trang cho một cuốn từ điển nhỏ, bắt đầu từ trang 1. Họ in tổng cộng 222 chữ … | 110 | ☐ |
@@ -6360,17 +6360,17 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | num-remainder-cycles-40 | khó |  | Mai tưới cây cứ 3 ngày một lần, Lan cho cá ăn cứ 4 ngày một lần. Hôm nay là thứ Hai, Mai … | thứ Bảy | ☐ |
 | num-remainder-cycles-41 | dễ |  | Trong phép chia 45 : 8, thương và số dư là bao nhiêu? | thương 5, dư 5 | ☐ |
 | num-remainder-cycles-42 | dễ |  | Bình có 17 chiếc tất. Mỗi đôi gồm 2 chiếc. Bình ghép được nhiều nhất bao nhiêu đôi tất? | 8 | ☐ |
-| num-remainder-cycles-43 | dễ |  | Kim giờ của đồng hồ đang chỉ số 2. Cách đây 5 giờ, kim giờ chỉ số mấy? | 9 | ☐ |
+| num-remainder-cycles-43 | dễ |  | Kim giờ của đồng hồ đang chỉ số 3. Cách đây 7 giờ, kim giờ chỉ số mấy? | 8 | ☐ |
 | num-remainder-cycles-44 | dễ |  | Có 50 quả trứng xếp vào các khay, mỗi khay 6 quả. Xếp được bao nhiêu khay đầy? | 8 | ☐ |
 | num-remainder-cycles-45 | dễ |  | Tháng này, thứ Ba đầu tiên là ngày 5. Thứ Ba tiếp theo là ngày mấy? | 12 | ☐ |
-| num-remainder-cycles-46 | dễ |  | Hôm nay là thứ Năm. Đúng 14 ngày nữa là thứ mấy? | thứ Năm | ☐ |
+| num-remainder-cycles-46 | dễ |  | Linh tập một điệu nhảy gồm 4 động tác lặp lại: vỗ tay, nhảy lên, xoay vòng, cúi chào, vỗ … | Nhảy lên | ☐ |
 | num-remainder-cycles-47 | dễ |  | Có 40 ngày. Đổi ra được bao nhiêu tuần trọn vẹn và còn mấy ngày? | 5 tuần 5 ngày | ☐ |
 | num-remainder-cycles-48 | dễ |  | Một sợi dây dài 50 cm được cắt thành các đoạn dài 8 cm. Phần dây còn thừa dài bao nhiêu? | 2 cm | ☐ |
 | num-remainder-cycles-49 | dễ |  | Mẹ chia kẹo cho 4 bạn, mỗi bạn được 5 viên và còn thừa 3 viên. Lúc đầu mẹ có bao nhiêu vi… | 23 | ☐ |
 | num-remainder-cycles-50 | dễ |  | Chia 23 cho một số thì được thương là 4 và số dư là 3. Số chia là bao nhiêu? | 5 | ☐ |
 | num-remainder-cycles-51 | dễ |  | Bé vẽ lặp lại 4 hình: 🌞 🌙 ⭐ ☁️ 🌞 🌙 ⭐ ☁️ … Hình thứ 12 là hình nào? | ☁️ | ☐ |
 | num-remainder-cycles-52 | dễ |  | Mỗi trang album dán được 6 tấm ảnh. Hà có 32 tấm ảnh. Hà cần ít nhất bao nhiêu trang để d… | 6 | ☐ |
-| num-remainder-cycles-53 | dễ |  | Hôm qua là thứ Bảy. Ngày mai là thứ mấy? | thứ Hai | ☐ |
+| num-remainder-cycles-53 | dễ |  | Hôm qua là thứ Sáu. Ngày kia (sau ngày mai) là thứ mấy? | thứ Hai | ☐ |
 | num-remainder-cycles-54 | dễ |  | Đồng hồ điện tử đang chỉ 22:00. Sau 4 giờ nữa, đồng hồ chỉ mấy giờ? | 2:00 | ☐ |
 | num-remainder-cycles-55 | dễ |  | Cô chia đều 36 quả cam vào 4 rổ. Còn thừa mấy quả cam? | 0 | ☐ |
 | num-remainder-cycles-56 | dễ |  | Vòng đu quay có 10 cabin đánh số 1 đến 10, lần lượt xuống chỗ thấp nhất: …, 9, 10, 1, 2, … | 2 | ☐ |
@@ -6383,7 +6383,7 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | num-remainder-cycles-63 | vừa |  | Từ 1 đến 30 có bao nhiêu số chia cho 4 dư 1? | 8 | ☐ |
 | num-remainder-cycles-64 | vừa |  | Tổng 13 + 14 + 15 chia cho 4 dư mấy? | 2 | ☐ |
 | num-remainder-cycles-65 | vừa |  | Bình đi bơi cứ 5 ngày một lần. Hôm nay là thứ Hai và Bình vừa đi bơi. Lần đi bơi thứ 3 sa… | thứ Ba | ☐ |
-| num-remainder-cycles-66 | vừa |  | Năm nay tháng Hai có 28 ngày. Ngày 1 tháng Hai là thứ Ba. Ngày 1 tháng Ba là thứ mấy? | thứ Ba | ☐ |
+| num-remainder-cycles-66 | vừa |  | Minh viết một dãy số: số đầu là 4, mỗi số sau bằng số trước nhân 4: 4, 16, 64, 256, … Số … | 4 | ☐ |
 | num-remainder-cycles-67 | vừa |  | Ngày 10 tháng Tư là thứ Năm. Ngày 25 tháng Tư là thứ mấy? | thứ Sáu | ☐ |
 | num-remainder-cycles-68 | vừa |  | Hôm nay là thứ Hai. 10 ngày trước là thứ mấy? | thứ Sáu | ☐ |
 | num-remainder-cycles-69 | vừa |  | Loa phát lặp lại liên tục một bài hát dài 3 phút, lần đầu bắt đầu lúc 8:00. Đến lúc 8:20,… | 7 | ☐ |
@@ -6398,14 +6398,14 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | num-remainder-cycles-78 | vừa |  | Phép chia nào dưới đây có số dư lớn nhất? | 29 : 5 | ☐ |
 | num-remainder-cycles-79 | vừa |  | Ngày 3 của một tháng là thứ Hai. Ngày nào dưới đây trong tháng đó cũng là thứ Hai? | 24 | ☐ |
 | num-remainder-cycles-80 | vừa |  | Minh viết lần lượt 4, 1, 4, 1, 4, 1, … cho đến khi viết đủ 17 số. Cộng tất cả các số Minh… | 44 | ☐ |
-| num-remainder-cycles-81 | khó |  | Tìm số nhỏ nhất mà chia cho 3 dư 2, chia cho 4 dư 3 và chia cho 5 dư 4. | 59 | ☐ |
+| num-remainder-cycles-81 | khó |  | Tìm số nhỏ nhất có 2 chữ số mà chia cho 3, chia cho 4 hay chia cho 6 đều dư 2. | 14 | ☐ |
 | num-remainder-cycles-82 | khó |  | Có 5 hòn đá xếp thành vòng tròn, đánh số 1, 2, 3, 4, 5. Ếch đang ở hòn số 1. Mỗi lần nhảy… | 5 | ☐ |
 | num-remainder-cycles-83 | khó |  | Một tháng có 31 ngày, ngày 1 là thứ Sáu. Thứ nào dưới đây có đúng 5 ngày trong tháng đó? | thứ Bảy | ☐ |
 | num-remainder-cycles-84 | khó |  | Một số chia cho 6 dư 4. Hỏi số đó chia cho 3 thì dư mấy? | 1 | ☐ |
 | num-remainder-cycles-85 | khó |  | Bình viết chữ HELLO nhiều lần liền nhau: HELLOHELLOHELLO… Đếm trong 23 chữ cái đầu tiên, … | 9 | ☐ |
 | num-remainder-cycles-86 | khó |  | Kỳ nghỉ của Mai kéo dài 50 ngày liên tiếp, ngày đầu tiên là Chủ nhật. Kỳ nghỉ có bao nhiê… | 8 | ☐ |
 | num-remainder-cycles-87 | khó |  | Bốn bạn An, Bình, Mai, Lan trực nhật lần lượt theo thứ tự đó, mỗi ngày đi học một bạn. Lớ… | Lan | ☐ |
-| num-remainder-cycles-88 | khó |  | Ngày 25 tháng Mười Hai là thứ Năm. Ngày 3 tháng Một năm sau là thứ mấy? | thứ Bảy | ☐ |
+| num-remainder-cycles-88 | khó |  | Đèn ở một ngã tư lặp lại: xanh 4 phút, vàng 1 phút, đỏ 3 phút, rồi lại xanh. Đèn chuyển s… | 7 | ☐ |
 | num-remainder-cycles-89 | khó |  | Một số chia cho 7 dư 5. Gấp số đó lên 2 lần rồi chia cho 7 thì dư mấy? | 3 | ☐ |
 | num-remainder-cycles-90 | khó |  | Bây giờ là 9 giờ sáng thứ Hai. 50 giờ nữa là mấy giờ, thứ mấy? | 11 giờ sáng thứ Tư | ☐ |
 
@@ -6494,10 +6494,10 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | geo-count-shapes-77 | vừa |  | Một hình vuông lớn được chia thành 4 ô vuông bằng nhau (2 hàng, 2 cột). Riêng ô ở góc trê… | 9 | ☐ |
 | geo-count-shapes-78 | vừa |  | Dãy tủ đựng đồ ở lớp Minh có 5 ngăn hình chữ nhật xếp liền nhau thành 1 hàng ngang. Có ba… | 9 | ☐ |
 | geo-count-shapes-79 | vừa |  | An xếp một hình vuông lớn chia thành 4 ô vuông nhỏ (2 hàng, 2 cột), dùng 12 que diêm. An … | 3 | ☐ |
-| geo-count-shapes-80 | vừa |  | Tuấn vẽ ngôi nhà: tường hình vuông, mái tam giác rộng bằng tường đặt ngay trên. Tuấn kẻ 1… | 5 | ☐ |
+| geo-count-shapes-80 | khó |  | Tuấn vẽ ngôi nhà: tường hình vuông, mái tam giác rộng bằng tường đặt ngay trên. Tuấn kẻ 1… | 5 | ☐ |
 | geo-count-shapes-81 | khó |  | Một tam giác lớn được chia thành 9 tam giác nhỏ bằng nhau bởi các đường song song với 3 c… | 13 | ☐ |
 | geo-count-shapes-82 | khó |  | Khoa vẽ một hình vuông và 2 đường chéo của nó, rồi kẻ thêm 1 đường nằm ngang qua tâm, nối… | 12 | ☐ |
-| geo-count-shapes-83 | khó |  | Khăn trải bàn của Mai có 3 hàng, mỗi hàng 4 ô vuông bằng nhau. Đếm hình vuông mọi cỡ, có … | 20 | ☐ |
+| geo-count-shapes-83 | vừa |  | Khăn trải bàn của Mai có 3 hàng, mỗi hàng 4 ô vuông bằng nhau. Đếm hình vuông mọi cỡ, có … | 20 | ☐ |
 | geo-count-shapes-84 | khó |  | Hà tô các ô trên giấy kẻ ô thành bậc thang 3 hàng: hàng trên 1 ô, hàng giữa 2 ô, hàng dướ… | 15 | ☐ |
 | geo-count-shapes-85 | khó |  | Tam giác ABC có A ở trên cùng. Bình kẻ 1 đoạn từ A xuống điểm D trên cạnh BC, và 1 đoạn t… | 8 | ☐ |
 | geo-count-shapes-86 | khó | ma-count-squares | Nhìn lưới ô vuông trong hình. Có tất cả bao nhiêu hình chữ nhật (tính cả hình vuông)? | 36 | ☐ |
@@ -6565,25 +6565,25 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | geo-perimeter-53 | dễ |  | Hình thoi có 4 cạnh bằng nhau. Một chiếc diều hình thoi có mỗi cạnh dài 6 dm. Chu vi chiế… | 24 dm | ☐ |
 | geo-perimeter-54 | vừa |  | Một chú ốc sên bò quanh mép mặt bàn hình vuông cạnh 6 dm. Mỗi phút ốc bò được 2 dm. Ốc bò… | 12 phút | ☐ |
 | geo-perimeter-55 | dễ | ma-grid-area | Hình B màu xanh dương trên lưới là một hình chữ nhật. Mai tô viền dọc theo mép ngoài của … | 10 cạnh ô | ☐ |
-| geo-perimeter-56 | vừa |  | Một hình tứ giác có chu vi 20 cm. Ba cạnh của nó dài 4 cm, 5 cm và 6 cm. Cạnh thứ tư dài … | 5 cm | ☐ |
+| geo-perimeter-56 | vừa |  | Một hình tứ giác (hình có 4 cạnh) có chu vi 20 cm. Ba cạnh của nó dài 4 cm, 5 cm và 6 cm.… | 5 cm | ☐ |
 | geo-perimeter-57 | khó |  | Quanh một hồ hình tam giác có 3 cạnh bằng nhau, mỗi cạnh 15 m, người ta trồng cây cách đề… | 9 cây | ☐ |
 | geo-perimeter-58 | dễ |  | Tờ giấy hình chữ nhật dài 12 cm, rộng 5 cm. Bọ rùa bò dọc mép giấy từ một góc đến góc đối… | 17 cm | ☐ |
 | geo-perimeter-59 | vừa |  | Bác Nam rào quanh vườn hình vuông cạnh 8 m bằng các tấm rào dài 2 m, đặt nối tiếp nhau kí… | 16 tấm | ☐ |
 | geo-perimeter-60 | dễ |  | Nắp hộp bánh hình vuông cạnh 10 cm. Mẹ dán 1 vòng ruy băng quanh mép nắp, rồi dùng thêm 2… | 60 cm | ☐ |
 | geo-perimeter-61 | vừa |  | Hình vuông thứ nhất có cạnh 3 cm. Hình vuông thứ hai có cạnh 6 cm. Chu vi hình thứ hai gấ… | 2 lần | ☐ |
-| geo-perimeter-62 | khó |  | Một hình chữ nhật có chu vi 24 cm. Chiều dài hơn chiều rộng 4 cm. Chiều dài là bao nhiêu? | 8 cm | ☐ |
+| geo-perimeter-62 | khó |  | Một hình chữ nhật có chu vi 32 cm. Chiều dài hơn chiều rộng 4 cm. Chiều dài là bao nhiêu? | 10 cm | ☐ |
 | geo-perimeter-63 | dễ |  | Một hình vuông có cạnh 5 cm. Một hình chữ nhật dài 6 cm, rộng 3 cm. Hình nào có chu vi lớ… | Hình vuông | ☐ |
 | geo-perimeter-64 | vừa |  | Một hình vuông cạnh 4 cm và một hình chữ nhật dài 5 cm có chu vi bằng nhau. Chiều rộng hì… | 3 cm | ☐ |
 | geo-perimeter-65 | dễ |  | Trên giấy kẻ ô vuông, Hà tô một hình vuông gồm 3 hàng, mỗi hàng 3 ô. Chu vi hình đã tô bằ… | 12 cạnh ô | ☐ |
-| geo-perimeter-66 | vừa |  | Hà dắt chó đi đúng 2 vòng quanh bãi cỏ hình tam giác có 3 cạnh dài 60 m, 80 m và 100 m. H… | 480 m | ☐ |
+| geo-perimeter-66 | vừa |  | Hà vẽ một hình vuông cạnh 8 cm, rồi kẻ 1 đường dọc và 1 đường ngang đi qua chính giữa, ch… | 48 cm | ☐ |
 | geo-perimeter-67 | khó |  | Một tờ giấy hình vuông được cắt thành 3 dải hình chữ nhật bằng nhau, các đường cắt song s… | 24 cm | ☐ |
 | geo-perimeter-68 | dễ |  | Bìa quyển sách hình chữ nhật dài 20 cm, rộng 15 cm. Nam dán băng màu quanh mép bìa. Nam c… | 70 cm | ☐ |
 | geo-perimeter-69 | vừa |  | Một hình chữ nhật có chiều rộng 4 cm, chiều dài gấp 3 lần chiều rộng. Chu vi hình chữ nhậ… | 32 cm | ☐ |
 | geo-perimeter-70 | dễ |  | Con đường bao quanh một hồ hình vuông dài đúng 400 m, bằng chu vi hồ. Mỗi cạnh hồ dài bao… | 100 m | ☐ |
 | geo-perimeter-71 | vừa |  | Hai tấm bìa hình chữ nhật giống nhau, mỗi tấm dài 6 cm, rộng 2 cm. Ghép chúng sát nhau th… | 20 cm | ☐ |
-| geo-perimeter-72 | khó |  | Nam xếp các hình vuông cạnh 1 cm thành một hàng ngang, cạnh kề cạnh. Hình nhận được có ch… | 14 hình | ☐ |
+| geo-perimeter-72 | vừa |  | Nam xếp các hình vuông cạnh 1 cm thành một hàng ngang, cạnh kề cạnh. Hình nhận được có ch… | 14 hình | ☐ |
 | geo-perimeter-73 | dễ |  | Cô giáo căng dây kim tuyến quanh mép tấm bảng hình chữ nhật dài 2 m, rộng 1 m. Cô cần bao… | 6 m | ☐ |
-| geo-perimeter-74 | vừa |  | Bình uốn một sợi dây thép thành hình vuông cạnh 6 cm. Bình gỡ ra rồi uốn lại đúng sợi dây… | 4 cm | ☐ |
+| geo-perimeter-74 | khó |  | Bình dùng vừa hết 42 cm dây thép để làm hình gồm 2 hình vuông bằng nhau nằm cạnh nhau, ch… | 36 cm | ☐ |
 | geo-perimeter-75 | dễ |  | Ghép 3 ô vuông cạnh 1 cm thành hình chữ L: 2 ô nằm cạnh nhau ở hàng dưới, 1 ô đặt lên trê… | 8 cm | ☐ |
 | geo-perimeter-76 | vừa |  | Chị Linh có đoạn ruy băng dài 32 cm, cắt thành 2 đoạn bằng nhau. Mỗi đoạn được dán thành … | 4 cm | ☐ |
 | geo-perimeter-77 | khó |  | Một hình chữ nhật có chu vi 20 cm. Chiều dài và chiều rộng đều là số xăng-ti-mét tròn, ch… | 4 hình | ☐ |
@@ -6662,17 +6662,17 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | geo-area-grid-55 | dễ |  | An có 2 tấm bìa hình chữ nhật giống nhau, mỗi tấm 3 ô × 5 ô. An đặt chúng sát nhau, không… | 30 ô vuông | ☐ |
 | geo-area-grid-56 | vừa |  | Mặt hộp bánh hình vuông có diện tích 64 cm². Chu vi mặt hộp là bao nhiêu? | 32 cm | ☐ |
 | geo-area-grid-57 | dễ |  | Chiếc bánh hình vuông được cắt thành 3 hàng, mỗi hàng 3 miếng vuông bằng nhau. Mai ăn 4 m… | 5 miếng | ☐ |
-| geo-area-grid-58 | vừa |  | Hình chữ nhật có chiều dài gấp 2 lần chiều rộng và diện tích 18 cm² (các cạnh là số cm ng… | 6 cm | ☐ |
+| geo-area-grid-58 | khó |  | Hình chữ nhật có chiều dài gấp 2 lần chiều rộng và diện tích 18 cm² (các cạnh là số cm ng… | 6 cm | ☐ |
 | geo-area-grid-59 | dễ |  | Tấm đế Lego của Tuấn hình vuông, có 10 hàng, mỗi hàng 10 núm. Tấm đế có bao nhiêu núm? | 100 núm | ☐ |
 | geo-area-grid-60 | khó |  | Một hình chữ nhật lớn được chia bởi 1 đường kẻ dọc và 1 đường kẻ ngang thành 4 hình chữ n… | 8 cm² | ☐ |
 | geo-area-grid-61 | dễ |  | Bức tranh ghép gồm 4 hàng, mỗi hàng 5 viên đá vuông. Có 7 viên màu đỏ, còn lại màu xanh. … | 13 viên | ☐ |
 | geo-area-grid-62 | vừa |  | Sân chơi vẽ trên giấy kẻ ô là hình chữ nhật 8 ô × 7 ô. Một vạch rộng 1 ô chạy hết chiều d… | 48 ô vuông | ☐ |
 | geo-area-grid-63 | dễ |  | Hình của Nam trên giấy kẻ ô có diện tích 10 ô vuông. Nam tô thêm một hình vuông 2 ô × 2 ô… | 14 ô vuông | ☐ |
 | geo-area-grid-64 | vừa |  | Trên tờ giấy kẻ ô to, mỗi ô là hình vuông cạnh 2 cm. Một hình chữ thập (dấu +) phủ đúng 5… | 20 cm² | ☐ |
-| geo-area-grid-65 | dễ |  | Luống rau có 3 hàng, mỗi hàng 6 cây. Hàng đầu tiên trồng cà rốt, các hàng còn lại trồng c… | 12 cây | ☐ |
+| geo-area-grid-65 | dễ |  | Mai vẽ bảng 3 ô × 3 ô, mỗi ô có diện tích 1 cm², rồi tô đen xen kẽ như bàn cờ sao cho 4 ô… | 5 cm² | ☐ |
 | geo-area-grid-66 | vừa |  | Các mảnh giấy màu hình vuông có cạnh 3 cm. Cần bao nhiêu mảnh để dán kín bìa vở 12 cm × 6… | 8 mảnh | ☐ |
 | geo-area-grid-67 | dễ |  | Hình vuông 4 ô × 4 ô được cắt theo các đường kẻ dọc thành 4 dải bằng nhau. Mỗi dải có diệ… | 4 ô vuông | ☐ |
-| geo-area-grid-68 | khó |  | Một hình vuông được cắt thành 2 hình chữ nhật bằng nhau. Mỗi hình chữ nhật có chu vi 18 c… | 36 cm² | ☐ |
+| geo-area-grid-68 | khó |  | Một hình vuông được cắt thành 2 hình chữ nhật bằng nhau. Mỗi hình chữ nhật có chu vi 24 c… | 64 cm² | ☐ |
 | geo-area-grid-69 | dễ |  | Trên giấy kẻ ô, Linh tô một hình vuông 4 ô × 4 ô, rồi tô thêm 1 hàng 4 ô sát cạnh trên. L… | 20 ô vuông | ☐ |
 | geo-area-grid-70 | vừa |  | Lan xếp 20 ô vuông cạnh 1 cm thành một hình chữ nhật có 4 hàng. Chu vi hình chữ nhật là b… | 18 cm | ☐ |
 | geo-area-grid-71 | dễ |  | Bảng có 7 ô × 7 ô. Minh tô màu toàn bộ hàng trên cùng và toàn bộ hàng dưới cùng. Minh tô … | 14 ô vuông | ☐ |
@@ -6683,15 +6683,15 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | geo-area-grid-76 | vừa |  | Từ tờ giấy kẻ ô 6 ô × 6 ô, Hà cắt các tấm thẻ hình chữ nhật 2 ô × 3 ô theo đường kẻ. Hà c… | 6 thẻ | ☐ |
 | geo-area-grid-77 | dễ |  | Tấm bìa hình chữ nhật dài 7 cm, rộng 3 cm được cắt thành các hình vuông nhỏ cạnh 1 cm. Đư… | 21 hình vuông | ☐ |
 | geo-area-grid-78 | vừa |  | Bảng có 5 ô × 5 ô. Mai tô màu tất cả các ô nằm trên 2 đường chéo của bảng. Mai tô bao nhi… | 9 ô vuông | ☐ |
-| geo-area-grid-79 | khó |  | Tờ nhãn dán có 6 hàng, mỗi hàng 6 nhãn. Lan bóc hết 2 hàng trên cùng, rồi bóc tiếp tất cả… | 20 nhãn | ☐ |
+| geo-area-grid-79 | vừa |  | Tờ nhãn dán có 6 hàng, mỗi hàng 6 nhãn. Lan bóc hết 2 hàng trên cùng, rồi bóc tiếp tất cả… | 20 nhãn | ☐ |
 | geo-area-grid-80 | dễ |  | Hình của An có diện tích 6 cm². An cắt hình thành 3 mảnh rồi ghép lại thành một hình mới,… | 6 cm² | ☐ |
-| geo-area-grid-81 | vừa |  | Tấm chăn búp bê gồm 4 hàng, mỗi hàng 4 miếng vải vuông, mỗi miếng có cạnh 3 cm. Diện tích… | 144 cm² | ☐ |
+| geo-area-grid-81 | khó |  | Tấm chăn búp bê gồm 4 hàng, mỗi hàng 4 miếng vải vuông, mỗi miếng có cạnh 3 cm. Diện tích… | 144 cm² | ☐ |
 | geo-area-grid-82 | khó |  | Nam có tấm bìa kẻ ô vuông 5 × 5. Nam muốn cắt ra càng nhiều càng tốt các mảnh vuông 2 × 2… | 4 mảnh | ☐ |
 | geo-area-grid-83 | vừa |  | Hình chữ nhật nào dưới đây có diện tích bằng hình chữ nhật 6 cm × 4 cm? | 3 cm × 8 cm | ☐ |
-| geo-area-grid-84 | khó |  | Hình chữ nhật dài 3 cm, rộng 2 cm. Nếu tăng cả chiều dài và chiều rộng lên gấp 2 lần thì … | 4 lần | ☐ |
+| geo-area-grid-84 | vừa |  | Hình chữ nhật dài 3 cm, rộng 2 cm. Nếu tăng cả chiều dài và chiều rộng lên gấp 2 lần thì … | 4 lần | ☐ |
 | geo-area-grid-85 | vừa |  | Bình có tấm bìa hình chữ nhật 8 cm × 2 cm. Lan có tấm bìa hình vuông có cùng diện tích. C… | 4 cm | ☐ |
 | geo-area-grid-86 | khó |  | Các hình chữ nhật có diện tích 12 cm² và cạnh là số cm nguyên. Chu vi nhỏ nhất mà một hìn… | 14 cm | ☐ |
-| geo-area-grid-87 | vừa |  | Hình vuông cạnh 4 cm và hình vuông cạnh 2 cm được đặt sát nhau (không chồng lên nhau). Hì… | 20 cm² | ☐ |
+| geo-area-grid-87 | vừa |  | Hình vuông cạnh 5 cm và hình vuông cạnh 3 cm được đặt sát nhau (không chồng lên nhau). Hì… | 34 cm² | ☐ |
 | geo-area-grid-88 | khó |  | Bảng có 4 ô × 4 ô. Có thể đặt nhiều nhất bao nhiêu thanh 1 ô × 3 ô lên bảng, nằm theo đườ… | 5 thanh | ☐ |
 | geo-area-grid-89 | vừa |  | Trên giấy kẻ ô, Nam vẽ một tam giác có góc vuông, hai cạnh góc vuông nằm trên đường kẻ: m… | 4 ô vuông | ☐ |
 | geo-area-grid-90 | vừa |  | An cắt tấm bìa 8 cm × 3 cm thành 2 mảnh: một hình vuông cạnh 3 cm và một hình chữ nhật. M… | 15 cm² | ☐ |
@@ -6740,13 +6740,13 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | geo-cubes-nets-38 | khó |  | Khoa đã ghép xong khối lập phương 3 × 3 × 3 từ các khối nhỏ. Khoa muốn ghép thêm để được … | 37 | ☐ |
 | geo-cubes-nets-39 | khó | ma-cube-net | Gấp hình khai triển thành hình lập phương rồi đặt lên bàn với mặt 3 chạm bàn. Tổng các số… | 12 | ☐ |
 | geo-cubes-nets-40 | khó |  | Một khối lập phương 2 × 2 × 2 ghép từ 8 khối nhỏ có 24 mặt ô vuông nhỏ ở mặt ngoài. Hà rú… | 24 | ☐ |
-| geo-cubes-nets-41 | dễ |  | Hộp sữa của An có dạng hình hộp chữ nhật. Hộp sữa có bao nhiêu đỉnh (góc)? | 8 | ☐ |
+| geo-cubes-nets-41 | dễ |  | Mẹ cắt chiếc bánh hình lập phương làm đôi bằng 1 nhát dao thẳng đứng qua chính giữa. Mỗi … | 6 | ☐ |
 | geo-cubes-nets-42 | dễ |  | Mỗi mặt của một hình lập phương là hình gì? | Hình vuông | ☐ |
 | geo-cubes-nets-43 | dễ |  | Ở một đỉnh (góc) của hình lập phương có bao nhiêu mặt gặp nhau? | 3 | ☐ |
 | geo-cubes-nets-44 | dễ |  | Lều trại của Nam có dạng kim tự tháp: đáy là hình vuông trên mặt đất, mỗi cạnh đáy có một… | 5 | ☐ |
 | geo-cubes-nets-45 | dễ |  | Trên con xúc xắc, hai mặt đối diện luôn cộng lại bằng 7. Cặp số nào KHÔNG BAO GIỜ nằm ở h… | 2 và 5 | ☐ |
-| geo-cubes-nets-46 | dễ |  | Mai xếp các khối lập phương thành một tấm phẳng (chỉ 1 tầng) gồm 2 hàng, mỗi hàng 4 khối.… | 8 | ☐ |
-| geo-cubes-nets-47 | dễ |  | Lan có 12 khối lập phương. Lan xây các tháp, mỗi tháp cao đúng 3 khối. Lan xây được bao n… | 4 | ☐ |
+| geo-cubes-nets-46 | dễ |  | Mai đặt một hộp hình lập phương nằm trên bàn. Có bao nhiêu cạnh của hộp chạm mặt bàn? | 4 | ☐ |
+| geo-cubes-nets-47 | dễ |  | Lan sơn mặt trên và mặt đáy của một hộp hình lập phương màu đỏ, các mặt còn lại màu xanh.… | 4 | ☐ |
 | geo-cubes-nets-48 | dễ |  | Khoa cắt một tấm bìa rồi gấp thành chiếc hộp hình lập phương KHÔNG có nắp. Tấm bìa gồm ba… | 5 | ☐ |
 | geo-cubes-nets-49 | dễ |  | Đồ vật nào dưới đây có dạng hình trụ? | Khúc gỗ tròn | ☐ |
 | geo-cubes-nets-50 | dễ |  | Hình khối nào dưới đây có đúng 1 đỉnh nhọn? | Hình nón | ☐ |
@@ -6765,7 +6765,7 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | geo-cubes-nets-63 | vừa |  | Bình dán 3 khối lập phương thành hình chữ L, còn Mai dán 3 khối lập phương thành một hàng… | Bằng nhau, mỗi hình 14 mặt | ☐ |
 | geo-cubes-nets-64 | vừa |  | Linh xếp 4 khối lập phương thành một hàng thẳng, dán lại rồi sơn kín mặt ngoài (kể cả mặt… | 2 | ☐ |
 | geo-cubes-nets-65 | vừa |  | Một con xúc xắc (mặt đối diện cộng lại bằng 7) nằm trên bàn. Tuấn thấy mặt trên 3 chấm, m… | 15 | ☐ |
-| geo-cubes-nets-66 | vừa |  | Mai đặt một con xúc xắc (mặt đối diện cộng lại bằng 7) lên bàn, mặt trên có 6 chấm. Tổng … | 14 | ☐ |
+| geo-cubes-nets-66 | vừa |  | Hà có 30 khối lập phương nhỏ. Hà ghép một khối lập phương đặc to nhất có thể (không để tr… | 3 | ☐ |
 | geo-cubes-nets-67 | vừa |  | Mẹ có một chiếc bánh hình lập phương. Mỗi nhát dao cắt thẳng xuyên qua cả bánh, không xếp… | 3 | ☐ |
 | geo-cubes-nets-68 | vừa |  | Lan dùng vừa hết 36 cm dây kẽm để làm khung một hình lập phương. Mỗi cạnh của khung dài b… | 3 | ☐ |
 | geo-cubes-nets-69 | vừa |  | Một mặt của hình lập phương có chu vi 20 cm. Tổng độ dài tất cả các cạnh của hình lập phư… | 60 | ☐ |
@@ -6779,13 +6779,13 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | geo-cubes-nets-77 | vừa | ma-cube-net | Hình khai triển trong hình được gấp thành hình lập phương. Cộng các số ở những mặt có chu… | 15 | ☐ |
 | geo-cubes-nets-78 | vừa | ma-cube-net | Nhìn hình khai triển. Hà muốn ghi lại các số để khi gấp thành hình lập phương, hai mặt đố… | 6 | ☐ |
 | geo-cubes-nets-79 | vừa |  | Một con kiến bò dọc theo các cạnh của khung lập phương có cạnh 5 cm, từ một đỉnh đến đỉnh… | 15 | ☐ |
-| geo-cubes-nets-80 | vừa |  | Linh sơn 6 mặt của một hộp lập phương, mỗi mặt một màu (các mặt được phép trùng màu), sao… | 3 | ☐ |
+| geo-cubes-nets-80 | khó |  | Linh sơn 6 mặt của một hộp lập phương, mỗi mặt một màu (các mặt được phép trùng màu), sao… | 3 | ☐ |
 | geo-cubes-nets-81 | khó | ma-cube-net | Gấp hình khai triển trong hình thành hình lập phương. Ba mặt nào dưới đây cùng gặp nhau t… | 1, 2, 3 | ☐ |
 | geo-cubes-nets-82 | khó |  | Mai ghép 12 khối lập phương nhỏ thành một tháp 3 tầng, mỗi tầng là hình vuông 2 × 2. Mai … | 4 | ☐ |
 | geo-cubes-nets-83 | khó |  | Chiếc bánh hình lập phương được phủ kem ở mặt trên và 4 mặt xung quanh, mặt đáy không có … | 2 | ☐ |
 | geo-cubes-nets-84 | khó |  | Nam làm khung của 2 hình lập phương đặt sát nhau, chung một mặt (giống một hộp dài gồm 2 … | 20 | ☐ |
 | geo-cubes-nets-85 | khó |  | Con kiến đi dọc các cạnh của khung lập phương, từ một đỉnh đến đỉnh xa nhất, chỉ đi đúng … | 6 | ☐ |
-| geo-cubes-nets-86 | khó |  | Hai con xúc xắc (mỗi con có các mặt từ 1 đến 6 chấm) được dán áp mặt vào nhau: mặt 3 chấm… | 34 | ☐ |
+| geo-cubes-nets-86 | vừa |  | Hai con xúc xắc (mỗi con có các mặt từ 1 đến 6 chấm) được dán áp mặt vào nhau: mặt 3 chấm… | 34 | ☐ |
 | geo-cubes-nets-87 | khó |  | Một khối lập phương 3 × 3 × 3 ghép từ 27 khối nhỏ đặt trên bàn. Đứng ở một góc, Khoa thấy… | 19 | ☐ |
 | geo-cubes-nets-88 | khó |  | Hộp quà hình lập phương có cạnh 10 cm. Linh quấn ruy băng quanh hộp theo chiều dọc và the… | 100 | ☐ |
 | geo-cubes-nets-89 | khó |  | Từ một khối lập phương 3 × 3 × 3 (27 khối nhỏ), Tuấn rút đi các khối để tạo 3 đường hầm t… | 20 | ☐ |
@@ -6865,22 +6865,22 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | geo-symmetry-clock-68 | vừa |  | Lúc 3:30, kim phút chỉ số 6 còn kim giờ nằm giữa số 3 và số 4. Hai kim tạo thành hình gì? | Góc nhỏ hơn góc vuông | ☐ |
 | geo-symmetry-clock-69 | vừa |  | Một dấu cộng có 4 nhánh dài bằng nhau và rộng bằng nhau. Dấu cộng có bao nhiêu trục đối x… | 4 | ☐ |
 | geo-symmetry-clock-70 | vừa |  | Tuấn cắt bỏ một tam giác nhỏ ở một góc của tờ giấy hình vuông (cắt dài bằng nhau trên 2 c… | 1 | ☐ |
-| geo-symmetry-clock-71 | vừa |  | Tối qua Hà đi ngủ lúc 9:00 tối và thức dậy lúc 6:00 sáng hôm nay. Hà đã ngủ bao lâu? | 9 giờ | ☐ |
+| geo-symmetry-clock-71 | vừa |  | Hà có tờ giấy hình chữ nhật dài 6 cm, rộng 4 cm. Hà gấp đôi tờ giấy theo trục đối xứng th… | 14 cm | ☐ |
 | geo-symmetry-clock-72 | vừa |  | Viết các chữ cái in hoa của một từ chồng lên nhau thành một cột dọc. Với từ nào, cả cột c… | TOMATO | ☐ |
 | geo-symmetry-clock-73 | vừa |  | Một hàng có 10 ô vuông, đánh số từ 1 đến 10 từ trái sang phải. Trục đối xứng là đường kẻ … | 9 | ☐ |
 | geo-symmetry-clock-74 | vừa | ma-clock | Đồng hồ trong hình tiếp tục chạy. Giờ đúng đầu tiên sau đó mà hai kim tạo thành một đường… | 6:00 | ☐ |
 | geo-symmetry-clock-75 | vừa |  | Đồng hồ chỉ 1:00. Kim phút quay thêm 2 vòng rưỡi. Lúc đó đồng hồ chỉ mấy giờ? | 3:30 | ☐ |
 | geo-symmetry-clock-76 | vừa |  | Kim giờ đang chỉ đúng số 4. Sau một lúc, kim giờ nằm chính giữa số 4 và số 5. Đã trôi qua… | 30 | ☐ |
 | geo-symmetry-clock-77 | vừa |  | Nam gấp một băng giấy dài kiểu quạt giấy thành 3 phần bằng nhau chồng khít lên nhau. Nam … | 6 | ☐ |
-| geo-symmetry-clock-78 | vừa |  | Chỉ xét các giờ đúng từ 1:00 đến 12:00. Có bao nhiêu giờ mà hai kim tạo thành góc lớn hơn… | 4 | ☐ |
+| geo-symmetry-clock-78 | khó |  | Chỉ xét các giờ đúng từ 1:00 đến 12:00. Có bao nhiêu giờ mà hai kim tạo thành góc lớn hơn… | 4 | ☐ |
 | geo-symmetry-clock-79 | vừa |  | Mai ghép 2 hình vuông bằng nhau, cạnh sát cạnh, thành một hình chữ nhật. Hình chữ nhật đó… | 2 | ☐ |
 | geo-symmetry-clock-80 | vừa |  | Lan vẽ một bức tranh đối xứng qua một đường thẳng. Bức tranh có tất cả 15 chấm, trong đó … | 6 | ☐ |
 | geo-symmetry-clock-81 | khó |  | Khoa nhìn đồng hồ treo tường qua gương và thấy đồng hồ chỉ 4:15. Giờ thật là mấy giờ? | 7:45 | ☐ |
 | geo-symmetry-clock-82 | khó |  | Mai gấp đôi tờ giấy vuông theo đường dọc, rồi gấp đôi tiếp theo đường ngang. Mai cắt 1 nử… | 2 | ☐ |
 | geo-symmetry-clock-83 | khó |  | Bình gấp đôi tờ giấy vuông, rồi gấp đôi thêm lần nữa thành hình vuông nhỏ. Bình đục 1 lỗ … | 5 | ☐ |
-| geo-symmetry-clock-84 | khó |  | Đồng hồ của Nam chạy chậm 2 phút mỗi giờ. Nam chỉnh đồng hồ đúng giờ lúc 7:00 sáng. Đến 1… | 11:50 | ☐ |
+| geo-symmetry-clock-84 | vừa |  | Đồng hồ của Nam chạy chậm 2 phút mỗi giờ. Nam chỉnh đồng hồ đúng giờ lúc 7:00 sáng. Đến 1… | 11:50 | ☐ |
 | geo-symmetry-clock-85 | khó |  | Từ 7:00 sáng đến 7:00 tối cùng ngày, tính cả hai lúc 7:00 đó, có bao nhiêu lần kim phút c… | 13 | ☐ |
-| geo-symmetry-clock-86 | khó |  | Lan nhìn đồng hồ qua gương thấy đồng hồ chỉ 9:00. 2 giờ sau, Lan lại nhìn qua gương. Lần … | 7:00 | ☐ |
+| geo-symmetry-clock-86 | khó |  | Đồng hồ nhà Tuấn đánh chuông mỗi giờ đúng: lúc 1:00 đánh 1 tiếng, lúc 2:00 đánh 2 tiếng, … | 78 | ☐ |
 | geo-symmetry-clock-87 | khó |  | Cô giáo dán 8 thẻ chữ in hoa lên bảng: A, B, C, D, E, F, G, H. Bạn Linh lấy đi mọi thẻ gấ… | 6 | ☐ |
 | geo-symmetry-clock-88 | khó |  | Kẻ đường thẳng nối số 1 và số 7 trên mặt đồng hồ rồi gấp mặt đồng hồ theo đường đó. Số 3 … | 11 | ☐ |
 | geo-symmetry-clock-89 | khó |  | Trên một lưới 4 × 4 ô vuông, Hà tô màu 1 ô ở góc trên bên trái. Hà muốn hình tô màu nhận … | 3 | ☐ |
@@ -7038,12 +7038,12 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | com-grid-paths-49 | dễ |  | Ba cột cờ A, B, C đứng ở 3 đỉnh của một hình tam giác, nối với nhau bằng 3 hàng rào. Con … | 2 | ☐ |
 | com-grid-paths-50 | dễ |  | Lan đếm được 21 đường ngắn nhất trên lưới phố rộng 2 ô và cao 5 ô (chỉ sang phải hoặc lên… | 21 | ☐ |
 | com-grid-paths-51 | dễ |  | Trên lưới phố rộng 4 ô và cao 2 ô (chỉ sang phải hoặc lên trên), Khoa đếm được 10 đường n… | 15 | ☐ |
-| com-grid-paths-52 | dễ | ma-grid-paths | Nhìn bản đồ phố. Lúc về, Tuấn đi từ B về A, mỗi lần chỉ sang trái hoặc đi xuống. Tuấn có … | 10 | ☐ |
+| com-grid-paths-52 | dễ | ma-grid-paths | Nhìn bản đồ phố. Lúc về, Tuấn đi từ B về A, mỗi lần chỉ sang trái hoặc đi xuống. Đoạn phố… | 4 | ☐ |
 | com-grid-paths-53 | dễ |  | Thỏ con ngồi ở góc dưới bên trái của một luống rau có lối đi kẻ ô vuông. Củ cà rốt nằm ở … | 3 | ☐ |
 | com-grid-paths-54 | dễ |  | Một cái thang nằm ngang trên sân: 2 thanh dài (một ở dưới, một ở trên) và 6 thanh ngắn nố… | 6 | ☐ |
 | com-grid-paths-55 | dễ |  | Lối lên nhà sàn có 3 bậc gỗ. Khoa có thể bước 1 bậc, bước 2 bậc, hoặc nhảy một lần 3 bậc … | 4 | ☐ |
 | com-grid-paths-56 | dễ | ma-grid-paths | Nhìn bản đồ phố. Chỉ đi sang phải hoặc lên trên. Có bao nhiêu đường ngắn nhất từ A đến B … | 1 | ☐ |
-| com-grid-paths-57 | dễ | ma-grid-paths | Nhìn bản đồ phố. Minh đi từ A đến B theo một đường ngắn nhất để mua sách, rồi quay về A c… | 10 | ☐ |
+| com-grid-paths-57 | dễ | ma-grid-paths | Nhìn bản đồ phố. Minh đi từ A đến B theo một đường ngắn nhất để mua sách. Lúc về, Minh gh… | 10 | ☐ |
 | com-grid-paths-58 | dễ |  | Trên lưới phố rộng 3 ô và cao 3 ô, Linh đi từ góc dưới bên trái đến góc trên bên phải, ch… | 2 | ☐ |
 | com-grid-paths-59 | dễ |  | Một khu nhà hình vuông có đường bao quanh 4 phía. Con phố bên phải của khu nhà đang đóng.… | 1 | ☐ |
 | com-grid-paths-60 | dễ |  | Chuột chũi đào hang: từ tổ đến kho thóc có 2 đường hầm, từ kho thóc đến bờ ao có 3 đường … | 7 | ☐ |
@@ -7056,7 +7056,7 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | com-grid-paths-67 | vừa | ma-grid-paths | Nhìn bản đồ phố. Mỗi đường ngắn nhất từ A đến B (chỉ sang phải hoặc lên trên) gồm vài khú… | 3 | ☐ |
 | com-grid-paths-68 | vừa |  | Cầu thang có 5 bậc, bậc thứ 3 vừa sơn nên không được giẫm lên. Mỗi lần An bước 1 hoặc 2 b… | 2 | ☐ |
 | com-grid-paths-69 | vừa |  | Một hòn bi lăn xuống qua 4 hàng đinh. Mỗi lần chạm đinh, bi rơi sang trái hoặc sang phải.… | 6 | ☐ |
-| com-grid-paths-70 | vừa |  | Con kiến đứng ở một đỉnh của hình lập phương. Nó muốn bò dọc theo các cạnh đến đỉnh chéo … | 2 | ☐ |
+| com-grid-paths-70 | vừa |  | Con kiến đứng ở một đỉnh của hình lập phương. Nó muốn bò dọc theo các cạnh đến một đỉnh n… | 2 | ☐ |
 | com-grid-paths-71 | vừa |  | Lưới phố rộng 2 ô và cao 1 ô; mỗi ô vuông còn có một lối chéo từ góc dưới bên trái lên gó… | 5 | ☐ |
 | com-grid-paths-72 | vừa | ma-grid-paths | Nhìn bản đồ phố. Mỗi đoạn phố nối hai ngã tư liền nhau. Trên bản đồ có tất cả bao nhiêu đ… | 17 | ☐ |
 | com-grid-paths-73 | vừa |  | Rô-bốt chạy trên lưới phố rộng 4 ô và cao 2 ô, từ góc dưới bên trái đến góc trên bên phải… | 10 | ☐ |
@@ -7075,8 +7075,8 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | com-grid-paths-86 | khó |  | Hà chơi nhảy lò cò trên 5 ô xếp thành hàng, đánh số 1 đến 5. Hà đứng trước ô 1, mỗi lần n… | 13 | ☐ |
 | com-grid-paths-87 | khó |  | Một hình chữ nhật làm bằng 7 que tính: 2 ô vuông đặt cạnh nhau (rộng 2 ô, cao 1 ô). Con k… | 4 | ☐ |
 | com-grid-paths-88 | khó |  | Có 4 làng A, B, C, D và các con đường một chiều: A đến B có 2 đường, A đến C có 1 đường, … | 13 | ☐ |
-| com-grid-paths-89 | khó |  | Bản đồ phố cổ là một lưới ô vuông: 4 ô theo chiều ngang, 3 ô theo chiều dọc. Xe xích lô c… | 35 | ☐ |
-| com-grid-paths-90 | khó |  | Từ bờ suối, Linh bước qua các hòn đá đánh số 1, 2, 3, 4, 5, 6, 7; hòn đá số 7 sát bờ bên … | 6 | ☐ |
+| com-grid-paths-89 | khó |  | Bản đồ phố cổ là một lưới ô vuông: 4 ô theo chiều ngang, 3 ô theo chiều dọc. Xe xích lô c… | 17 | ☐ |
+| com-grid-paths-90 | khó |  | Lưới phố rộng 4 ô và cao 2 ô. Linh đạp xe từ góc dưới bên trái đến góc trên bên phải, chỉ… | 9 | ☐ |
 
 ### Bắt tay và thi đấu vòng tròn (90 câu)
 
@@ -7122,7 +7122,7 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | com-handshakes-38 | khó |  | Trong một nhóm bạn, mỗi bạn gửi một tấm thiệp cho mỗi bạn khác. Có tất cả 12 tấm thiệp đư… | 4 | ☐ |
 | com-handshakes-39 | khó |  | Bảng đấu có 4 đội, mỗi cặp đội đấu với nhau đúng một trận. Thắng được 3 điểm, thua được 0… | 18 | ☐ |
 | com-handshakes-40 | khó |  | Có 3 bạn nam và 4 bạn nữ. Mỗi bạn nam bắt tay mỗi bạn nữ đúng một lần. Các bạn nữ cũng bắ… | 18 | ☐ |
-| com-handshakes-41 | dễ |  | Bữa tối, 5 người trong nhà Khoa cụng ly chúc mừng. Mỗi cặp người cụng ly với nhau đúng mộ… | 10 | ☐ |
+| com-handshakes-41 | dễ |  | Bữa tối, cả nhà Khoa cụng ly chúc mừng. Mỗi cặp người cụng ly với nhau đúng một lần. Có t… | 4 | ☐ |
 | com-handshakes-42 | dễ |  | 6 bạn đứng thành vòng tròn để múa. Mỗi bạn nắm tay 2 bạn đứng sát bên. Có bao nhiêu cặp b… | 6 | ☐ |
 | com-handshakes-43 | dễ |  | Trong giờ thể dục, 7 bạn xếp một hàng ngang rồi nắm tay người bên cạnh. Bạn ở đầu hàng và… | 6 | ☐ |
 | com-handshakes-44 | dễ |  | Đường chéo là đoạn thẳng nối 2 đỉnh không nằm cạnh nhau. Hình tam giác có bao nhiêu đường… | 0 | ☐ |
@@ -7132,16 +7132,16 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | com-handshakes-48 | dễ |  | Ngày khai giảng, cô Mai bắt tay từng bạn trong 8 học sinh của lớp, mỗi bạn một lần. Các h… | 8 | ☐ |
 | com-handshakes-49 | dễ |  | Giải bóng rổ có 4 đội, mỗi cặp đội đấu với nhau đúng một trận. Mỗi đội phải đấu bao nhiêu… | 3 | ☐ |
 | com-handshakes-50 | dễ |  | 16 bạn thi cờ vua loại trực tiếp, đấu theo từng cặp, người thua bị loại. Sau vòng đầu tiê… | 8 | ☐ |
-| com-handshakes-51 | dễ |  | 8 đội thi cầu lông loại trực tiếp. Mỗi vòng, các đội còn lại đấu theo cặp và đội thua bị … | 3 | ☐ |
+| com-handshakes-51 | dễ |  | Ở buổi gặp mặt có 5 bạn An, Bình, Mai, Lan và Minh. Các cặp đã bắt tay nhau là: An–Bình, … | 3 | ☐ |
 | com-handshakes-52 | dễ |  | Có 4 làng, mỗi cặp làng được nối bằng đúng một con đường. Mùa mưa, 2 con đường bị ngập. C… | 4 | ☐ |
 | com-handshakes-53 | dễ |  | Mai, Lan, Hà và Linh làm vòng tay tặng nhau: mỗi bạn tặng mỗi bạn còn lại một chiếc. Mỗi … | 3 | ☐ |
-| com-handshakes-54 | dễ |  | Một kiện tướng cờ vua đấu cùng lúc với 7 bạn nhỏ, mỗi bạn một ván. Các bạn nhỏ không đấu … | 7 | ☐ |
+| com-handshakes-54 | dễ |  | Nam vẽ đoạn thẳng AB, rồi chấm thêm 2 điểm C, D nằm giữa A và B, theo thứ tự A, C, D, B. … | 6 | ☐ |
 | com-handshakes-55 | dễ |  | Trước trận đấu, 2 trọng tài bắt tay từng đội trưởng của 2 đội, mỗi người một lần. Sau đó … | 5 | ☐ |
 | com-handshakes-56 | dễ |  | Một giải đấu loại trực tiếp (thua là bị loại) đã đá tất cả 5 trận và tìm ra đội vô địch. … | 6 | ☐ |
 | com-handshakes-57 | dễ |  | Mai, Hà và Linh chụp ảnh kỷ niệm: mỗi cặp bạn chụp chung một tấm ảnh, rồi cả 3 bạn chụp c… | 4 | ☐ |
 | com-handshakes-58 | dễ |  | Hình chữ nhật ABCD có 4 đỉnh. Hà nối mọi cặp đỉnh bằng một đoạn thẳng (cả cạnh lẫn đường … | 6 | ☐ |
 | com-handshakes-59 | dễ |  | Bảng đấu có 4 đội, mỗi cặp đội gặp nhau đúng một trận. Đội Hổ đã đá 2 trận. Đội Hổ còn ph… | 1 | ☐ |
-| com-handshakes-60 | dễ |  | Có 4 đội đấu loại trực tiếp: 2 trận bán kết, rồi 2 đội thắng gặp nhau ở trận chung kết. Đ… | 2 | ☐ |
+| com-handshakes-60 | dễ |  | 4 bạn Khoa, Hà, Tuấn và Linh gặp nhau. Khoa bắt tay Hà, Hà bắt tay Tuấn, Tuấn bắt tay Lin… | 2 | ☐ |
 | com-handshakes-61 | vừa |  | Tuyến xe buýt chạy trên một con đường thẳng, có 5 trạm A, B, C, D, E theo thứ tự. Mỗi loạ… | 10 | ☐ |
 | com-handshakes-62 | vừa |  | Nhóm học tập có 6 bạn. Tối qua, mỗi bạn nhắn một tin cho từng bạn khác trong nhóm. Cả nhó… | 30 | ☐ |
 | com-handshakes-63 | vừa |  | Đội bóng có 9 cầu thủ ăn mừng chiến thắng: mỗi cặp cầu thủ đập tay nhau đúng một lần. Có … | 36 | ☐ |
@@ -7230,9 +7230,9 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | com-pigeonhole-51 | dễ |  | Nhóm múa có 8 bạn. Câu nào dưới đây chắc chắn đúng? | Có 2 bạn sinh vào cùng một thứ trong tu… | ☐ |
 | com-pigeonhole-52 | dễ |  | Trong hộp có nhiều quả bóng, mỗi quả màu đỏ hoặc màu xanh. Nam lấy ra 3 quả bất kỳ. Câu n… | Có 2 quả cùng màu | ☐ |
 | com-pigeonhole-53 | dễ |  | Túi có 3 viên bi đỏ và 3 viên bi xanh. Không nhìn, Linh lấy ra 4 viên. Chắc chắn trong 4 … | 1 | ☐ |
-| com-pigeonhole-54 | dễ |  | Hộp có 5 quả bóng đỏ và 3 quả bóng xanh. Không nhìn, Khoa phải lấy ít nhất bao nhiêu quả … | 6 | ☐ |
+| com-pigeonhole-54 | dễ |  | Tháng Năm có 31 ngày. Dù tháng Năm bắt đầu vào thứ mấy, tháng Năm chắc chắn có ít nhất ba… | 4 | ☐ |
 | com-pigeonhole-55 | dễ |  | Bình xếp 11 quyển truyện lên 5 ngăn tủ, xếp tùy ý. Dù xếp thế nào, chắc chắn có một ngăn … | 3 | ☐ |
-| com-pigeonhole-56 | dễ |  | Có 5 chú mèo con nằm ngủ trong 2 cái giỏ. Chắc chắn có một giỏ có ít nhất mấy chú mèo? | 3 | ☐ |
+| com-pigeonhole-56 | dễ |  | Có 5 chú mèo con nằm ngủ trong 2 cái giỏ. Chắc chắn có một giỏ có ít nhất mấy chú mèo? (c… | 3 | ☐ |
 | com-pigeonhole-57 | dễ |  | Mẹ có 20 quả trứng và các khay, mỗi khay đựng được nhiều nhất 6 quả. Mẹ cần ít nhất bao n… | 4 | ☐ |
 | com-pigeonhole-58 | dễ |  | Mai có 5 cái lọ. Mai phải cắm ít nhất bao nhiêu bông hoa vào các lọ để chắc chắn có một l… | 6 | ☐ |
 | com-pigeonhole-59 | dễ |  | Ở câu lạc bộ cờ vua, các bạn có tuổi từ 6 đến 10 tuổi. Cần ít nhất bao nhiêu bạn để chắc … | 6 | ☐ |
@@ -7262,10 +7262,10 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | com-pigeonhole-83 | khó |  | Mỗi bạn trong đội văn nghệ mặc 1 chiếc áo (đỏ, vàng hoặc trắng) và đội 1 chiếc mũ (xanh, … | 25 | ☐ |
 | com-pigeonhole-84 | khó |  | Ngăn kéo có 8 chiếc tất đỏ, 6 chiếc tất xanh và 4 chiếc tất trắng. Không nhìn, Mai phải l… | 11 | ☐ |
 | com-pigeonhole-85 | khó |  | Có 25 cái kẹo bỏ vào các hộp. Muốn dù bỏ thế nào cũng chắc chắn có một hộp có từ 4 cái kẹ… | 8 | ☐ |
-| com-pigeonhole-86 | khó |  | Hộp bút có 2 bút đỏ, 5 bút xanh và 7 bút đen. Không nhìn, Bình phải lấy ít nhất bao nhiêu… | 9 | ☐ |
+| com-pigeonhole-86 | khó |  | Hộp bút có rất nhiều bút đỏ, bút xanh và bút đen. Không nhìn, mỗi lần Bình bốc ra đúng 2 … | 4 | ☐ |
 | com-pigeonhole-87 | khó |  | Lan có 9 viên bi ghi các số 1, 2, 3, …, 9. Lan lấy ra vài viên. Cần lấy ít nhất mấy viên … | 6 | ☐ |
 | com-pigeonhole-88 | khó |  | Khoa chọn một số số trong các số từ 1 đến 10. Trong các số đã chọn, không được có số lớn … | 5 | ☐ |
-| com-pigeonhole-89 | khó |  | Bình viết ra các số có 2 chữ số khác nhau. Phải viết ít nhất bao nhiêu số để chắc chắn có… | 19 | ☐ |
+| com-pigeonhole-89 | khó |  | Bình viết ra các số có 2 chữ số, không số nào viết lặp lại. Phải viết ít nhất bao nhiêu s… | 19 | ☐ |
 | com-pigeonhole-90 | khó |  | Hộp có 12 viên bi, chỉ gồm bi đỏ và bi xanh. Lấy bất kỳ 5 viên nào cũng có ít nhất 1 viên… | 4 | ☐ |
 
 ### Liệt kê có hệ thống (90 câu)
@@ -7320,7 +7320,7 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | com-systematic-list-46 | dễ |  | Chọn 2 số khác nhau trong các số từ 1 đến 10 sao cho số lớn hơn số bé đúng 3. Có bao nhiê… | 7 | ☐ |
 | com-systematic-list-47 | dễ |  | Trên bảng có số 345. Bình đổi chỗ đúng hai chữ số của nó một lần. Bình có thể được bao nh… | 3 | ☐ |
 | com-systematic-list-48 | dễ |  | Mai có 2 nhãn ngôi sao giống hệt nhau. Mai dán chúng vào 2 trong 4 ô xếp thành một hàng, … | 6 | ☐ |
-| com-systematic-list-49 | dễ |  | Chỉ dùng chữ số 5 và 6, có bao nhiêu số có 3 chữ số có đúng hai chữ số 6? | 3 | ☐ |
+| com-systematic-list-49 | dễ |  | Chỉ dùng chữ số 5 và 6 (được dùng lại), có bao nhiêu số có 3 chữ số mà chữ số 6 xuất hiện… | 4 | ☐ |
 | com-systematic-list-50 | dễ |  | Dùng hai chữ số khác nhau trong 0, 1, 2 để viết số có 2 chữ số. Viết được bao nhiêu số? | 4 | ☐ |
 | com-systematic-list-51 | dễ |  | Hà có 2 tấm thẻ số 1 và 6. Thẻ 6 lật ngược sẽ thành số 9. Dùng cả 2 thẻ xếp thành số có 2… | 4 | ☐ |
 | com-systematic-list-52 | dễ |  | Thỏ con đứng ở số 0 trên tia số. Thỏ nhảy về phía trước 3 lần, mỗi lần nhảy 1 ô hoặc 2 ô.… | 4 | ☐ |
@@ -7347,14 +7347,14 @@ Dùng để chọn khái niệm chưa có trước khi soạn câu mới và là
 | com-systematic-list-73 | vừa |  | Tuấn có 4 que tính dài 2 cm, 3 cm, 4 cm và 5 cm. Tuấn chọn 3 que để ghép một hình tam giá… | 3 | ☐ |
 | com-systematic-list-74 | vừa |  | Ngày 6 tháng Hai là ngày có số ngày (6) gấp 3 lần số tháng (tháng Hai là tháng 2). Trong … | 10 | ☐ |
 | com-systematic-list-75 | vừa |  | Có 4 thị trấn A, B, C, D. Có đường nối A–B, A–C, B–C, B–D và C–D. Hà đi từ A đến D, không… | 4 | ☐ |
-| com-systematic-list-76 | vừa |  | Linh xâu 4 hạt thành một hàng thẳng trên que: 2 hạt đỏ giống hệt nhau và 2 hạt xanh giống… | 6 | ☐ |
+| com-systematic-list-76 | vừa |  | Linh xâu 4 hạt thành một hàng thẳng trên que: 2 hạt đỏ giống hệt nhau, 1 hạt xanh và 1 hạ… | 12 | ☐ |
 | com-systematic-list-77 | vừa |  | Có bao nhiêu số có 3 chữ số nhỏ hơn 300 mà ba chữ số đều là số chẵn và khác nhau? | 12 | ☐ |
 | com-systematic-list-78 | vừa |  | Bài kiểm tra có 3 câu. Câu 1 được 0 hoặc 2 điểm, câu 2 được 0 hoặc 3 điểm, câu 3 được 0 h… | 7 | ☐ |
 | com-systematic-list-79 | vừa |  | Một tấm thẻ hình vuông chia thành 4 ô vuông nhỏ (2 hàng, 2 cột). Lan tô đen đúng 2 ô. Nếu… | 2 | ☐ |
 | com-systematic-list-80 | vừa |  | Số nhà của Minh có 3 chữ số, chữ số hàng trăm là 1, tổng ba chữ số bằng 6 và số nhà là số… | 3 | ☐ |
 | com-systematic-list-81 | khó |  | Ghép 4 ô vuông bằng nhau, cạnh khớp trọn cạnh, thành một hình (như các khối trong trò xếp… | 5 | ☐ |
 | com-systematic-list-82 | khó |  | Một tấm bìa có 2 hàng, mỗi hàng 4 ô vuông. Lan phủ kín tấm bìa bằng 4 thẻ domino, mỗi thẻ… | 5 | ☐ |
-| com-systematic-list-83 | khó |  | Chú chuột túi mỗi bước nhảy được 2 m hoặc 3 m. Chuột túi đi đúng 10 m. Có bao nhiêu cách?… | 7 | ☐ |
+| com-systematic-list-83 | khó |  | Chú chuột túi mỗi bước nhảy được 2 m hoặc 3 m. Chuột túi đi đúng 11 m. Có bao nhiêu cách?… | 9 | ☐ |
 | com-systematic-list-84 | khó |  | Viết 8 thành tổng của ít nhất 2 số khác nhau, mỗi số lớn hơn 0. Đổi thứ tự vẫn là một các… | 5 | ☐ |
 | com-systematic-list-85 | khó |  | Có bao nhiêu số có 3 chữ số mà nhân ba chữ số với nhau được 6? | 9 | ☐ |
 | com-systematic-list-86 | khó |  | 4 bạn An, Bình, Chi, Dũng mỗi bạn viết một tấm thiệp, bỏ chung vào hộp. Sau đó mỗi bạn lấ… | 9 | ☐ |
